@@ -1,0 +1,210 @@
+{"query_id": "v3_finance_en/0", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 8.72, "prompt_tokens": 269, "finite": true}
+{"query_id": "v3_finance_en/101", "language": "en", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 12.38, "prompt_tokens": 279, "finite": true}
+{"query_id": "v3_finance_en/104", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 8.43, "prompt_tokens": 263, "finite": true}
+{"query_id": "v3_finance_en/109", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 8.9, "prompt_tokens": 257, "finite": true}
+{"query_id": "v3_finance_en/111", "language": "en", "setting": "5x1280", "label": "partially correct", "auto": false, "attempts": 1, "seconds": 10.92, "prompt_tokens": 312, "finite": true}
+{"query_id": "v3_finance_en/112", "language": "en", "setting": "5x1280", "label": "partially correct", "auto": false, "attempts": 1, "seconds": 11.28, "prompt_tokens": 281, "finite": true}
+{"query_id": "v3_finance_en/117", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 7.17, "prompt_tokens": 253, "finite": true}
+{"query_id": "v3_finance_en/120", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 7.1, "prompt_tokens": 245, "finite": true}
+{"query_id": "v3_finance_en/122", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 9.39, "prompt_tokens": 288, "finite": true}
+{"query_id": "v3_finance_en/123", "language": "en", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 10.97, "prompt_tokens": 332, "finite": true}
+{"query_id": "v3_finance_en/126", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 6.09, "prompt_tokens": 247, "finite": true}
+{"query_id": "v3_finance_en/132", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 8.98, "prompt_tokens": 246, "finite": true}
+{"query_id": "v3_finance_en/136", "language": "en", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 11.09, "prompt_tokens": 300, "finite": true}
+{"query_id": "v3_finance_en/138", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 14.45, "prompt_tokens": 406, "finite": true}
+{"query_id": "v3_finance_en/142", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 10.09, "prompt_tokens": 251, "finite": true}
+{"query_id": "v3_finance_en/143", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 9.68, "prompt_tokens": 254, "finite": true}
+{"query_id": "v3_finance_en/144", "language": "en", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 11.51, "prompt_tokens": 290, "finite": true}
+{"query_id": "v3_finance_en/145", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 10.83, "prompt_tokens": 266, "finite": true}
+{"query_id": "v3_finance_en/147", "language": "en", "setting": "5x1280", "label": "partially correct", "auto": false, "attempts": 1, "seconds": 20.82, "prompt_tokens": 423, "finite": true}
+{"query_id": "v3_finance_en/154", "language": "en", "setting": "5x1280", "label": "partially correct", "auto": false, "attempts": 1, "seconds": 10.41, "prompt_tokens": 333, "finite": true}
+{"query_id": "v3_finance_en/157", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 12.76, "prompt_tokens": 409, "finite": true}
+{"query_id": "v3_finance_en/159", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 7.41, "prompt_tokens": 271, "finite": true}
+{"query_id": "v3_finance_en/160", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 8.97, "prompt_tokens": 222, "finite": true}
+{"query_id": "v3_finance_en/161", "language": "en", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 10.22, "prompt_tokens": 244, "finite": true}
+{"query_id": "v3_finance_en/167", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 7.13, "prompt_tokens": 241, "finite": true}
+{"query_id": "v3_finance_en/172", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 10.88, "prompt_tokens": 311, "finite": true}
+{"query_id": "v3_finance_en/1755", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 11.87, "prompt_tokens": 393, "finite": true}
+{"query_id": "v3_finance_en/1757", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 11.97, "prompt_tokens": 528, "finite": true}
+{"query_id": "v3_finance_en/1759", "language": "en", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 12.74, "prompt_tokens": 427, "finite": true}
+{"query_id": "v3_finance_en/1760", "language": "en", "setting": "5x1280", "label": "partially correct", "auto": false, "attempts": 1, "seconds": 19.89, "prompt_tokens": 406, "finite": true}
+{"query_id": "v3_finance_en/1766", "language": "en", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 16.78, "prompt_tokens": 409, "finite": true}
+{"query_id": "v3_finance_en/1772", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 13.4, "prompt_tokens": 527, "finite": true}
+{"query_id": "v3_finance_en/1774", "language": "fr", "setting": "5x1280", "label": "partially correct", "auto": false, "attempts": 1, "seconds": 14.36, "prompt_tokens": 720, "finite": true}
+{"query_id": "v3_finance_en/1776", "language": "fr", "setting": "5x1280", "label": "partially correct", "auto": false, "attempts": 1, "seconds": 12.97, "prompt_tokens": 452, "finite": true}
+{"query_id": "v3_finance_en/1777", "language": "fr", "setting": "5x1280", "label": "partially correct", "auto": false, "attempts": 1, "seconds": 17.72, "prompt_tokens": 443, "finite": true}
+{"query_id": "v3_finance_en/1783", "language": "fr", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 17.58, "prompt_tokens": 530, "finite": true}
+{"query_id": "v3_finance_en/179", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 8.34, "prompt_tokens": 288, "finite": true}
+{"query_id": "v3_finance_en/181", "language": "en", "setting": "5x1280", "label": "partially correct", "auto": false, "attempts": 1, "seconds": 12.18, "prompt_tokens": 290, "finite": true}
+{"query_id": "v3_finance_en/185", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 6.97, "prompt_tokens": 243, "finite": true}
+{"query_id": "v3_finance_en/188", "language": "en", "setting": "5x1280", "label": "partially correct", "auto": false, "attempts": 1, "seconds": 12.95, "prompt_tokens": 348, "finite": true}
+{"query_id": "v3_finance_en/19", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 7.66, "prompt_tokens": 262, "finite": true}
+{"query_id": "v3_finance_en/191", "language": "en", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 9.79, "prompt_tokens": 245, "finite": true}
+{"query_id": "v3_finance_en/192", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 8.29, "prompt_tokens": 325, "finite": true}
+{"query_id": "v3_finance_en/195", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 9.66, "prompt_tokens": 248, "finite": true}
+{"query_id": "v3_finance_en/197", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 8.1, "prompt_tokens": 279, "finite": true}
+{"query_id": "v3_finance_en/20", "language": "en", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 10.68, "prompt_tokens": 355, "finite": true}
+{"query_id": "v3_finance_en/202", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 10.24, "prompt_tokens": 306, "finite": true}
+{"query_id": "v3_finance_en/205", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 10.71, "prompt_tokens": 320, "finite": true}
+{"query_id": "v3_finance_en/206", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 10.88, "prompt_tokens": 304, "finite": true}
+{"query_id": "v3_finance_en/208", "language": "en", "setting": "5x1280", "label": "partially correct", "auto": false, "attempts": 1, "seconds": 11.73, "prompt_tokens": 275, "finite": true}
+{"query_id": "v3_finance_en/214", "language": "en", "setting": "5x1280", "label": "partially correct", "auto": false, "attempts": 1, "seconds": 10.98, "prompt_tokens": 339, "finite": true}
+{"query_id": "v3_finance_en/216", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 12.1, "prompt_tokens": 259, "finite": true}
+{"query_id": "v3_finance_en/220", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 7.44, "prompt_tokens": 257, "finite": true}
+{"query_id": "v3_finance_en/222", "language": "en", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 10.29, "prompt_tokens": 258, "finite": true}
+{"query_id": "v3_finance_en/225", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 11.03, "prompt_tokens": 304, "finite": true}
+{"query_id": "v3_finance_en/228", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 10.24, "prompt_tokens": 293, "finite": true}
+{"query_id": "v3_finance_en/229", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 7.04, "prompt_tokens": 255, "finite": true}
+{"query_id": "v3_finance_en/231", "language": "en", "setting": "5x1280", "label": "partially correct", "auto": false, "attempts": 1, "seconds": 11.34, "prompt_tokens": 292, "finite": true}
+{"query_id": "v3_finance_en/239", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 10.88, "prompt_tokens": 258, "finite": true}
+{"query_id": "v3_finance_en/243", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 8.98, "prompt_tokens": 245, "finite": true}
+{"query_id": "v3_finance_en/246", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 7.02, "prompt_tokens": 254, "finite": true}
+{"query_id": "v3_finance_en/25", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 12.41, "prompt_tokens": 387, "finite": true}
+{"query_id": "v3_finance_en/250", "language": "en", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 11.48, "prompt_tokens": 264, "finite": true}
+{"query_id": "v3_finance_en/253", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 7.78, "prompt_tokens": 263, "finite": true}
+{"query_id": "v3_finance_en/254", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 8.04, "prompt_tokens": 258, "finite": true}
+{"query_id": "v3_finance_en/256", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 8.15, "prompt_tokens": 240, "finite": true}
+{"query_id": "v3_finance_en/26", "language": "en", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 9.58, "prompt_tokens": 292, "finite": true}
+{"query_id": "v3_finance_en/260", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 11.61, "prompt_tokens": 401, "finite": true}
+{"query_id": "v3_finance_en/262", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 7.42, "prompt_tokens": 274, "finite": true}
+{"query_id": "v3_finance_en/263", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 10.05, "prompt_tokens": 319, "finite": true}
+{"query_id": "v3_finance_en/273", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 9.08, "prompt_tokens": 284, "finite": true}
+{"query_id": "v3_finance_en/274", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 10.18, "prompt_tokens": 325, "finite": true}
+{"query_id": "v3_finance_en/275", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 9.19, "prompt_tokens": 247, "finite": true}
+{"query_id": "v3_finance_en/277", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 11.29, "prompt_tokens": 258, "finite": true}
+{"query_id": "v3_finance_en/281", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 11.56, "prompt_tokens": 390, "finite": true}
+{"query_id": "v3_finance_en/284", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 11.53, "prompt_tokens": 383, "finite": true}
+{"query_id": "v3_finance_en/290", "language": "en", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 9.68, "prompt_tokens": 284, "finite": true}
+{"query_id": "v3_finance_en/291", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 10.14, "prompt_tokens": 297, "finite": true}
+{"query_id": "v3_finance_en/292", "language": "fr", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 10.67, "prompt_tokens": 304, "finite": true}
+{"query_id": "v3_finance_en/298", "language": "fr", "setting": "5x1280", "label": "incorrect", "auto": true, "attempts": 0, "seconds": 0.0, "prompt_tokens": 0, "finite": true}
+{"query_id": "v3_finance_en/299", "language": "fr", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 12.95, "prompt_tokens": 412, "finite": true}
+{"query_id": "v3_finance_en/301", "language": "fr", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 12.72, "prompt_tokens": 309, "finite": true}
+{"query_id": "v3_finance_en/311", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 7.65, "prompt_tokens": 271, "finite": true}
+{"query_id": "v3_finance_en/312", "language": "fr", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 11.48, "prompt_tokens": 358, "finite": true}
+{"query_id": "v3_finance_en/317", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 12.44, "prompt_tokens": 465, "finite": true}
+{"query_id": "v3_finance_en/318", "language": "fr", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 13.47, "prompt_tokens": 323, "finite": true}
+{"query_id": "v3_finance_en/32", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 7.18, "prompt_tokens": 253, "finite": true}
+{"query_id": "v3_finance_en/324", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 9.03, "prompt_tokens": 269, "finite": true}
+{"query_id": "v3_finance_en/325", "language": "fr", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 11.07, "prompt_tokens": 411, "finite": true}
+{"query_id": "v3_finance_en/326", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 10.51, "prompt_tokens": 283, "finite": true}
+{"query_id": "v3_finance_en/327", "language": "fr", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 11.73, "prompt_tokens": 265, "finite": true}
+{"query_id": "v3_finance_en/33", "language": "en", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 9.68, "prompt_tokens": 345, "finite": true}
+{"query_id": "v3_finance_en/331", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 11.98, "prompt_tokens": 332, "finite": true}
+{"query_id": "v3_finance_en/333", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 10.01, "prompt_tokens": 251, "finite": true}
+{"query_id": "v3_finance_en/337", "language": "fr", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 14.99, "prompt_tokens": 264, "finite": true}
+{"query_id": "v3_finance_en/338", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 12.06, "prompt_tokens": 290, "finite": true}
+{"query_id": "v3_finance_en/34", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 8.63, "prompt_tokens": 265, "finite": true}
+{"query_id": "v3_finance_en/345", "language": "fr", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 9.3, "prompt_tokens": 247, "finite": true}
+{"query_id": "v3_finance_en/346", "language": "fr", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 10.11, "prompt_tokens": 293, "finite": true}
+{"query_id": "v3_finance_en/35", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 9.43, "prompt_tokens": 254, "finite": true}
+{"query_id": "v3_finance_en/350", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 7.22, "prompt_tokens": 247, "finite": true}
+{"query_id": "v3_finance_en/352", "language": "fr", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 12.26, "prompt_tokens": 329, "finite": true}
+{"query_id": "v3_finance_en/355", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 11.06, "prompt_tokens": 359, "finite": true}
+{"query_id": "v3_finance_en/356", "language": "fr", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 8.44, "prompt_tokens": 276, "finite": true}
+{"query_id": "v3_finance_en/360", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 12.06, "prompt_tokens": 464, "finite": true}
+{"query_id": "v3_finance_en/361", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 7.13, "prompt_tokens": 249, "finite": true}
+{"query_id": "v3_finance_en/367", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 10.18, "prompt_tokens": 298, "finite": true}
+{"query_id": "v3_finance_en/368", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 9.9, "prompt_tokens": 456, "finite": true}
+{"query_id": "v3_finance_en/369", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 9.07, "prompt_tokens": 263, "finite": true}
+{"query_id": "v3_finance_en/370", "language": "fr", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 12.6, "prompt_tokens": 583, "finite": true}
+{"query_id": "v3_finance_en/372", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 9.21, "prompt_tokens": 270, "finite": true}
+{"query_id": "v3_finance_en/374", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 10.34, "prompt_tokens": 330, "finite": true}
+{"query_id": "v3_finance_en/376", "language": "fr", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 13.89, "prompt_tokens": 496, "finite": true}
+{"query_id": "v3_finance_en/381", "language": "fr", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 10.14, "prompt_tokens": 344, "finite": true}
+{"query_id": "v3_finance_en/382", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 11.65, "prompt_tokens": 397, "finite": true}
+{"query_id": "v3_finance_en/385", "language": "fr", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 9.08, "prompt_tokens": 264, "finite": true}
+{"query_id": "v3_finance_en/386", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 12.5, "prompt_tokens": 401, "finite": true}
+{"query_id": "v3_finance_en/388", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 7.46, "prompt_tokens": 274, "finite": true}
+{"query_id": "v3_finance_en/389", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 7.18, "prompt_tokens": 256, "finite": true}
+{"query_id": "v3_finance_en/39", "language": "en", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 10.91, "prompt_tokens": 329, "finite": true}
+{"query_id": "v3_finance_en/393", "language": "fr", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 12.57, "prompt_tokens": 292, "finite": true}
+{"query_id": "v3_finance_en/396", "language": "fr", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 9.71, "prompt_tokens": 278, "finite": true}
+{"query_id": "v3_finance_en/401", "language": "fr", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 10.78, "prompt_tokens": 278, "finite": true}
+{"query_id": "v3_finance_en/403", "language": "fr", "setting": "5x1280", "label": "partially correct", "auto": false, "attempts": 1, "seconds": 9.72, "prompt_tokens": 326, "finite": true}
+{"query_id": "v3_finance_en/404", "language": "fr", "setting": "5x1280", "label": "partially correct", "auto": false, "attempts": 1, "seconds": 10.15, "prompt_tokens": 303, "finite": true}
+{"query_id": "v3_finance_en/409", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 7.41, "prompt_tokens": 259, "finite": true}
+{"query_id": "v3_finance_en/41", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 9.97, "prompt_tokens": 241, "finite": true}
+{"query_id": "v3_finance_en/412", "language": "fr", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 9.62, "prompt_tokens": 256, "finite": true}
+{"query_id": "v3_finance_en/414", "language": "fr", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 11.85, "prompt_tokens": 308, "finite": true}
+{"query_id": "v3_finance_en/415", "language": "fr", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 11.5, "prompt_tokens": 336, "finite": true}
+{"query_id": "v3_finance_en/418", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 7.7, "prompt_tokens": 254, "finite": true}
+{"query_id": "v3_finance_en/424", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 9.31, "prompt_tokens": 257, "finite": true}
+{"query_id": "v3_finance_en/428", "language": "fr", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 13.18, "prompt_tokens": 371, "finite": true}
+{"query_id": "v3_finance_en/430", "language": "fr", "setting": "5x1280", "label": "partially correct", "auto": false, "attempts": 1, "seconds": 12.7, "prompt_tokens": 357, "finite": true}
+{"query_id": "v3_finance_en/434", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 10.78, "prompt_tokens": 257, "finite": true}
+{"query_id": "v3_finance_en/435", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 13.33, "prompt_tokens": 259, "finite": true}
+{"query_id": "v3_finance_en/436", "language": "fr", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 12.95, "prompt_tokens": 311, "finite": true}
+{"query_id": "v3_finance_en/437", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 10.52, "prompt_tokens": 296, "finite": true}
+{"query_id": "v3_finance_en/439", "language": "fr", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 13.55, "prompt_tokens": 465, "finite": true}
+{"query_id": "v3_finance_en/446", "language": "fr", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 15.31, "prompt_tokens": 430, "finite": true}
+{"query_id": "v3_finance_en/449", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 15.42, "prompt_tokens": 444, "finite": true}
+{"query_id": "v3_finance_en/45", "language": "en", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 8.6, "prompt_tokens": 269, "finite": true}
+{"query_id": "v3_finance_en/451", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 8.9, "prompt_tokens": 284, "finite": true}
+{"query_id": "v3_finance_en/452", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 10.18, "prompt_tokens": 228, "finite": true}
+{"query_id": "v3_finance_en/453", "language": "fr", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 10.83, "prompt_tokens": 254, "finite": true}
+{"query_id": "v3_finance_en/459", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 8.98, "prompt_tokens": 251, "finite": true}
+{"query_id": "v3_finance_en/46", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 11.61, "prompt_tokens": 285, "finite": true}
+{"query_id": "v3_finance_en/464", "language": "fr", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 14.76, "prompt_tokens": 351, "finite": true}
+{"query_id": "v3_finance_en/471", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 12.22, "prompt_tokens": 303, "finite": true}
+{"query_id": "v3_finance_en/473", "language": "fr", "setting": "5x1280", "label": "partially correct", "auto": false, "attempts": 1, "seconds": 12.84, "prompt_tokens": 340, "finite": true}
+{"query_id": "v3_finance_en/477", "language": "fr", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 10.83, "prompt_tokens": 245, "finite": true}
+{"query_id": "v3_finance_en/480", "language": "fr", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 11.27, "prompt_tokens": 351, "finite": true}
+{"query_id": "v3_finance_en/483", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 9.18, "prompt_tokens": 323, "finite": true}
+{"query_id": "v3_finance_en/484", "language": "fr", "setting": "5x1280", "label": "partially correct", "auto": false, "attempts": 1, "seconds": 11.8, "prompt_tokens": 386, "finite": true}
+{"query_id": "v3_finance_en/487", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 9.79, "prompt_tokens": 255, "finite": true}
+{"query_id": "v3_finance_en/489", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 8.53, "prompt_tokens": 296, "finite": true}
+{"query_id": "v3_finance_en/494", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 8.56, "prompt_tokens": 293, "finite": true}
+{"query_id": "v3_finance_en/497", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 10.82, "prompt_tokens": 354, "finite": true}
+{"query_id": "v3_finance_en/498", "language": "fr", "setting": "5x1280", "label": "partially correct", "auto": false, "attempts": 1, "seconds": 15.4, "prompt_tokens": 342, "finite": true}
+{"query_id": "v3_finance_en/500", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 10.67, "prompt_tokens": 307, "finite": true}
+{"query_id": "v3_finance_en/506", "language": "fr", "setting": "5x1280", "label": "partially correct", "auto": false, "attempts": 1, "seconds": 11.34, "prompt_tokens": 375, "finite": true}
+{"query_id": "v3_finance_en/508", "language": "fr", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 11.08, "prompt_tokens": 263, "finite": true}
+{"query_id": "v3_finance_en/512", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 7.44, "prompt_tokens": 274, "finite": true}
+{"query_id": "v3_finance_en/514", "language": "fr", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 9.1, "prompt_tokens": 288, "finite": true}
+{"query_id": "v3_finance_en/517", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 12.17, "prompt_tokens": 444, "finite": true}
+{"query_id": "v3_finance_en/520", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 11.63, "prompt_tokens": 306, "finite": true}
+{"query_id": "v3_finance_en/521", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 7.56, "prompt_tokens": 262, "finite": true}
+{"query_id": "v3_finance_en/523", "language": "fr", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 12.76, "prompt_tokens": 310, "finite": true}
+{"query_id": "v3_finance_en/53", "language": "en", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 9.84, "prompt_tokens": 242, "finite": true}
+{"query_id": "v3_finance_en/531", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 10.4, "prompt_tokens": 266, "finite": true}
+{"query_id": "v3_finance_en/535", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 7.33, "prompt_tokens": 268, "finite": true}
+{"query_id": "v3_finance_en/538", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 6.98, "prompt_tokens": 256, "finite": true}
+{"query_id": "v3_finance_en/54", "language": "en", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 10.03, "prompt_tokens": 279, "finite": true}
+{"query_id": "v3_finance_en/542", "language": "fr", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 11.42, "prompt_tokens": 270, "finite": true}
+{"query_id": "v3_finance_en/545", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 11.73, "prompt_tokens": 303, "finite": true}
+{"query_id": "v3_finance_en/546", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 8.32, "prompt_tokens": 287, "finite": true}
+{"query_id": "v3_finance_en/548", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 8.88, "prompt_tokens": 261, "finite": true}
+{"query_id": "v3_finance_en/552", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 10.05, "prompt_tokens": 439, "finite": true}
+{"query_id": "v3_finance_en/554", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 7.49, "prompt_tokens": 292, "finite": true}
+{"query_id": "v3_finance_en/555", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 10.55, "prompt_tokens": 346, "finite": true}
+{"query_id": "v3_finance_en/565", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 10.42, "prompt_tokens": 320, "finite": true}
+{"query_id": "v3_finance_en/566", "language": "fr", "setting": "5x1280", "label": "partially correct", "auto": false, "attempts": 1, "seconds": 13.82, "prompt_tokens": 383, "finite": true}
+{"query_id": "v3_finance_en/567", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 9.19, "prompt_tokens": 258, "finite": true}
+{"query_id": "v3_finance_en/569", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 11.24, "prompt_tokens": 265, "finite": true}
+{"query_id": "v3_finance_en/573", "language": "fr", "setting": "5x1280", "label": "partially correct", "auto": false, "attempts": 1, "seconds": 12.46, "prompt_tokens": 345, "finite": true}
+{"query_id": "v3_finance_en/576", "language": "fr", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 12.17, "prompt_tokens": 384, "finite": true}
+{"query_id": "v3_finance_en/58", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 12.53, "prompt_tokens": 241, "finite": true}
+{"query_id": "v3_finance_en/582", "language": "fr", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 14.56, "prompt_tokens": 320, "finite": true}
+{"query_id": "v3_finance_en/583", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 11.39, "prompt_tokens": 416, "finite": true}
+{"query_id": "v3_finance_en/6", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 11.41, "prompt_tokens": 348, "finite": true}
+{"query_id": "v3_finance_en/60", "language": "en", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 11.41, "prompt_tokens": 349, "finite": true}
+{"query_id": "v3_finance_en/63", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 10.02, "prompt_tokens": 298, "finite": true}
+{"query_id": "v3_finance_en/64", "language": "en", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 11.48, "prompt_tokens": 264, "finite": true}
+{"query_id": "v3_finance_en/68", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 12.44, "prompt_tokens": 386, "finite": true}
+{"query_id": "v3_finance_en/69", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 7.19, "prompt_tokens": 244, "finite": true}
+{"query_id": "v3_finance_en/7", "language": "en", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 13.81, "prompt_tokens": 329, "finite": true}
+{"query_id": "v3_finance_en/75", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 9.55, "prompt_tokens": 266, "finite": true}
+{"query_id": "v3_finance_en/76", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 10.03, "prompt_tokens": 499, "finite": true}
+{"query_id": "v3_finance_en/77", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 6.96, "prompt_tokens": 252, "finite": true}
+{"query_id": "v3_finance_en/78", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 13.09, "prompt_tokens": 558, "finite": true}
+{"query_id": "v3_finance_en/80", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 10.04, "prompt_tokens": 260, "finite": true}
+{"query_id": "v3_finance_en/82", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 8.94, "prompt_tokens": 305, "finite": true}
+{"query_id": "v3_finance_en/84", "language": "en", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 10.31, "prompt_tokens": 380, "finite": true}
+{"query_id": "v3_finance_en/89", "language": "en", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 11.78, "prompt_tokens": 333, "finite": true}
+{"query_id": "v3_finance_en/9", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 8.67, "prompt_tokens": 329, "finite": true}
+{"query_id": "v3_finance_en/90", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 11.12, "prompt_tokens": 376, "finite": true}
+{"query_id": "v3_finance_en/93", "language": "en", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 8.44, "prompt_tokens": 256, "finite": true}
+{"query_id": "v3_finance_en/94", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 8.57, "prompt_tokens": 368, "finite": true}
+{"query_id": "v3_finance_en/96", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 6.97, "prompt_tokens": 244, "finite": true}
+{"query_id": "v3_finance_en/97", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 7.19, "prompt_tokens": 248, "finite": true}

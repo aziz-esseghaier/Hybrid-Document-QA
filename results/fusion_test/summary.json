@@ -1,0 +1,2245 @@
+{
+  "selection": "mean NDCG@10 over dataset-language groups",
+  "best": {
+    "setting": {
+      "visual": 1,
+      "rerank": 1,
+      "bm25_same_language_only": false
+    },
+    "label": "visual 1 + rerank 1"
+  },
+  "settings_scored": 1,
+  "macro_ndcg@10": {
+    "visual": 0.6087,
+    "rerank": 0.6426,
+    "dense": 0.5246,
+    "bm25": 0.3136,
+    "text": 0.4651,
+    "best": 0.6419
+  },
+  "ndcg@10": {
+    "visual": {
+      "v3_computer_science/en": 0.7708,
+      "v3_computer_science/fr": 0.7459,
+      "v3_energy/en": 0.6522,
+      "v3_energy/fr": 0.6835,
+      "v3_finance_en/en": 0.6975,
+      "v3_finance_en/fr": 0.6067,
+      "v3_finance_fr/en": 0.4613,
+      "v3_finance_fr/fr": 0.4744,
+      "v3_hr/en": 0.6412,
+      "v3_hr/fr": 0.589,
+      "v3_industrial/en": 0.5863,
+      "v3_industrial/fr": 0.5154,
+      "v3_pharmaceuticals/en": 0.6816,
+      "v3_pharmaceuticals/fr": 0.6505,
+      "v3_physics/en": 0.4881,
+      "v3_physics/fr": 0.4945
+    },
+    "rerank": {
+      "v3_computer_science/en": 0.8021,
+      "v3_computer_science/fr": 0.7888,
+      "v3_energy/en": 0.6993,
+      "v3_energy/fr": 0.7225,
+      "v3_finance_en/en": 0.7146,
+      "v3_finance_en/fr": 0.658,
+      "v3_finance_fr/en": 0.5084,
+      "v3_finance_fr/fr": 0.5237,
+      "v3_hr/en": 0.6762,
+      "v3_hr/fr": 0.64,
+      "v3_industrial/en": 0.5925,
+      "v3_industrial/fr": 0.5524,
+      "v3_pharmaceuticals/en": 0.6965,
+      "v3_pharmaceuticals/fr": 0.6738,
+      "v3_physics/en": 0.5145,
+      "v3_physics/fr": 0.5177
+    },
+    "dense": {
+      "v3_computer_science/en": 0.7437,
+      "v3_computer_science/fr": 0.725,
+      "v3_energy/en": 0.5912,
+      "v3_energy/fr": 0.6201,
+      "v3_finance_en/en": 0.5424,
+      "v3_finance_en/fr": 0.4577,
+      "v3_finance_fr/en": 0.3397,
+      "v3_finance_fr/fr": 0.3503,
+      "v3_hr/en": 0.5507,
+      "v3_hr/fr": 0.4845,
+      "v3_industrial/en": 0.4602,
+      "v3_industrial/fr": 0.3881,
+      "v3_pharmaceuticals/en": 0.616,
+      "v3_pharmaceuticals/fr": 0.5837,
+      "v3_physics/en": 0.4718,
+      "v3_physics/fr": 0.4682
+    },
+    "bm25": {
+      "v3_computer_science/en": 0.6554,
+      "v3_computer_science/fr": 0.2542,
+      "v3_energy/en": 0.0576,
+      "v3_energy/fr": 0.5586,
+      "v3_finance_en/en": 0.4957,
+      "v3_finance_en/fr": 0.1229,
+      "v3_finance_fr/en": 0.0845,
+      "v3_finance_fr/fr": 0.3359,
+      "v3_hr/en": 0.5136,
+      "v3_hr/fr": 0.0544,
+      "v3_industrial/en": 0.4583,
+      "v3_industrial/fr": 0.1418,
+      "v3_pharmaceuticals/en": 0.5781,
+      "v3_pharmaceuticals/fr": 0.25,
+      "v3_physics/en": 0.0592,
+      "v3_physics/fr": 0.3971
+    },
+    "text": {
+      "v3_computer_science/en": 0.7197,
+      "v3_computer_science/fr": 0.5285,
+      "v3_energy/en": 0.4313,
+      "v3_energy/fr": 0.638,
+      "v3_finance_en/en": 0.566,
+      "v3_finance_en/fr": 0.3653,
+      "v3_finance_fr/en": 0.2361,
+      "v3_finance_fr/fr": 0.3927,
+      "v3_hr/en": 0.58,
+      "v3_hr/fr": 0.2945,
+      "v3_industrial/en": 0.5018,
+      "v3_industrial/fr": 0.3231,
+      "v3_pharmaceuticals/en": 0.6191,
+      "v3_pharmaceuticals/fr": 0.4682,
+      "v3_physics/en": 0.3194,
+      "v3_physics/fr": 0.458
+    },
+    "best": {
+      "v3_computer_science/en": 0.7986,
+      "v3_computer_science/fr": 0.789,
+      "v3_energy/en": 0.6865,
+      "v3_energy/fr": 0.7132,
+      "v3_finance_en/en": 0.7249,
+      "v3_finance_en/fr": 0.6605,
+      "v3_finance_fr/en": 0.4984,
+      "v3_finance_fr/fr": 0.5169,
+      "v3_hr/en": 0.6803,
+      "v3_hr/fr": 0.6363,
+      "v3_industrial/en": 0.607,
+      "v3_industrial/fr": 0.5578,
+      "v3_pharmaceuticals/en": 0.691,
+      "v3_pharmaceuticals/fr": 0.6813,
+      "v3_physics/en": 0.5163,
+      "v3_physics/fr": 0.5125
+    }
+  },
+  "leave_one_dataset_out": {
+    "v3_computer_science": {
+      "setting": "visual 1 + rerank 1",
+      "ndcg@10": 0.7938,
+      "reference": 0.7583
+    },
+    "v3_energy": {
+      "setting": "visual 1 + rerank 1",
+      "ndcg@10": 0.6999,
+      "reference": 0.6678
+    },
+    "v3_finance_en": {
+      "setting": "visual 1 + rerank 1",
+      "ndcg@10": 0.6927,
+      "reference": 0.6521
+    },
+    "v3_finance_fr": {
+      "setting": "visual 1 + rerank 1",
+      "ndcg@10": 0.5077,
+      "reference": 0.4679
+    },
+    "v3_hr": {
+      "setting": "visual 1 + rerank 1",
+      "ndcg@10": 0.6583,
+      "reference": 0.6151
+    },
+    "v3_industrial": {
+      "setting": "visual 1 + rerank 1",
+      "ndcg@10": 0.5824,
+      "reference": 0.5508
+    },
+    "v3_pharmaceuticals": {
+      "setting": "visual 1 + rerank 1",
+      "ndcg@10": 0.6862,
+      "reference": 0.666
+    },
+    "v3_physics": {
+      "setting": "visual 1 + rerank 1",
+      "ndcg@10": 0.5144,
+      "reference": 0.4913
+    }
+  },
+  "best_minus": {
+    "visual": {
+      "all": {
+        "queries": 4838,
+        "delta": 0.033,
+        "low": 0.0291,
+        "high": 0.037
+      },
+      "v3_computer_science/en": {
+        "queries": 215,
+        "delta": 0.0278,
+        "low": 0.0161,
+        "high": 0.0397
+      },
+      "v3_computer_science/fr": {
+        "queries": 215,
+        "delta": 0.0431,
+        "low": 0.03,
+        "high": 0.057
+      },
+      "v3_energy/fr": {
+        "queries": 308,
+        "delta": 0.0297,
+        "low": 0.0161,
+        "high": 0.0434
+      },
+      "v3_energy/en": {
+        "queries": 308,
+        "delta": 0.0344,
+        "low": 0.0207,
+        "high": 0.0484
+      },
+      "v3_finance_en/en": {
+        "queries": 309,
+        "delta": 0.0274,
+        "low": 0.0149,
+        "high": 0.04
+      },
+      "v3_finance_en/fr": {
+        "queries": 309,
+        "delta": 0.0538,
+        "low": 0.0391,
+        "high": 0.0688
+      },
+      "v3_finance_fr/fr": {
+        "queries": 320,
+        "delta": 0.0425,
+        "low": 0.0275,
+        "high": 0.0577
+      },
+      "v3_finance_fr/en": {
+        "queries": 320,
+        "delta": 0.0371,
+        "low": 0.0217,
+        "high": 0.0528
+      },
+      "v3_hr/en": {
+        "queries": 318,
+        "delta": 0.0391,
+        "low": 0.0269,
+        "high": 0.0518
+      },
+      "v3_hr/fr": {
+        "queries": 318,
+        "delta": 0.0473,
+        "low": 0.0347,
+        "high": 0.0603
+      },
+      "v3_industrial/en": {
+        "queries": 283,
+        "delta": 0.0207,
+        "low": 0.0097,
+        "high": 0.0316
+      },
+      "v3_industrial/fr": {
+        "queries": 283,
+        "delta": 0.0424,
+        "low": 0.0289,
+        "high": 0.0563
+      },
+      "v3_pharmaceuticals/en": {
+        "queries": 364,
+        "delta": 0.0094,
+        "low": -0.0024,
+        "high": 0.0207
+      },
+      "v3_pharmaceuticals/fr": {
+        "queries": 364,
+        "delta": 0.0308,
+        "low": 0.0191,
+        "high": 0.0426
+      },
+      "v3_physics/fr": {
+        "queries": 302,
+        "delta": 0.018,
+        "low": 0.0051,
+        "high": 0.031
+      },
+      "v3_physics/en": {
+        "queries": 302,
+        "delta": 0.0282,
+        "low": 0.0148,
+        "high": 0.042
+      }
+    },
+    "rerank": {
+      "all": {
+        "queries": 4838,
+        "delta": -0.0007,
+        "low": -0.0046,
+        "high": 0.0031
+      },
+      "v3_computer_science/en": {
+        "queries": 215,
+        "delta": -0.0035,
+        "low": -0.0145,
+        "high": 0.0078
+      },
+      "v3_computer_science/fr": {
+        "queries": 215,
+        "delta": 0.0002,
+        "low": -0.0129,
+        "high": 0.0136
+      },
+      "v3_energy/fr": {
+        "queries": 308,
+        "delta": -0.0094,
+        "low": -0.0224,
+        "high": 0.0035
+      },
+      "v3_energy/en": {
+        "queries": 308,
+        "delta": -0.0127,
+        "low": -0.0274,
+        "high": 0.0016
+      },
+      "v3_finance_en/en": {
+        "queries": 309,
+        "delta": 0.0103,
+        "low": -0.0029,
+        "high": 0.0225
+      },
+      "v3_finance_en/fr": {
+        "queries": 309,
+        "delta": 0.0025,
+        "low": -0.0125,
+        "high": 0.0169
+      },
+      "v3_finance_fr/fr": {
+        "queries": 320,
+        "delta": -0.0069,
+        "low": -0.0206,
+        "high": 0.0068
+      },
+      "v3_finance_fr/en": {
+        "queries": 320,
+        "delta": -0.0099,
+        "low": -0.0242,
+        "high": 0.0042
+      },
+      "v3_hr/en": {
+        "queries": 318,
+        "delta": 0.0041,
+        "low": -0.0092,
+        "high": 0.0169
+      },
+      "v3_hr/fr": {
+        "queries": 318,
+        "delta": -0.0037,
+        "low": -0.0177,
+        "high": 0.0109
+      },
+      "v3_industrial/en": {
+        "queries": 283,
+        "delta": 0.0145,
+        "low": 0.0016,
+        "high": 0.0274
+      },
+      "v3_industrial/fr": {
+        "queries": 283,
+        "delta": 0.0054,
+        "low": -0.009,
+        "high": 0.0195
+      },
+      "v3_pharmaceuticals/en": {
+        "queries": 364,
+        "delta": -0.0055,
+        "low": -0.015,
+        "high": 0.0041
+      },
+      "v3_pharmaceuticals/fr": {
+        "queries": 364,
+        "delta": 0.0075,
+        "low": -0.0049,
+        "high": 0.0201
+      },
+      "v3_physics/fr": {
+        "queries": 302,
+        "delta": -0.0052,
+        "low": -0.0197,
+        "high": 0.0089
+      },
+      "v3_physics/en": {
+        "queries": 302,
+        "delta": 0.0018,
+        "low": -0.012,
+        "high": 0.0155
+      }
+    },
+    "dense": {
+      "all": {
+        "queries": 4838,
+        "delta": 0.1189,
+        "low": 0.11,
+        "high": 0.128
+      },
+      "v3_computer_science/en": {
+        "queries": 215,
+        "delta": 0.0548,
+        "low": 0.0349,
+        "high": 0.0751
+      },
+      "v3_computer_science/fr": {
+        "queries": 215,
+        "delta": 0.064,
+        "low": 0.0412,
+        "high": 0.0873
+      },
+      "v3_energy/fr": {
+        "queries": 308,
+        "delta": 0.0931,
+        "low": 0.0661,
+        "high": 0.1196
+      },
+      "v3_energy/en": {
+        "queries": 308,
+        "delta": 0.0954,
+        "low": 0.0684,
+        "high": 0.123
+      },
+      "v3_finance_en/en": {
+        "queries": 309,
+        "delta": 0.1825,
+        "low": 0.1538,
+        "high": 0.2118
+      },
+      "v3_finance_en/fr": {
+        "queries": 309,
+        "delta": 0.2028,
+        "low": 0.1704,
+        "high": 0.2352
+      },
+      "v3_finance_fr/fr": {
+        "queries": 320,
+        "delta": 0.1666,
+        "low": 0.1364,
+        "high": 0.199
+      },
+      "v3_finance_fr/en": {
+        "queries": 320,
+        "delta": 0.1587,
+        "low": 0.1297,
+        "high": 0.1898
+      },
+      "v3_hr/en": {
+        "queries": 318,
+        "delta": 0.1296,
+        "low": 0.1017,
+        "high": 0.1581
+      },
+      "v3_hr/fr": {
+        "queries": 318,
+        "delta": 0.1518,
+        "low": 0.1213,
+        "high": 0.1834
+      },
+      "v3_industrial/en": {
+        "queries": 283,
+        "delta": 0.1468,
+        "low": 0.1158,
+        "high": 0.1786
+      },
+      "v3_industrial/fr": {
+        "queries": 283,
+        "delta": 0.1697,
+        "low": 0.1349,
+        "high": 0.2045
+      },
+      "v3_pharmaceuticals/en": {
+        "queries": 364,
+        "delta": 0.075,
+        "low": 0.0554,
+        "high": 0.0949
+      },
+      "v3_pharmaceuticals/fr": {
+        "queries": 364,
+        "delta": 0.0976,
+        "low": 0.0759,
+        "high": 0.1199
+      },
+      "v3_physics/fr": {
+        "queries": 302,
+        "delta": 0.0443,
+        "low": 0.0234,
+        "high": 0.0645
+      },
+      "v3_physics/en": {
+        "queries": 302,
+        "delta": 0.0445,
+        "low": 0.0218,
+        "high": 0.0672
+      }
+    },
+    "bm25": {
+      "all": {
+        "queries": 4838,
+        "delta": 0.3273,
+        "low": 0.3175,
+        "high": 0.3373
+      },
+      "v3_computer_science/en": {
+        "queries": 215,
+        "delta": 0.1432,
+        "low": 0.1142,
+        "high": 0.173
+      },
+      "v3_computer_science/fr": {
+        "queries": 215,
+        "delta": 0.5348,
+        "low": 0.4916,
+        "high": 0.5773
+      },
+      "v3_energy/fr": {
+        "queries": 308,
+        "delta": 0.1546,
+        "low": 0.1256,
+        "high": 0.1835
+      },
+      "v3_energy/en": {
+        "queries": 308,
+        "delta": 0.6289,
+        "low": 0.591,
+        "high": 0.6652
+      },
+      "v3_finance_en/en": {
+        "queries": 309,
+        "delta": 0.2292,
+        "low": 0.1978,
+        "high": 0.2612
+      },
+      "v3_finance_en/fr": {
+        "queries": 309,
+        "delta": 0.5376,
+        "low": 0.5033,
+        "high": 0.5727
+      },
+      "v3_finance_fr/fr": {
+        "queries": 320,
+        "delta": 0.181,
+        "low": 0.1505,
+        "high": 0.2119
+      },
+      "v3_finance_fr/en": {
+        "queries": 320,
+        "delta": 0.4139,
+        "low": 0.376,
+        "high": 0.4521
+      },
+      "v3_hr/en": {
+        "queries": 318,
+        "delta": 0.1667,
+        "low": 0.1359,
+        "high": 0.1978
+      },
+      "v3_hr/fr": {
+        "queries": 318,
+        "delta": 0.5819,
+        "low": 0.5457,
+        "high": 0.6176
+      },
+      "v3_industrial/en": {
+        "queries": 283,
+        "delta": 0.1487,
+        "low": 0.1198,
+        "high": 0.1783
+      },
+      "v3_industrial/fr": {
+        "queries": 283,
+        "delta": 0.416,
+        "low": 0.3712,
+        "high": 0.4605
+      },
+      "v3_pharmaceuticals/en": {
+        "queries": 364,
+        "delta": 0.1129,
+        "low": 0.0906,
+        "high": 0.1349
+      },
+      "v3_pharmaceuticals/fr": {
+        "queries": 364,
+        "delta": 0.4313,
+        "low": 0.3951,
+        "high": 0.468
+      },
+      "v3_physics/fr": {
+        "queries": 302,
+        "delta": 0.1154,
+        "low": 0.0843,
+        "high": 0.1474
+      },
+      "v3_physics/en": {
+        "queries": 302,
+        "delta": 0.4571,
+        "low": 0.4223,
+        "high": 0.4909
+      }
+    },
+    "text": {
+      "all": {
+        "queries": 4838,
+        "delta": 0.1768,
+        "low": 0.1679,
+        "high": 0.1857
+      },
+      "v3_computer_science/en": {
+        "queries": 215,
+        "delta": 0.0789,
+        "low": 0.0564,
+        "high": 0.1023
+      },
+      "v3_computer_science/fr": {
+        "queries": 215,
+        "delta": 0.2604,
+        "low": 0.2225,
+        "high": 0.2977
+      },
+      "v3_energy/fr": {
+        "queries": 308,
+        "delta": 0.0751,
+        "low": 0.0513,
+        "high": 0.099
+      },
+      "v3_energy/en": {
+        "queries": 308,
+        "delta": 0.2552,
+        "low": 0.2211,
+        "high": 0.2901
+      },
+      "v3_finance_en/en": {
+        "queries": 309,
+        "delta": 0.1589,
+        "low": 0.1325,
+        "high": 0.1864
+      },
+      "v3_finance_en/fr": {
+        "queries": 309,
+        "delta": 0.2952,
+        "low": 0.2605,
+        "high": 0.3308
+      },
+      "v3_finance_fr/fr": {
+        "queries": 320,
+        "delta": 0.1241,
+        "low": 0.0973,
+        "high": 0.1519
+      },
+      "v3_finance_fr/en": {
+        "queries": 320,
+        "delta": 0.2623,
+        "low": 0.2278,
+        "high": 0.2981
+      },
+      "v3_hr/en": {
+        "queries": 318,
+        "delta": 0.1003,
+        "low": 0.0735,
+        "high": 0.1282
+      },
+      "v3_hr/fr": {
+        "queries": 318,
+        "delta": 0.3418,
+        "low": 0.3042,
+        "high": 0.3791
+      },
+      "v3_industrial/en": {
+        "queries": 283,
+        "delta": 0.1052,
+        "low": 0.0777,
+        "high": 0.1336
+      },
+      "v3_industrial/fr": {
+        "queries": 283,
+        "delta": 0.2347,
+        "low": 0.1973,
+        "high": 0.2726
+      },
+      "v3_pharmaceuticals/en": {
+        "queries": 364,
+        "delta": 0.0719,
+        "low": 0.0538,
+        "high": 0.0902
+      },
+      "v3_pharmaceuticals/fr": {
+        "queries": 364,
+        "delta": 0.2131,
+        "low": 0.1846,
+        "high": 0.243
+      },
+      "v3_physics/fr": {
+        "queries": 302,
+        "delta": 0.0545,
+        "low": 0.0284,
+        "high": 0.0815
+      },
+      "v3_physics/en": {
+        "queries": 302,
+        "delta": 0.1969,
+        "low": 0.1636,
+        "high": 0.2302
+      }
+    }
+  },
+  "baselines_match_saved_metrics": true,
+  "metrics": {
+    "visual": {
+      "v3_computer_science": {
+        "all": {
+          "queries": 430,
+          "ndcg@10": 0.7583,
+          "recall@5": 0.6475,
+          "recall@10": 0.7945,
+          "recall@20": 0.9059,
+          "recall@30": 0.943,
+          "recall@50": 0.9681,
+          "recall@100": 0.9883
+        },
+        "en": {
+          "queries": 215,
+          "ndcg@10": 0.7708,
+          "recall@5": 0.6565,
+          "recall@10": 0.8047,
+          "recall@20": 0.9056,
+          "recall@30": 0.9434,
+          "recall@50": 0.9725,
+          "recall@100": 0.9891
+        },
+        "fr": {
+          "queries": 215,
+          "ndcg@10": 0.7459,
+          "recall@5": 0.6385,
+          "recall@10": 0.7843,
+          "recall@20": 0.9062,
+          "recall@30": 0.9426,
+          "recall@50": 0.9637,
+          "recall@100": 0.9875
+        }
+      },
+      "v3_energy": {
+        "all": {
+          "queries": 616,
+          "ndcg@10": 0.6678,
+          "recall@5": 0.6397,
+          "recall@10": 0.7557,
+          "recall@20": 0.8418,
+          "recall@30": 0.8839,
+          "recall@50": 0.9189,
+          "recall@100": 0.9568
+        },
+        "en": {
+          "queries": 308,
+          "ndcg@10": 0.6522,
+          "recall@5": 0.6128,
+          "recall@10": 0.7505,
+          "recall@20": 0.8316,
+          "recall@30": 0.8797,
+          "recall@50": 0.9135,
+          "recall@100": 0.9552
+        },
+        "fr": {
+          "queries": 308,
+          "ndcg@10": 0.6835,
+          "recall@5": 0.6667,
+          "recall@10": 0.761,
+          "recall@20": 0.852,
+          "recall@30": 0.8881,
+          "recall@50": 0.9244,
+          "recall@100": 0.9583
+        }
+      },
+      "v3_finance_en": {
+        "all": {
+          "queries": 618,
+          "ndcg@10": 0.6521,
+          "recall@5": 0.5912,
+          "recall@10": 0.6954,
+          "recall@20": 0.7832,
+          "recall@30": 0.8328,
+          "recall@50": 0.8836,
+          "recall@100": 0.9315
+        },
+        "en": {
+          "queries": 309,
+          "ndcg@10": 0.6975,
+          "recall@5": 0.6211,
+          "recall@10": 0.731,
+          "recall@20": 0.8166,
+          "recall@30": 0.8598,
+          "recall@50": 0.9071,
+          "recall@100": 0.9461
+        },
+        "fr": {
+          "queries": 309,
+          "ndcg@10": 0.6067,
+          "recall@5": 0.5612,
+          "recall@10": 0.6598,
+          "recall@20": 0.7499,
+          "recall@30": 0.8058,
+          "recall@50": 0.8602,
+          "recall@100": 0.9169
+        }
+      },
+      "v3_finance_fr": {
+        "all": {
+          "queries": 640,
+          "ndcg@10": 0.4679,
+          "recall@5": 0.425,
+          "recall@10": 0.5547,
+          "recall@20": 0.6578,
+          "recall@30": 0.7135,
+          "recall@50": 0.7844,
+          "recall@100": 0.8691
+        },
+        "en": {
+          "queries": 320,
+          "ndcg@10": 0.4613,
+          "recall@5": 0.4277,
+          "recall@10": 0.5426,
+          "recall@20": 0.6484,
+          "recall@30": 0.6991,
+          "recall@50": 0.7699,
+          "recall@100": 0.8549
+        },
+        "fr": {
+          "queries": 320,
+          "ndcg@10": 0.4744,
+          "recall@5": 0.4224,
+          "recall@10": 0.5668,
+          "recall@20": 0.6673,
+          "recall@30": 0.7279,
+          "recall@50": 0.799,
+          "recall@100": 0.8833
+        }
+      },
+      "v3_hr": {
+        "all": {
+          "queries": 636,
+          "ndcg@10": 0.6151,
+          "recall@5": 0.523,
+          "recall@10": 0.661,
+          "recall@20": 0.7692,
+          "recall@30": 0.8241,
+          "recall@50": 0.8726,
+          "recall@100": 0.9344
+        },
+        "en": {
+          "queries": 318,
+          "ndcg@10": 0.6412,
+          "recall@5": 0.5459,
+          "recall@10": 0.6866,
+          "recall@20": 0.7903,
+          "recall@30": 0.8464,
+          "recall@50": 0.8973,
+          "recall@100": 0.9481
+        },
+        "fr": {
+          "queries": 318,
+          "ndcg@10": 0.589,
+          "recall@5": 0.5002,
+          "recall@10": 0.6354,
+          "recall@20": 0.7481,
+          "recall@30": 0.8018,
+          "recall@50": 0.8479,
+          "recall@100": 0.9206
+        }
+      },
+      "v3_industrial": {
+        "all": {
+          "queries": 566,
+          "ndcg@10": 0.5508,
+          "recall@5": 0.4885,
+          "recall@10": 0.5642,
+          "recall@20": 0.6502,
+          "recall@30": 0.7067,
+          "recall@50": 0.7629,
+          "recall@100": 0.8341
+        },
+        "en": {
+          "queries": 283,
+          "ndcg@10": 0.5863,
+          "recall@5": 0.5195,
+          "recall@10": 0.5932,
+          "recall@20": 0.6755,
+          "recall@30": 0.7269,
+          "recall@50": 0.7858,
+          "recall@100": 0.859
+        },
+        "fr": {
+          "queries": 283,
+          "ndcg@10": 0.5154,
+          "recall@5": 0.4576,
+          "recall@10": 0.5353,
+          "recall@20": 0.6249,
+          "recall@30": 0.6865,
+          "recall@50": 0.7399,
+          "recall@100": 0.8093
+        }
+      },
+      "v3_pharmaceuticals": {
+        "all": {
+          "queries": 728,
+          "ndcg@10": 0.666,
+          "recall@5": 0.5907,
+          "recall@10": 0.695,
+          "recall@20": 0.7876,
+          "recall@30": 0.8362,
+          "recall@50": 0.883,
+          "recall@100": 0.925
+        },
+        "en": {
+          "queries": 364,
+          "ndcg@10": 0.6816,
+          "recall@5": 0.5978,
+          "recall@10": 0.7011,
+          "recall@20": 0.7987,
+          "recall@30": 0.8443,
+          "recall@50": 0.89,
+          "recall@100": 0.9293
+        },
+        "fr": {
+          "queries": 364,
+          "ndcg@10": 0.6505,
+          "recall@5": 0.5836,
+          "recall@10": 0.6889,
+          "recall@20": 0.7765,
+          "recall@30": 0.8281,
+          "recall@50": 0.8759,
+          "recall@100": 0.9208
+        }
+      },
+      "v3_physics": {
+        "all": {
+          "queries": 604,
+          "ndcg@10": 0.4913,
+          "recall@5": 0.3946,
+          "recall@10": 0.5203,
+          "recall@20": 0.6737,
+          "recall@30": 0.7432,
+          "recall@50": 0.8211,
+          "recall@100": 0.9099
+        },
+        "en": {
+          "queries": 302,
+          "ndcg@10": 0.4881,
+          "recall@5": 0.3988,
+          "recall@10": 0.5267,
+          "recall@20": 0.6743,
+          "recall@30": 0.7463,
+          "recall@50": 0.8252,
+          "recall@100": 0.9105
+        },
+        "fr": {
+          "queries": 302,
+          "ndcg@10": 0.4945,
+          "recall@5": 0.3903,
+          "recall@10": 0.5138,
+          "recall@20": 0.6731,
+          "recall@30": 0.7401,
+          "recall@50": 0.817,
+          "recall@100": 0.9094
+        }
+      }
+    },
+    "rerank": {
+      "v3_computer_science": {
+        "all": {
+          "queries": 430,
+          "ndcg@10": 0.7954,
+          "recall@5": 0.6762,
+          "recall@10": 0.8115,
+          "recall@20": 0.9059,
+          "recall@30": 0.943,
+          "recall@50": 0.9681,
+          "recall@100": 0.9883
+        },
+        "en": {
+          "queries": 215,
+          "ndcg@10": 0.8021,
+          "recall@5": 0.6796,
+          "recall@10": 0.8142,
+          "recall@20": 0.9056,
+          "recall@30": 0.9434,
+          "recall@50": 0.9725,
+          "recall@100": 0.9891
+        },
+        "fr": {
+          "queries": 215,
+          "ndcg@10": 0.7888,
+          "recall@5": 0.6728,
+          "recall@10": 0.8089,
+          "recall@20": 0.9062,
+          "recall@30": 0.9426,
+          "recall@50": 0.9637,
+          "recall@100": 0.9875
+        }
+      },
+      "v3_energy": {
+        "all": {
+          "queries": 616,
+          "ndcg@10": 0.7109,
+          "recall@5": 0.6801,
+          "recall@10": 0.7766,
+          "recall@20": 0.8418,
+          "recall@30": 0.8839,
+          "recall@50": 0.9189,
+          "recall@100": 0.9568
+        },
+        "en": {
+          "queries": 308,
+          "ndcg@10": 0.6993,
+          "recall@5": 0.6779,
+          "recall@10": 0.7655,
+          "recall@20": 0.8316,
+          "recall@30": 0.8797,
+          "recall@50": 0.9135,
+          "recall@100": 0.9552
+        },
+        "fr": {
+          "queries": 308,
+          "ndcg@10": 0.7225,
+          "recall@5": 0.6823,
+          "recall@10": 0.7878,
+          "recall@20": 0.852,
+          "recall@30": 0.8881,
+          "recall@50": 0.9244,
+          "recall@100": 0.9583
+        }
+      },
+      "v3_finance_en": {
+        "all": {
+          "queries": 618,
+          "ndcg@10": 0.6863,
+          "recall@5": 0.6062,
+          "recall@10": 0.7232,
+          "recall@20": 0.7832,
+          "recall@30": 0.8328,
+          "recall@50": 0.8836,
+          "recall@100": 0.9315
+        },
+        "en": {
+          "queries": 309,
+          "ndcg@10": 0.7146,
+          "recall@5": 0.6327,
+          "recall@10": 0.7485,
+          "recall@20": 0.8166,
+          "recall@30": 0.8598,
+          "recall@50": 0.9071,
+          "recall@100": 0.9461
+        },
+        "fr": {
+          "queries": 309,
+          "ndcg@10": 0.658,
+          "recall@5": 0.5797,
+          "recall@10": 0.698,
+          "recall@20": 0.7499,
+          "recall@30": 0.8058,
+          "recall@50": 0.8602,
+          "recall@100": 0.9169
+        }
+      },
+      "v3_finance_fr": {
+        "all": {
+          "queries": 640,
+          "ndcg@10": 0.5161,
+          "recall@5": 0.4844,
+          "recall@10": 0.5872,
+          "recall@20": 0.6578,
+          "recall@30": 0.7135,
+          "recall@50": 0.7844,
+          "recall@100": 0.8691
+        },
+        "en": {
+          "queries": 320,
+          "ndcg@10": 0.5084,
+          "recall@5": 0.4702,
+          "recall@10": 0.5789,
+          "recall@20": 0.6484,
+          "recall@30": 0.6991,
+          "recall@50": 0.7699,
+          "recall@100": 0.8549
+        },
+        "fr": {
+          "queries": 320,
+          "ndcg@10": 0.5237,
+          "recall@5": 0.4987,
+          "recall@10": 0.5955,
+          "recall@20": 0.6673,
+          "recall@30": 0.7279,
+          "recall@50": 0.799,
+          "recall@100": 0.8833
+        }
+      },
+      "v3_hr": {
+        "all": {
+          "queries": 636,
+          "ndcg@10": 0.6581,
+          "recall@5": 0.5741,
+          "recall@10": 0.6874,
+          "recall@20": 0.7692,
+          "recall@30": 0.8241,
+          "recall@50": 0.8726,
+          "recall@100": 0.9344
+        },
+        "en": {
+          "queries": 318,
+          "ndcg@10": 0.6762,
+          "recall@5": 0.5882,
+          "recall@10": 0.6995,
+          "recall@20": 0.7903,
+          "recall@30": 0.8464,
+          "recall@50": 0.8973,
+          "recall@100": 0.9481
+        },
+        "fr": {
+          "queries": 318,
+          "ndcg@10": 0.64,
+          "recall@5": 0.56,
+          "recall@10": 0.6754,
+          "recall@20": 0.7481,
+          "recall@30": 0.8018,
+          "recall@50": 0.8479,
+          "recall@100": 0.9206
+        }
+      },
+      "v3_industrial": {
+        "all": {
+          "queries": 566,
+          "ndcg@10": 0.5724,
+          "recall@5": 0.5131,
+          "recall@10": 0.5889,
+          "recall@20": 0.6502,
+          "recall@30": 0.7067,
+          "recall@50": 0.7629,
+          "recall@100": 0.8341
+        },
+        "en": {
+          "queries": 283,
+          "ndcg@10": 0.5925,
+          "recall@5": 0.5228,
+          "recall@10": 0.6122,
+          "recall@20": 0.6755,
+          "recall@30": 0.7269,
+          "recall@50": 0.7858,
+          "recall@100": 0.859
+        },
+        "fr": {
+          "queries": 283,
+          "ndcg@10": 0.5524,
+          "recall@5": 0.5035,
+          "recall@10": 0.5657,
+          "recall@20": 0.6249,
+          "recall@30": 0.6865,
+          "recall@50": 0.7399,
+          "recall@100": 0.8093
+        }
+      },
+      "v3_pharmaceuticals": {
+        "all": {
+          "queries": 728,
+          "ndcg@10": 0.6852,
+          "recall@5": 0.6133,
+          "recall@10": 0.7083,
+          "recall@20": 0.7876,
+          "recall@30": 0.8362,
+          "recall@50": 0.883,
+          "recall@100": 0.925
+        },
+        "en": {
+          "queries": 364,
+          "ndcg@10": 0.6965,
+          "recall@5": 0.6179,
+          "recall@10": 0.7138,
+          "recall@20": 0.7987,
+          "recall@30": 0.8443,
+          "recall@50": 0.89,
+          "recall@100": 0.9293
+        },
+        "fr": {
+          "queries": 364,
+          "ndcg@10": 0.6738,
+          "recall@5": 0.6087,
+          "recall@10": 0.7027,
+          "recall@20": 0.7765,
+          "recall@30": 0.8281,
+          "recall@50": 0.8759,
+          "recall@100": 0.9208
+        }
+      },
+      "v3_physics": {
+        "all": {
+          "queries": 604,
+          "ndcg@10": 0.5161,
+          "recall@5": 0.411,
+          "recall@10": 0.5406,
+          "recall@20": 0.6737,
+          "recall@30": 0.7432,
+          "recall@50": 0.8211,
+          "recall@100": 0.9099
+        },
+        "en": {
+          "queries": 302,
+          "ndcg@10": 0.5145,
+          "recall@5": 0.4113,
+          "recall@10": 0.5417,
+          "recall@20": 0.6743,
+          "recall@30": 0.7463,
+          "recall@50": 0.8252,
+          "recall@100": 0.9105
+        },
+        "fr": {
+          "queries": 302,
+          "ndcg@10": 0.5177,
+          "recall@5": 0.4107,
+          "recall@10": 0.5395,
+          "recall@20": 0.6731,
+          "recall@30": 0.7401,
+          "recall@50": 0.817,
+          "recall@100": 0.9094
+        }
+      }
+    },
+    "dense": {
+      "v3_computer_science": {
+        "all": {
+          "queries": 430,
+          "ndcg@10": 0.7344,
+          "recall@5": 0.6375,
+          "recall@10": 0.7646,
+          "recall@20": 0.8659,
+          "recall@30": 0.9023,
+          "recall@50": 0.9332,
+          "recall@100": 0.9719
+        },
+        "en": {
+          "queries": 215,
+          "ndcg@10": 0.7437,
+          "recall@5": 0.6425,
+          "recall@10": 0.7762,
+          "recall@20": 0.8708,
+          "recall@30": 0.9029,
+          "recall@50": 0.9347,
+          "recall@100": 0.9715
+        },
+        "fr": {
+          "queries": 215,
+          "ndcg@10": 0.725,
+          "recall@5": 0.6324,
+          "recall@10": 0.753,
+          "recall@20": 0.8609,
+          "recall@30": 0.9018,
+          "recall@50": 0.9316,
+          "recall@100": 0.9722
+        }
+      },
+      "v3_energy": {
+        "all": {
+          "queries": 616,
+          "ndcg@10": 0.6056,
+          "recall@5": 0.6059,
+          "recall@10": 0.696,
+          "recall@20": 0.8023,
+          "recall@30": 0.8393,
+          "recall@50": 0.8987,
+          "recall@100": 0.9475
+        },
+        "en": {
+          "queries": 308,
+          "ndcg@10": 0.5912,
+          "recall@5": 0.5934,
+          "recall@10": 0.687,
+          "recall@20": 0.7949,
+          "recall@30": 0.8331,
+          "recall@50": 0.8955,
+          "recall@100": 0.9458
+        },
+        "fr": {
+          "queries": 308,
+          "ndcg@10": 0.6201,
+          "recall@5": 0.6184,
+          "recall@10": 0.705,
+          "recall@20": 0.8097,
+          "recall@30": 0.8454,
+          "recall@50": 0.9018,
+          "recall@100": 0.9492
+        }
+      },
+      "v3_finance_en": {
+        "all": {
+          "queries": 618,
+          "ndcg@10": 0.5001,
+          "recall@5": 0.4573,
+          "recall@10": 0.5684,
+          "recall@20": 0.6607,
+          "recall@30": 0.7117,
+          "recall@50": 0.7737,
+          "recall@100": 0.8447
+        },
+        "en": {
+          "queries": 309,
+          "ndcg@10": 0.5424,
+          "recall@5": 0.4967,
+          "recall@10": 0.6108,
+          "recall@20": 0.692,
+          "recall@30": 0.7376,
+          "recall@50": 0.7999,
+          "recall@100": 0.8668
+        },
+        "fr": {
+          "queries": 309,
+          "ndcg@10": 0.4577,
+          "recall@5": 0.4179,
+          "recall@10": 0.5261,
+          "recall@20": 0.6295,
+          "recall@30": 0.6857,
+          "recall@50": 0.7474,
+          "recall@100": 0.8227
+        }
+      },
+      "v3_finance_fr": {
+        "all": {
+          "queries": 640,
+          "ndcg@10": 0.345,
+          "recall@5": 0.3169,
+          "recall@10": 0.4129,
+          "recall@20": 0.5159,
+          "recall@30": 0.5776,
+          "recall@50": 0.6644,
+          "recall@100": 0.7568
+        },
+        "en": {
+          "queries": 320,
+          "ndcg@10": 0.3397,
+          "recall@5": 0.3082,
+          "recall@10": 0.4154,
+          "recall@20": 0.5012,
+          "recall@30": 0.5666,
+          "recall@50": 0.6497,
+          "recall@100": 0.7514
+        },
+        "fr": {
+          "queries": 320,
+          "ndcg@10": 0.3503,
+          "recall@5": 0.3257,
+          "recall@10": 0.4103,
+          "recall@20": 0.5305,
+          "recall@30": 0.5886,
+          "recall@50": 0.679,
+          "recall@100": 0.7623
+        }
+      },
+      "v3_hr": {
+        "all": {
+          "queries": 636,
+          "ndcg@10": 0.5176,
+          "recall@5": 0.4471,
+          "recall@10": 0.5889,
+          "recall@20": 0.6922,
+          "recall@30": 0.7501,
+          "recall@50": 0.8164,
+          "recall@100": 0.8848
+        },
+        "en": {
+          "queries": 318,
+          "ndcg@10": 0.5507,
+          "recall@5": 0.4689,
+          "recall@10": 0.6154,
+          "recall@20": 0.715,
+          "recall@30": 0.7763,
+          "recall@50": 0.8439,
+          "recall@100": 0.9019
+        },
+        "fr": {
+          "queries": 318,
+          "ndcg@10": 0.4845,
+          "recall@5": 0.4252,
+          "recall@10": 0.5623,
+          "recall@20": 0.6694,
+          "recall@30": 0.7239,
+          "recall@50": 0.7889,
+          "recall@100": 0.8678
+        }
+      },
+      "v3_industrial": {
+        "all": {
+          "queries": 566,
+          "ndcg@10": 0.4242,
+          "recall@5": 0.3901,
+          "recall@10": 0.4657,
+          "recall@20": 0.5651,
+          "recall@30": 0.6178,
+          "recall@50": 0.677,
+          "recall@100": 0.7702
+        },
+        "en": {
+          "queries": 283,
+          "ndcg@10": 0.4602,
+          "recall@5": 0.4253,
+          "recall@10": 0.5018,
+          "recall@20": 0.6018,
+          "recall@30": 0.6497,
+          "recall@50": 0.7101,
+          "recall@100": 0.7974
+        },
+        "fr": {
+          "queries": 283,
+          "ndcg@10": 0.3881,
+          "recall@5": 0.3549,
+          "recall@10": 0.4296,
+          "recall@20": 0.5283,
+          "recall@30": 0.5858,
+          "recall@50": 0.644,
+          "recall@100": 0.7429
+        }
+      },
+      "v3_pharmaceuticals": {
+        "all": {
+          "queries": 728,
+          "ndcg@10": 0.5999,
+          "recall@5": 0.5432,
+          "recall@10": 0.6501,
+          "recall@20": 0.7529,
+          "recall@30": 0.8069,
+          "recall@50": 0.8632,
+          "recall@100": 0.9173
+        },
+        "en": {
+          "queries": 364,
+          "ndcg@10": 0.616,
+          "recall@5": 0.5627,
+          "recall@10": 0.6727,
+          "recall@20": 0.7679,
+          "recall@30": 0.8244,
+          "recall@50": 0.8795,
+          "recall@100": 0.9271
+        },
+        "fr": {
+          "queries": 364,
+          "ndcg@10": 0.5837,
+          "recall@5": 0.5237,
+          "recall@10": 0.6275,
+          "recall@20": 0.7379,
+          "recall@30": 0.7893,
+          "recall@50": 0.8469,
+          "recall@100": 0.9076
+        }
+      },
+      "v3_physics": {
+        "all": {
+          "queries": 604,
+          "ndcg@10": 0.47,
+          "recall@5": 0.3722,
+          "recall@10": 0.5026,
+          "recall@20": 0.6446,
+          "recall@30": 0.7273,
+          "recall@50": 0.8057,
+          "recall@100": 0.8915
+        },
+        "en": {
+          "queries": 302,
+          "ndcg@10": 0.4718,
+          "recall@5": 0.3719,
+          "recall@10": 0.5022,
+          "recall@20": 0.6437,
+          "recall@30": 0.7226,
+          "recall@50": 0.8067,
+          "recall@100": 0.8924
+        },
+        "fr": {
+          "queries": 302,
+          "ndcg@10": 0.4682,
+          "recall@5": 0.3725,
+          "recall@10": 0.503,
+          "recall@20": 0.6454,
+          "recall@30": 0.7321,
+          "recall@50": 0.8048,
+          "recall@100": 0.8905
+        }
+      }
+    },
+    "bm25": {
+      "v3_computer_science": {
+        "all": {
+          "queries": 430,
+          "ndcg@10": 0.4548,
+          "recall@5": 0.3945,
+          "recall@10": 0.4929,
+          "recall@20": 0.5845,
+          "recall@30": 0.63,
+          "recall@50": 0.6825,
+          "recall@100": 0.7626
+        },
+        "en": {
+          "queries": 215,
+          "ndcg@10": 0.6554,
+          "recall@5": 0.5497,
+          "recall@10": 0.6878,
+          "recall@20": 0.7802,
+          "recall@30": 0.8165,
+          "recall@50": 0.8713,
+          "recall@100": 0.9242
+        },
+        "fr": {
+          "queries": 215,
+          "ndcg@10": 0.2542,
+          "recall@5": 0.2392,
+          "recall@10": 0.2981,
+          "recall@20": 0.3888,
+          "recall@30": 0.4435,
+          "recall@50": 0.4937,
+          "recall@100": 0.601
+        }
+      },
+      "v3_energy": {
+        "all": {
+          "queries": 616,
+          "ndcg@10": 0.3081,
+          "recall@5": 0.293,
+          "recall@10": 0.3598,
+          "recall@20": 0.4354,
+          "recall@30": 0.4707,
+          "recall@50": 0.5119,
+          "recall@100": 0.6559
+        },
+        "en": {
+          "queries": 308,
+          "ndcg@10": 0.0576,
+          "recall@5": 0.0518,
+          "recall@10": 0.0711,
+          "recall@20": 0.1095,
+          "recall@30": 0.1436,
+          "recall@50": 0.1765,
+          "recall@100": 0.4083
+        },
+        "fr": {
+          "queries": 308,
+          "ndcg@10": 0.5586,
+          "recall@5": 0.5342,
+          "recall@10": 0.6486,
+          "recall@20": 0.7612,
+          "recall@30": 0.7979,
+          "recall@50": 0.8473,
+          "recall@100": 0.9036
+        }
+      },
+      "v3_finance_en": {
+        "all": {
+          "queries": 618,
+          "ndcg@10": 0.3093,
+          "recall@5": 0.2832,
+          "recall@10": 0.3734,
+          "recall@20": 0.4683,
+          "recall@30": 0.5453,
+          "recall@50": 0.6218,
+          "recall@100": 0.7139
+        },
+        "en": {
+          "queries": 309,
+          "ndcg@10": 0.4957,
+          "recall@5": 0.4576,
+          "recall@10": 0.5627,
+          "recall@20": 0.6479,
+          "recall@30": 0.715,
+          "recall@50": 0.788,
+          "recall@100": 0.8586
+        },
+        "fr": {
+          "queries": 309,
+          "ndcg@10": 0.1229,
+          "recall@5": 0.1087,
+          "recall@10": 0.184,
+          "recall@20": 0.2887,
+          "recall@30": 0.3757,
+          "recall@50": 0.4556,
+          "recall@100": 0.5693
+        }
+      },
+      "v3_finance_fr": {
+        "all": {
+          "queries": 640,
+          "ndcg@10": 0.2102,
+          "recall@5": 0.187,
+          "recall@10": 0.2691,
+          "recall@20": 0.3581,
+          "recall@30": 0.4103,
+          "recall@50": 0.4772,
+          "recall@100": 0.5797
+        },
+        "en": {
+          "queries": 320,
+          "ndcg@10": 0.0845,
+          "recall@5": 0.0702,
+          "recall@10": 0.1268,
+          "recall@20": 0.1893,
+          "recall@30": 0.2341,
+          "recall@50": 0.2862,
+          "recall@100": 0.3812
+        },
+        "fr": {
+          "queries": 320,
+          "ndcg@10": 0.3359,
+          "recall@5": 0.3037,
+          "recall@10": 0.4114,
+          "recall@20": 0.527,
+          "recall@30": 0.5866,
+          "recall@50": 0.6683,
+          "recall@100": 0.7782
+        }
+      },
+      "v3_hr": {
+        "all": {
+          "queries": 636,
+          "ndcg@10": 0.284,
+          "recall@5": 0.2478,
+          "recall@10": 0.3265,
+          "recall@20": 0.4047,
+          "recall@30": 0.4634,
+          "recall@50": 0.5372,
+          "recall@100": 0.643
+        },
+        "en": {
+          "queries": 318,
+          "ndcg@10": 0.5136,
+          "recall@5": 0.4514,
+          "recall@10": 0.5625,
+          "recall@20": 0.6747,
+          "recall@30": 0.7476,
+          "recall@50": 0.8189,
+          "recall@100": 0.8892
+        },
+        "fr": {
+          "queries": 318,
+          "ndcg@10": 0.0544,
+          "recall@5": 0.0441,
+          "recall@10": 0.0905,
+          "recall@20": 0.1346,
+          "recall@30": 0.1792,
+          "recall@50": 0.2556,
+          "recall@100": 0.3967
+        }
+      },
+      "v3_industrial": {
+        "all": {
+          "queries": 566,
+          "ndcg@10": 0.3001,
+          "recall@5": 0.2842,
+          "recall@10": 0.3415,
+          "recall@20": 0.3944,
+          "recall@30": 0.4291,
+          "recall@50": 0.4853,
+          "recall@100": 0.5485
+        },
+        "en": {
+          "queries": 283,
+          "ndcg@10": 0.4583,
+          "recall@5": 0.428,
+          "recall@10": 0.5027,
+          "recall@20": 0.5763,
+          "recall@30": 0.6163,
+          "recall@50": 0.6761,
+          "recall@100": 0.746
+        },
+        "fr": {
+          "queries": 283,
+          "ndcg@10": 0.1418,
+          "recall@5": 0.1405,
+          "recall@10": 0.1802,
+          "recall@20": 0.2125,
+          "recall@30": 0.2418,
+          "recall@50": 0.2945,
+          "recall@100": 0.3511
+        }
+      },
+      "v3_pharmaceuticals": {
+        "all": {
+          "queries": 728,
+          "ndcg@10": 0.414,
+          "recall@5": 0.3801,
+          "recall@10": 0.459,
+          "recall@20": 0.5388,
+          "recall@30": 0.5852,
+          "recall@50": 0.6437,
+          "recall@100": 0.7094
+        },
+        "en": {
+          "queries": 364,
+          "ndcg@10": 0.5781,
+          "recall@5": 0.5164,
+          "recall@10": 0.6168,
+          "recall@20": 0.7068,
+          "recall@30": 0.7495,
+          "recall@50": 0.8111,
+          "recall@100": 0.8585
+        },
+        "fr": {
+          "queries": 364,
+          "ndcg@10": 0.25,
+          "recall@5": 0.2438,
+          "recall@10": 0.3012,
+          "recall@20": 0.3709,
+          "recall@30": 0.4209,
+          "recall@50": 0.4763,
+          "recall@100": 0.5602
+        }
+      },
+      "v3_physics": {
+        "all": {
+          "queries": 604,
+          "ndcg@10": 0.2282,
+          "recall@5": 0.1709,
+          "recall@10": 0.249,
+          "recall@20": 0.3458,
+          "recall@30": 0.4024,
+          "recall@50": 0.4782,
+          "recall@100": 0.5816
+        },
+        "en": {
+          "queries": 302,
+          "ndcg@10": 0.0592,
+          "recall@5": 0.038,
+          "recall@10": 0.0839,
+          "recall@20": 0.1631,
+          "recall@30": 0.2113,
+          "recall@50": 0.2966,
+          "recall@100": 0.4231
+        },
+        "fr": {
+          "queries": 302,
+          "ndcg@10": 0.3971,
+          "recall@5": 0.3037,
+          "recall@10": 0.4141,
+          "recall@20": 0.5286,
+          "recall@30": 0.5935,
+          "recall@50": 0.6598,
+          "recall@100": 0.7401
+        }
+      }
+    },
+    "text": {
+      "v3_computer_science": {
+        "all": {
+          "queries": 430,
+          "ndcg@10": 0.6241,
+          "recall@5": 0.5413,
+          "recall@10": 0.6649,
+          "recall@20": 0.7831,
+          "recall@30": 0.8559,
+          "recall@50": 0.9238,
+          "recall@100": 0.9606
+        },
+        "en": {
+          "queries": 215,
+          "ndcg@10": 0.7197,
+          "recall@5": 0.625,
+          "recall@10": 0.747,
+          "recall@20": 0.8501,
+          "recall@30": 0.8961,
+          "recall@50": 0.9434,
+          "recall@100": 0.967
+        },
+        "fr": {
+          "queries": 215,
+          "ndcg@10": 0.5285,
+          "recall@5": 0.4576,
+          "recall@10": 0.5828,
+          "recall@20": 0.7161,
+          "recall@30": 0.8158,
+          "recall@50": 0.9043,
+          "recall@100": 0.9542
+        }
+      },
+      "v3_energy": {
+        "all": {
+          "queries": 616,
+          "ndcg@10": 0.5347,
+          "recall@5": 0.5242,
+          "recall@10": 0.6586,
+          "recall@20": 0.7561,
+          "recall@30": 0.8081,
+          "recall@50": 0.8664,
+          "recall@100": 0.9269
+        },
+        "en": {
+          "queries": 308,
+          "ndcg@10": 0.4313,
+          "recall@5": 0.4228,
+          "recall@10": 0.5828,
+          "recall@20": 0.7058,
+          "recall@30": 0.7622,
+          "recall@50": 0.8293,
+          "recall@100": 0.9054
+        },
+        "fr": {
+          "queries": 308,
+          "ndcg@10": 0.638,
+          "recall@5": 0.6255,
+          "recall@10": 0.7344,
+          "recall@20": 0.8064,
+          "recall@30": 0.854,
+          "recall@50": 0.9036,
+          "recall@100": 0.9485
+        }
+      },
+      "v3_finance_en": {
+        "all": {
+          "queries": 618,
+          "ndcg@10": 0.4657,
+          "recall@5": 0.43,
+          "recall@10": 0.5412,
+          "recall@20": 0.651,
+          "recall@30": 0.6968,
+          "recall@50": 0.7665,
+          "recall@100": 0.8446
+        },
+        "en": {
+          "queries": 309,
+          "ndcg@10": 0.566,
+          "recall@5": 0.518,
+          "recall@10": 0.6328,
+          "recall@20": 0.733,
+          "recall@30": 0.7643,
+          "recall@50": 0.824,
+          "recall@100": 0.8933
+        },
+        "fr": {
+          "queries": 309,
+          "ndcg@10": 0.3653,
+          "recall@5": 0.342,
+          "recall@10": 0.4495,
+          "recall@20": 0.5691,
+          "recall@30": 0.6293,
+          "recall@50": 0.7091,
+          "recall@100": 0.7959
+        }
+      },
+      "v3_finance_fr": {
+        "all": {
+          "queries": 640,
+          "ndcg@10": 0.3144,
+          "recall@5": 0.2796,
+          "recall@10": 0.3933,
+          "recall@20": 0.5184,
+          "recall@30": 0.5775,
+          "recall@50": 0.665,
+          "recall@100": 0.7693
+        },
+        "en": {
+          "queries": 320,
+          "ndcg@10": 0.2361,
+          "recall@5": 0.2092,
+          "recall@10": 0.308,
+          "recall@20": 0.4433,
+          "recall@30": 0.5038,
+          "recall@50": 0.5962,
+          "recall@100": 0.7056
+        },
+        "fr": {
+          "queries": 320,
+          "ndcg@10": 0.3927,
+          "recall@5": 0.35,
+          "recall@10": 0.4785,
+          "recall@20": 0.5936,
+          "recall@30": 0.6512,
+          "recall@50": 0.7338,
+          "recall@100": 0.833
+        }
+      },
+      "v3_hr": {
+        "all": {
+          "queries": 636,
+          "ndcg@10": 0.4372,
+          "recall@5": 0.3767,
+          "recall@10": 0.4956,
+          "recall@20": 0.6539,
+          "recall@30": 0.7313,
+          "recall@50": 0.796,
+          "recall@100": 0.8771
+        },
+        "en": {
+          "queries": 318,
+          "ndcg@10": 0.58,
+          "recall@5": 0.5024,
+          "recall@10": 0.6383,
+          "recall@20": 0.7615,
+          "recall@30": 0.8192,
+          "recall@50": 0.871,
+          "recall@100": 0.9274
+        },
+        "fr": {
+          "queries": 318,
+          "ndcg@10": 0.2945,
+          "recall@5": 0.251,
+          "recall@10": 0.3529,
+          "recall@20": 0.5463,
+          "recall@30": 0.6433,
+          "recall@50": 0.7209,
+          "recall@100": 0.8268
+        }
+      },
+      "v3_industrial": {
+        "all": {
+          "queries": 566,
+          "ndcg@10": 0.4125,
+          "recall@5": 0.3678,
+          "recall@10": 0.4657,
+          "recall@20": 0.5591,
+          "recall@30": 0.6071,
+          "recall@50": 0.6713,
+          "recall@100": 0.7522
+        },
+        "en": {
+          "queries": 283,
+          "ndcg@10": 0.5018,
+          "recall@5": 0.4406,
+          "recall@10": 0.5354,
+          "recall@20": 0.629,
+          "recall@30": 0.6753,
+          "recall@50": 0.7296,
+          "recall@100": 0.7987
+        },
+        "fr": {
+          "queries": 283,
+          "ndcg@10": 0.3231,
+          "recall@5": 0.295,
+          "recall@10": 0.396,
+          "recall@20": 0.4892,
+          "recall@30": 0.5389,
+          "recall@50": 0.613,
+          "recall@100": 0.7057
+        }
+      },
+      "v3_pharmaceuticals": {
+        "all": {
+          "queries": 728,
+          "ndcg@10": 0.5437,
+          "recall@5": 0.4986,
+          "recall@10": 0.6094,
+          "recall@20": 0.7188,
+          "recall@30": 0.7771,
+          "recall@50": 0.8367,
+          "recall@100": 0.8976
+        },
+        "en": {
+          "queries": 364,
+          "ndcg@10": 0.6191,
+          "recall@5": 0.5606,
+          "recall@10": 0.6722,
+          "recall@20": 0.7696,
+          "recall@30": 0.8171,
+          "recall@50": 0.8676,
+          "recall@100": 0.9217
+        },
+        "fr": {
+          "queries": 364,
+          "ndcg@10": 0.4682,
+          "recall@5": 0.4366,
+          "recall@10": 0.5466,
+          "recall@20": 0.6679,
+          "recall@30": 0.7372,
+          "recall@50": 0.8058,
+          "recall@100": 0.8736
+        }
+      },
+      "v3_physics": {
+        "all": {
+          "queries": 604,
+          "ndcg@10": 0.3887,
+          "recall@5": 0.317,
+          "recall@10": 0.431,
+          "recall@20": 0.5635,
+          "recall@30": 0.6371,
+          "recall@50": 0.7398,
+          "recall@100": 0.8497
+        },
+        "en": {
+          "queries": 302,
+          "ndcg@10": 0.3194,
+          "recall@5": 0.2727,
+          "recall@10": 0.3736,
+          "recall@20": 0.5065,
+          "recall@30": 0.6017,
+          "recall@50": 0.7104,
+          "recall@100": 0.8301
+        },
+        "fr": {
+          "queries": 302,
+          "ndcg@10": 0.458,
+          "recall@5": 0.3614,
+          "recall@10": 0.4884,
+          "recall@20": 0.6204,
+          "recall@30": 0.6725,
+          "recall@50": 0.7693,
+          "recall@100": 0.8693
+        }
+      }
+    },
+    "best": {
+      "v3_computer_science": {
+        "all": {
+          "queries": 430,
+          "ndcg@10": 0.7938,
+          "recall@5": 0.6775,
+          "recall@10": 0.816,
+          "recall@20": 0.9059,
+          "recall@30": 0.943,
+          "recall@50": 0.9681,
+          "recall@100": 0.9883
+        },
+        "en": {
+          "queries": 215,
+          "ndcg@10": 0.7986,
+          "recall@5": 0.6837,
+          "recall@10": 0.8173,
+          "recall@20": 0.9056,
+          "recall@30": 0.9434,
+          "recall@50": 0.9725,
+          "recall@100": 0.9891
+        },
+        "fr": {
+          "queries": 215,
+          "ndcg@10": 0.789,
+          "recall@5": 0.6712,
+          "recall@10": 0.8148,
+          "recall@20": 0.9062,
+          "recall@30": 0.9426,
+          "recall@50": 0.9637,
+          "recall@100": 0.9875
+        }
+      },
+      "v3_energy": {
+        "all": {
+          "queries": 616,
+          "ndcg@10": 0.6999,
+          "recall@5": 0.6844,
+          "recall@10": 0.7767,
+          "recall@20": 0.8418,
+          "recall@30": 0.8839,
+          "recall@50": 0.9189,
+          "recall@100": 0.9568
+        },
+        "en": {
+          "queries": 308,
+          "ndcg@10": 0.6865,
+          "recall@5": 0.6702,
+          "recall@10": 0.7645,
+          "recall@20": 0.8316,
+          "recall@30": 0.8797,
+          "recall@50": 0.9135,
+          "recall@100": 0.9552
+        },
+        "fr": {
+          "queries": 308,
+          "ndcg@10": 0.7132,
+          "recall@5": 0.6987,
+          "recall@10": 0.789,
+          "recall@20": 0.852,
+          "recall@30": 0.8881,
+          "recall@50": 0.9244,
+          "recall@100": 0.9583
+        }
+      },
+      "v3_finance_en": {
+        "all": {
+          "queries": 618,
+          "ndcg@10": 0.6927,
+          "recall@5": 0.6293,
+          "recall@10": 0.7254,
+          "recall@20": 0.7832,
+          "recall@30": 0.8328,
+          "recall@50": 0.8836,
+          "recall@100": 0.9315
+        },
+        "en": {
+          "queries": 309,
+          "ndcg@10": 0.7249,
+          "recall@5": 0.655,
+          "recall@10": 0.7529,
+          "recall@20": 0.8166,
+          "recall@30": 0.8598,
+          "recall@50": 0.9071,
+          "recall@100": 0.9461
+        },
+        "fr": {
+          "queries": 309,
+          "ndcg@10": 0.6605,
+          "recall@5": 0.6036,
+          "recall@10": 0.698,
+          "recall@20": 0.7499,
+          "recall@30": 0.8058,
+          "recall@50": 0.8602,
+          "recall@100": 0.9169
+        }
+      },
+      "v3_finance_fr": {
+        "all": {
+          "queries": 640,
+          "ndcg@10": 0.5077,
+          "recall@5": 0.4756,
+          "recall@10": 0.5869,
+          "recall@20": 0.6578,
+          "recall@30": 0.7135,
+          "recall@50": 0.7844,
+          "recall@100": 0.8691
+        },
+        "en": {
+          "queries": 320,
+          "ndcg@10": 0.4984,
+          "recall@5": 0.471,
+          "recall@10": 0.573,
+          "recall@20": 0.6484,
+          "recall@30": 0.6991,
+          "recall@50": 0.7699,
+          "recall@100": 0.8549
+        },
+        "fr": {
+          "queries": 320,
+          "ndcg@10": 0.5169,
+          "recall@5": 0.4802,
+          "recall@10": 0.6007,
+          "recall@20": 0.6673,
+          "recall@30": 0.7279,
+          "recall@50": 0.799,
+          "recall@100": 0.8833
+        }
+      },
+      "v3_hr": {
+        "all": {
+          "queries": 636,
+          "ndcg@10": 0.6583,
+          "recall@5": 0.5586,
+          "recall@10": 0.6901,
+          "recall@20": 0.7692,
+          "recall@30": 0.8241,
+          "recall@50": 0.8726,
+          "recall@100": 0.9344
+        },
+        "en": {
+          "queries": 318,
+          "ndcg@10": 0.6803,
+          "recall@5": 0.5777,
+          "recall@10": 0.7134,
+          "recall@20": 0.7903,
+          "recall@30": 0.8464,
+          "recall@50": 0.8973,
+          "recall@100": 0.9481
+        },
+        "fr": {
+          "queries": 318,
+          "ndcg@10": 0.6363,
+          "recall@5": 0.5394,
+          "recall@10": 0.6669,
+          "recall@20": 0.7481,
+          "recall@30": 0.8018,
+          "recall@50": 0.8479,
+          "recall@100": 0.9206
+        }
+      },
+      "v3_industrial": {
+        "all": {
+          "queries": 566,
+          "ndcg@10": 0.5824,
+          "recall@5": 0.5112,
+          "recall@10": 0.594,
+          "recall@20": 0.6502,
+          "recall@30": 0.7067,
+          "recall@50": 0.7629,
+          "recall@100": 0.8341
+        },
+        "en": {
+          "queries": 283,
+          "ndcg@10": 0.607,
+          "recall@5": 0.5342,
+          "recall@10": 0.6129,
+          "recall@20": 0.6755,
+          "recall@30": 0.7269,
+          "recall@50": 0.7858,
+          "recall@100": 0.859
+        },
+        "fr": {
+          "queries": 283,
+          "ndcg@10": 0.5578,
+          "recall@5": 0.4882,
+          "recall@10": 0.575,
+          "recall@20": 0.6249,
+          "recall@30": 0.6865,
+          "recall@50": 0.7399,
+          "recall@100": 0.8093
+        }
+      },
+      "v3_pharmaceuticals": {
+        "all": {
+          "queries": 728,
+          "ndcg@10": 0.6862,
+          "recall@5": 0.6132,
+          "recall@10": 0.7081,
+          "recall@20": 0.7876,
+          "recall@30": 0.8362,
+          "recall@50": 0.883,
+          "recall@100": 0.925
+        },
+        "en": {
+          "queries": 364,
+          "ndcg@10": 0.691,
+          "recall@5": 0.618,
+          "recall@10": 0.7101,
+          "recall@20": 0.7987,
+          "recall@30": 0.8443,
+          "recall@50": 0.89,
+          "recall@100": 0.9293
+        },
+        "fr": {
+          "queries": 364,
+          "ndcg@10": 0.6813,
+          "recall@5": 0.6084,
+          "recall@10": 0.7061,
+          "recall@20": 0.7765,
+          "recall@30": 0.8281,
+          "recall@50": 0.8759,
+          "recall@100": 0.9208
+        }
+      },
+      "v3_physics": {
+        "all": {
+          "queries": 604,
+          "ndcg@10": 0.5144,
+          "recall@5": 0.395,
+          "recall@10": 0.5484,
+          "recall@20": 0.6737,
+          "recall@30": 0.7432,
+          "recall@50": 0.8211,
+          "recall@100": 0.9099
+        },
+        "en": {
+          "queries": 302,
+          "ndcg@10": 0.5163,
+          "recall@5": 0.3937,
+          "recall@10": 0.5536,
+          "recall@20": 0.6743,
+          "recall@30": 0.7463,
+          "recall@50": 0.8252,
+          "recall@100": 0.9105
+        },
+        "fr": {
+          "queries": 302,
+          "ndcg@10": 0.5125,
+          "recall@5": 0.3963,
+          "recall@10": 0.5432,
+          "recall@20": 0.6731,
+          "recall@30": 0.7401,
+          "recall@50": 0.817,
+          "recall@100": 0.9094
+        }
+      }
+    }
+  }
+}

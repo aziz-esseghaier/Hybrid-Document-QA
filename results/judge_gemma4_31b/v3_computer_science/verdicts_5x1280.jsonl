@@ -1,0 +1,200 @@
+{"query_id": "v3_computer_science/1", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 12.8, "prompt_tokens": 311, "finite": true}
+{"query_id": "v3_computer_science/10", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 8.82, "prompt_tokens": 313, "finite": true}
+{"query_id": "v3_computer_science/105", "language": "en", "setting": "5x1280", "label": "partially correct", "auto": false, "attempts": 1, "seconds": 10.84, "prompt_tokens": 343, "finite": true}
+{"query_id": "v3_computer_science/107", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 9.84, "prompt_tokens": 420, "finite": true}
+{"query_id": "v3_computer_science/108", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 10.31, "prompt_tokens": 268, "finite": true}
+{"query_id": "v3_computer_science/109", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 7.92, "prompt_tokens": 240, "finite": true}
+{"query_id": "v3_computer_science/111", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 7.52, "prompt_tokens": 240, "finite": true}
+{"query_id": "v3_computer_science/112", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 7.17, "prompt_tokens": 237, "finite": true}
+{"query_id": "v3_computer_science/114", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 10.06, "prompt_tokens": 288, "finite": true}
+{"query_id": "v3_computer_science/115", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 9.65, "prompt_tokens": 285, "finite": true}
+{"query_id": "v3_computer_science/116", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 14.42, "prompt_tokens": 335, "finite": true}
+{"query_id": "v3_computer_science/117", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 9.93, "prompt_tokens": 325, "finite": true}
+{"query_id": "v3_computer_science/118", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 9.77, "prompt_tokens": 248, "finite": true}
+{"query_id": "v3_computer_science/1184", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 11.03, "prompt_tokens": 350, "finite": true}
+{"query_id": "v3_computer_science/1185", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 8.34, "prompt_tokens": 264, "finite": true}
+{"query_id": "v3_computer_science/1186", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 12.32, "prompt_tokens": 408, "finite": true}
+{"query_id": "v3_computer_science/1187", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 9.19, "prompt_tokens": 278, "finite": true}
+{"query_id": "v3_computer_science/1188", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 12.05, "prompt_tokens": 428, "finite": true}
+{"query_id": "v3_computer_science/1189", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 10.36, "prompt_tokens": 296, "finite": true}
+{"query_id": "v3_computer_science/119", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 7.82, "prompt_tokens": 245, "finite": true}
+{"query_id": "v3_computer_science/1191", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 11.14, "prompt_tokens": 327, "finite": true}
+{"query_id": "v3_computer_science/1192", "language": "en", "setting": "5x1280", "label": "partially correct", "auto": false, "attempts": 1, "seconds": 13.19, "prompt_tokens": 382, "finite": true}
+{"query_id": "v3_computer_science/1195", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 11.38, "prompt_tokens": 364, "finite": true}
+{"query_id": "v3_computer_science/12", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 9.07, "prompt_tokens": 306, "finite": true}
+{"query_id": "v3_computer_science/1202", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 11.39, "prompt_tokens": 389, "finite": true}
+{"query_id": "v3_computer_science/1203", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 9.08, "prompt_tokens": 282, "finite": true}
+{"query_id": "v3_computer_science/1204", "language": "fr", "setting": "5x1280", "label": "partially correct", "auto": false, "attempts": 1, "seconds": 14.58, "prompt_tokens": 408, "finite": true}
+{"query_id": "v3_computer_science/1205", "language": "fr", "setting": "5x1280", "label": "partially correct", "auto": false, "attempts": 1, "seconds": 11.95, "prompt_tokens": 315, "finite": true}
+{"query_id": "v3_computer_science/1206", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 13.11, "prompt_tokens": 492, "finite": true}
+{"query_id": "v3_computer_science/1207", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 11.5, "prompt_tokens": 305, "finite": true}
+{"query_id": "v3_computer_science/1209", "language": "fr", "setting": "5x1280", "label": "partially correct", "auto": false, "attempts": 1, "seconds": 10.65, "prompt_tokens": 362, "finite": true}
+{"query_id": "v3_computer_science/1210", "language": "fr", "setting": "5x1280", "label": "partially correct", "auto": false, "attempts": 1, "seconds": 11.2, "prompt_tokens": 416, "finite": true}
+{"query_id": "v3_computer_science/1213", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 11.48, "prompt_tokens": 444, "finite": true}
+{"query_id": "v3_computer_science/122", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 10.15, "prompt_tokens": 291, "finite": true}
+{"query_id": "v3_computer_science/126", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 11.65, "prompt_tokens": 400, "finite": true}
+{"query_id": "v3_computer_science/128", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 10.59, "prompt_tokens": 346, "finite": true}
+{"query_id": "v3_computer_science/130", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 9.91, "prompt_tokens": 265, "finite": true}
+{"query_id": "v3_computer_science/131", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 8.57, "prompt_tokens": 347, "finite": true}
+{"query_id": "v3_computer_science/133", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 11.14, "prompt_tokens": 368, "finite": true}
+{"query_id": "v3_computer_science/135", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 8.11, "prompt_tokens": 272, "finite": true}
+{"query_id": "v3_computer_science/138", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 11.69, "prompt_tokens": 267, "finite": true}
+{"query_id": "v3_computer_science/139", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 9.48, "prompt_tokens": 323, "finite": true}
+{"query_id": "v3_computer_science/14", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 10.6, "prompt_tokens": 297, "finite": true}
+{"query_id": "v3_computer_science/141", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 8.43, "prompt_tokens": 254, "finite": true}
+{"query_id": "v3_computer_science/142", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 9.05, "prompt_tokens": 364, "finite": true}
+{"query_id": "v3_computer_science/144", "language": "en", "setting": "5x1280", "label": "partially correct", "auto": false, "attempts": 1, "seconds": 10.87, "prompt_tokens": 283, "finite": true}
+{"query_id": "v3_computer_science/147", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 11.12, "prompt_tokens": 260, "finite": true}
+{"query_id": "v3_computer_science/15", "language": "en", "setting": "5x1280", "label": "partially correct", "auto": false, "attempts": 1, "seconds": 14.51, "prompt_tokens": 264, "finite": true}
+{"query_id": "v3_computer_science/157", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 12.27, "prompt_tokens": 337, "finite": true}
+{"query_id": "v3_computer_science/158", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 10.23, "prompt_tokens": 357, "finite": true}
+{"query_id": "v3_computer_science/160", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 8.03, "prompt_tokens": 274, "finite": true}
+{"query_id": "v3_computer_science/162", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 6.99, "prompt_tokens": 254, "finite": true}
+{"query_id": "v3_computer_science/163", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 9.64, "prompt_tokens": 354, "finite": true}
+{"query_id": "v3_computer_science/164", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 8.13, "prompt_tokens": 223, "finite": true}
+{"query_id": "v3_computer_science/167", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 11.25, "prompt_tokens": 269, "finite": true}
+{"query_id": "v3_computer_science/169", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 9.44, "prompt_tokens": 247, "finite": true}
+{"query_id": "v3_computer_science/17", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 10.54, "prompt_tokens": 318, "finite": true}
+{"query_id": "v3_computer_science/170", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 7.01, "prompt_tokens": 253, "finite": true}
+{"query_id": "v3_computer_science/174", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 13.04, "prompt_tokens": 513, "finite": true}
+{"query_id": "v3_computer_science/175", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 7.81, "prompt_tokens": 250, "finite": true}
+{"query_id": "v3_computer_science/176", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 10.58, "prompt_tokens": 304, "finite": true}
+{"query_id": "v3_computer_science/178", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 10.13, "prompt_tokens": 380, "finite": true}
+{"query_id": "v3_computer_science/180", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 7.79, "prompt_tokens": 248, "finite": true}
+{"query_id": "v3_computer_science/181", "language": "en", "setting": "5x1280", "label": "partially correct", "auto": false, "attempts": 1, "seconds": 10.47, "prompt_tokens": 366, "finite": true}
+{"query_id": "v3_computer_science/183", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 10.84, "prompt_tokens": 308, "finite": true}
+{"query_id": "v3_computer_science/187", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 10.04, "prompt_tokens": 241, "finite": true}
+{"query_id": "v3_computer_science/189", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 8.63, "prompt_tokens": 250, "finite": true}
+{"query_id": "v3_computer_science/19", "language": "en", "setting": "5x1280", "label": "partially correct", "auto": false, "attempts": 1, "seconds": 11.39, "prompt_tokens": 390, "finite": true}
+{"query_id": "v3_computer_science/190", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 12.7, "prompt_tokens": 307, "finite": true}
+{"query_id": "v3_computer_science/196", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 11.14, "prompt_tokens": 273, "finite": true}
+{"query_id": "v3_computer_science/198", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 10.37, "prompt_tokens": 338, "finite": true}
+{"query_id": "v3_computer_science/200", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 14.27, "prompt_tokens": 523, "finite": true}
+{"query_id": "v3_computer_science/206", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 9.63, "prompt_tokens": 374, "finite": true}
+{"query_id": "v3_computer_science/207", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 10.36, "prompt_tokens": 341, "finite": true}
+{"query_id": "v3_computer_science/209", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 8.98, "prompt_tokens": 354, "finite": true}
+{"query_id": "v3_computer_science/211", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 10.68, "prompt_tokens": 357, "finite": true}
+{"query_id": "v3_computer_science/212", "language": "fr", "setting": "5x1280", "label": "partially correct", "auto": false, "attempts": 1, "seconds": 12.74, "prompt_tokens": 272, "finite": true}
+{"query_id": "v3_computer_science/214", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 10.86, "prompt_tokens": 358, "finite": true}
+{"query_id": "v3_computer_science/216", "language": "fr", "setting": "5x1280", "label": "partially correct", "auto": false, "attempts": 1, "seconds": 12.64, "prompt_tokens": 445, "finite": true}
+{"query_id": "v3_computer_science/219", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 12.74, "prompt_tokens": 429, "finite": true}
+{"query_id": "v3_computer_science/22", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 11.61, "prompt_tokens": 340, "finite": true}
+{"query_id": "v3_computer_science/222", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 12.6, "prompt_tokens": 493, "finite": true}
+{"query_id": "v3_computer_science/225", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 11.5, "prompt_tokens": 436, "finite": true}
+{"query_id": "v3_computer_science/226", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 13.03, "prompt_tokens": 481, "finite": true}
+{"query_id": "v3_computer_science/233", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 11.43, "prompt_tokens": 306, "finite": true}
+{"query_id": "v3_computer_science/234", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 11.31, "prompt_tokens": 376, "finite": true}
+{"query_id": "v3_computer_science/238", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 8.8, "prompt_tokens": 250, "finite": true}
+{"query_id": "v3_computer_science/241", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 8.45, "prompt_tokens": 247, "finite": true}
+{"query_id": "v3_computer_science/242", "language": "fr", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 9.22, "prompt_tokens": 258, "finite": true}
+{"query_id": "v3_computer_science/243", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 12.46, "prompt_tokens": 454, "finite": true}
+{"query_id": "v3_computer_science/247", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 8.5, "prompt_tokens": 277, "finite": true}
+{"query_id": "v3_computer_science/249", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 12.79, "prompt_tokens": 363, "finite": true}
+{"query_id": "v3_computer_science/25", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 14.22, "prompt_tokens": 511, "finite": true}
+{"query_id": "v3_computer_science/250", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 13.51, "prompt_tokens": 352, "finite": true}
+{"query_id": "v3_computer_science/251", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 11.67, "prompt_tokens": 303, "finite": true}
+{"query_id": "v3_computer_science/253", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 11.14, "prompt_tokens": 326, "finite": true}
+{"query_id": "v3_computer_science/256", "language": "fr", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 11.26, "prompt_tokens": 348, "finite": true}
+{"query_id": "v3_computer_science/257", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 12.08, "prompt_tokens": 466, "finite": true}
+{"query_id": "v3_computer_science/258", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 12.04, "prompt_tokens": 510, "finite": true}
+{"query_id": "v3_computer_science/260", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 11.77, "prompt_tokens": 379, "finite": true}
+{"query_id": "v3_computer_science/262", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 12.5, "prompt_tokens": 504, "finite": true}
+{"query_id": "v3_computer_science/263", "language": "fr", "setting": "5x1280", "label": "partially correct", "auto": false, "attempts": 1, "seconds": 13.57, "prompt_tokens": 527, "finite": true}
+{"query_id": "v3_computer_science/264", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 10.09, "prompt_tokens": 249, "finite": true}
+{"query_id": "v3_computer_science/265", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 10.94, "prompt_tokens": 293, "finite": true}
+{"query_id": "v3_computer_science/267", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 11.03, "prompt_tokens": 304, "finite": true}
+{"query_id": "v3_computer_science/268", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 10.47, "prompt_tokens": 353, "finite": true}
+{"query_id": "v3_computer_science/271", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 9.27, "prompt_tokens": 257, "finite": true}
+{"query_id": "v3_computer_science/273", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 12.24, "prompt_tokens": 514, "finite": true}
+{"query_id": "v3_computer_science/275", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 14.1, "prompt_tokens": 441, "finite": true}
+{"query_id": "v3_computer_science/276", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 10.79, "prompt_tokens": 402, "finite": true}
+{"query_id": "v3_computer_science/277", "language": "fr", "setting": "5x1280", "label": "partially correct", "auto": false, "attempts": 1, "seconds": 15.08, "prompt_tokens": 332, "finite": true}
+{"query_id": "v3_computer_science/28", "language": "en", "setting": "5x1280", "label": "partially correct", "auto": false, "attempts": 1, "seconds": 14.08, "prompt_tokens": 361, "finite": true}
+{"query_id": "v3_computer_science/280", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 10.61, "prompt_tokens": 355, "finite": true}
+{"query_id": "v3_computer_science/282", "language": "fr", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 9.53, "prompt_tokens": 296, "finite": true}
+{"query_id": "v3_computer_science/286", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 10.13, "prompt_tokens": 272, "finite": true}
+{"query_id": "v3_computer_science/288", "language": "fr", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 13.0, "prompt_tokens": 406, "finite": true}
+{"query_id": "v3_computer_science/29", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 11.56, "prompt_tokens": 387, "finite": true}
+{"query_id": "v3_computer_science/292", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 14.84, "prompt_tokens": 517, "finite": true}
+{"query_id": "v3_computer_science/295", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 11.18, "prompt_tokens": 338, "finite": true}
+{"query_id": "v3_computer_science/296", "language": "fr", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 14.26, "prompt_tokens": 377, "finite": true}
+{"query_id": "v3_computer_science/3", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 11.66, "prompt_tokens": 429, "finite": true}
+{"query_id": "v3_computer_science/302", "language": "fr", "setting": "5x1280", "label": "partially correct", "auto": false, "attempts": 1, "seconds": 10.46, "prompt_tokens": 388, "finite": true}
+{"query_id": "v3_computer_science/304", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 12.59, "prompt_tokens": 541, "finite": true}
+{"query_id": "v3_computer_science/305", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 10.89, "prompt_tokens": 272, "finite": true}
+{"query_id": "v3_computer_science/306", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 7.84, "prompt_tokens": 255, "finite": true}
+{"query_id": "v3_computer_science/308", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 9.04, "prompt_tokens": 245, "finite": true}
+{"query_id": "v3_computer_science/309", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 6.95, "prompt_tokens": 248, "finite": true}
+{"query_id": "v3_computer_science/311", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 11.43, "prompt_tokens": 307, "finite": true}
+{"query_id": "v3_computer_science/312", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 11.93, "prompt_tokens": 288, "finite": true}
+{"query_id": "v3_computer_science/313", "language": "fr", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 13.24, "prompt_tokens": 317, "finite": true}
+{"query_id": "v3_computer_science/314", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 14.99, "prompt_tokens": 441, "finite": true}
+{"query_id": "v3_computer_science/315", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 10.41, "prompt_tokens": 257, "finite": true}
+{"query_id": "v3_computer_science/316", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 10.75, "prompt_tokens": 258, "finite": true}
+{"query_id": "v3_computer_science/319", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 10.51, "prompt_tokens": 316, "finite": true}
+{"query_id": "v3_computer_science/323", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 12.61, "prompt_tokens": 495, "finite": true}
+{"query_id": "v3_computer_science/325", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 11.57, "prompt_tokens": 388, "finite": true}
+{"query_id": "v3_computer_science/327", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 9.04, "prompt_tokens": 323, "finite": true}
+{"query_id": "v3_computer_science/328", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 14.32, "prompt_tokens": 395, "finite": true}
+{"query_id": "v3_computer_science/330", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 12.94, "prompt_tokens": 470, "finite": true}
+{"query_id": "v3_computer_science/332", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 9.57, "prompt_tokens": 277, "finite": true}
+{"query_id": "v3_computer_science/335", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 11.72, "prompt_tokens": 279, "finite": true}
+{"query_id": "v3_computer_science/336", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 7.35, "prompt_tokens": 320, "finite": true}
+{"query_id": "v3_computer_science/338", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 10.6, "prompt_tokens": 269, "finite": true}
+{"query_id": "v3_computer_science/339", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 10.47, "prompt_tokens": 389, "finite": true}
+{"query_id": "v3_computer_science/341", "language": "fr", "setting": "5x1280", "label": "partially correct", "auto": false, "attempts": 1, "seconds": 11.7, "prompt_tokens": 383, "finite": true}
+{"query_id": "v3_computer_science/344", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 10.6, "prompt_tokens": 270, "finite": true}
+{"query_id": "v3_computer_science/354", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 14.11, "prompt_tokens": 399, "finite": true}
+{"query_id": "v3_computer_science/355", "language": "fr", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 10.59, "prompt_tokens": 350, "finite": true}
+{"query_id": "v3_computer_science/357", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 9.52, "prompt_tokens": 292, "finite": true}
+{"query_id": "v3_computer_science/359", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 8.14, "prompt_tokens": 259, "finite": true}
+{"query_id": "v3_computer_science/36", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 9.82, "prompt_tokens": 274, "finite": true}
+{"query_id": "v3_computer_science/360", "language": "fr", "setting": "5x1280", "label": "partially correct", "auto": false, "attempts": 1, "seconds": 13.68, "prompt_tokens": 378, "finite": true}
+{"query_id": "v3_computer_science/361", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 8.06, "prompt_tokens": 228, "finite": true}
+{"query_id": "v3_computer_science/364", "language": "fr", "setting": "5x1280", "label": "partially correct", "auto": false, "attempts": 1, "seconds": 14.67, "prompt_tokens": 301, "finite": true}
+{"query_id": "v3_computer_science/366", "language": "fr", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 11.82, "prompt_tokens": 264, "finite": true}
+{"query_id": "v3_computer_science/367", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 8.22, "prompt_tokens": 261, "finite": true}
+{"query_id": "v3_computer_science/37", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 14.7, "prompt_tokens": 348, "finite": true}
+{"query_id": "v3_computer_science/371", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 14.02, "prompt_tokens": 611, "finite": true}
+{"query_id": "v3_computer_science/372", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 8.15, "prompt_tokens": 266, "finite": true}
+{"query_id": "v3_computer_science/373", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 9.31, "prompt_tokens": 311, "finite": true}
+{"query_id": "v3_computer_science/375", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 13.93, "prompt_tokens": 394, "finite": true}
+{"query_id": "v3_computer_science/377", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 8.82, "prompt_tokens": 263, "finite": true}
+{"query_id": "v3_computer_science/378", "language": "fr", "setting": "5x1280", "label": "partially correct", "auto": false, "attempts": 1, "seconds": 12.41, "prompt_tokens": 399, "finite": true}
+{"query_id": "v3_computer_science/380", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 9.81, "prompt_tokens": 371, "finite": true}
+{"query_id": "v3_computer_science/384", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 9.99, "prompt_tokens": 255, "finite": true}
+{"query_id": "v3_computer_science/386", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 8.98, "prompt_tokens": 274, "finite": true}
+{"query_id": "v3_computer_science/387", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 12.13, "prompt_tokens": 339, "finite": true}
+{"query_id": "v3_computer_science/393", "language": "fr", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 12.03, "prompt_tokens": 312, "finite": true}
+{"query_id": "v3_computer_science/41", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 8.68, "prompt_tokens": 236, "finite": true}
+{"query_id": "v3_computer_science/44", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 9.98, "prompt_tokens": 239, "finite": true}
+{"query_id": "v3_computer_science/45", "language": "en", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 9.12, "prompt_tokens": 241, "finite": true}
+{"query_id": "v3_computer_science/46", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 10.89, "prompt_tokens": 386, "finite": true}
+{"query_id": "v3_computer_science/50", "language": "en", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 8.76, "prompt_tokens": 245, "finite": true}
+{"query_id": "v3_computer_science/52", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 11.89, "prompt_tokens": 319, "finite": true}
+{"query_id": "v3_computer_science/53", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 10.85, "prompt_tokens": 368, "finite": true}
+{"query_id": "v3_computer_science/54", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 10.33, "prompt_tokens": 295, "finite": true}
+{"query_id": "v3_computer_science/56", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 11.03, "prompt_tokens": 270, "finite": true}
+{"query_id": "v3_computer_science/59", "language": "en", "setting": "5x1280", "label": "partially correct", "auto": false, "attempts": 1, "seconds": 11.75, "prompt_tokens": 306, "finite": true}
+{"query_id": "v3_computer_science/60", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 9.92, "prompt_tokens": 358, "finite": true}
+{"query_id": "v3_computer_science/61", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 11.89, "prompt_tokens": 378, "finite": true}
+{"query_id": "v3_computer_science/63", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 10.25, "prompt_tokens": 319, "finite": true}
+{"query_id": "v3_computer_science/65", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 12.21, "prompt_tokens": 387, "finite": true}
+{"query_id": "v3_computer_science/66", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 11.97, "prompt_tokens": 443, "finite": true}
+{"query_id": "v3_computer_science/67", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 9.92, "prompt_tokens": 241, "finite": true}
+{"query_id": "v3_computer_science/68", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 9.41, "prompt_tokens": 276, "finite": true}
+{"query_id": "v3_computer_science/70", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 11.14, "prompt_tokens": 282, "finite": true}
+{"query_id": "v3_computer_science/71", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 12.36, "prompt_tokens": 327, "finite": true}
+{"query_id": "v3_computer_science/74", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 8.77, "prompt_tokens": 239, "finite": true}
+{"query_id": "v3_computer_science/76", "language": "en", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 10.56, "prompt_tokens": 377, "finite": true}
+{"query_id": "v3_computer_science/78", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 13.0, "prompt_tokens": 368, "finite": true}
+{"query_id": "v3_computer_science/79", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 10.42, "prompt_tokens": 330, "finite": true}
+{"query_id": "v3_computer_science/80", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 8.89, "prompt_tokens": 290, "finite": true}
+{"query_id": "v3_computer_science/83", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 9.21, "prompt_tokens": 296, "finite": true}
+{"query_id": "v3_computer_science/85", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 8.57, "prompt_tokens": 268, "finite": true}
+{"query_id": "v3_computer_science/89", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 9.21, "prompt_tokens": 248, "finite": true}
+{"query_id": "v3_computer_science/9", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 11.4, "prompt_tokens": 340, "finite": true}
+{"query_id": "v3_computer_science/91", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 10.51, "prompt_tokens": 379, "finite": true}
+{"query_id": "v3_computer_science/95", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 10.8, "prompt_tokens": 403, "finite": true}
+{"query_id": "v3_computer_science/98", "language": "en", "setting": "5x1280", "label": "partially correct", "auto": false, "attempts": 1, "seconds": 11.57, "prompt_tokens": 291, "finite": true}
+{"query_id": "v3_computer_science/99", "language": "en", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 11.22, "prompt_tokens": 360, "finite": true}

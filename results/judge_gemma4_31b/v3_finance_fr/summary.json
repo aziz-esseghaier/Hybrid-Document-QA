@@ -1,0 +1,28 @@
+{
+  "5x1280": {
+    "all": {
+      "questions": 206,
+      "accuracy": 0.6311,
+      "correct": 130,
+      "partially correct": 25,
+      "incorrect": 51,
+      "unjudged": 0
+    },
+    "fr": {
+      "questions": 103,
+      "accuracy": 0.6214,
+      "correct": 64,
+      "partially correct": 15,
+      "incorrect": 24,
+      "unjudged": 0
+    },
+    "en": {
+      "questions": 103,
+      "accuracy": 0.6408,
+      "correct": 66,
+      "partially correct": 10,
+      "incorrect": 27,
+      "unjudged": 0
+    }
+  }
+}

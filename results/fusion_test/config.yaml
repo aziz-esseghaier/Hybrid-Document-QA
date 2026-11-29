@@ -1,0 +1,69 @@
+results_name: fusion_test
+datasets_config: configs/datasets.yaml
+datasets:
+- v3_computer_science
+- v3_energy
+- v3_finance_en
+- v3_finance_fr
+- v3_hr
+- v3_industrial
+- v3_pharmaceuticals
+- v3_physics
+qrels: results/qrels_test/{dataset}.jsonl
+rankings:
+  visual: results/visual_tomoro_eval/{dataset}/rankings_full.jsonl
+  rerank: results/rerank_tomoro_top20/{dataset}/rankings_rerank.jsonl
+  dense: results/text_eval/{dataset}/rankings_dense.jsonl
+  bm25: results/text_eval/{dataset}/rankings_bm25.jsonl
+restrict:
+  rerank:
+  - visual
+  - 20
+rrf_k: 60
+page_limit: 100
+grid:
+  visual:
+  - 1
+  rerank:
+  - 1
+baselines:
+  visual:
+    visual: 1
+  rerank:
+    visual: 1
+    rerank: 1000
+  dense:
+    dense: 1
+  bm25:
+    bm25: 1
+  text:
+    dense: 1
+    bm25: 1
+compare_with:
+- visual
+- rerank
+- dense
+- bm25
+- text
+saved_metrics:
+  visual:
+  - results/visual_tomoro_eval/{dataset}/metrics.json
+  - full
+  dense:
+  - results/text_eval/{dataset}/metrics.json
+  - dense
+  bm25:
+  - results/text_eval/{dataset}/metrics.json
+  - bm25
+  text:
+  - results/text_eval/{dataset}/metrics.json
+  - rrf
+recall_ks:
+- 5
+- 10
+- 20
+- 30
+- 50
+- 100
+bootstrap_resamples: 10000
+seed: 0

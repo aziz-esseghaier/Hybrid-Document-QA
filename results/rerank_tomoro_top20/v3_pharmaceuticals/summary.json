@@ -1,0 +1,9 @@
+{
+  "workers": 2,
+  "queries": 728,
+  "candidates": 20,
+  "pairs": 14560,
+  "seconds": 1885,
+  "seconds_per_pair_two_gpus": 0.129,
+  "candidates_without_text": 2
+}

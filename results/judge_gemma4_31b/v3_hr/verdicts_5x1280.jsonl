@@ -1,0 +1,206 @@
+{"query_id": "v3_hr/10", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 13.93, "prompt_tokens": 357, "finite": true}
+{"query_id": "v3_hr/101", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 7.91, "prompt_tokens": 262, "finite": true}
+{"query_id": "v3_hr/103", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 17.21, "prompt_tokens": 484, "finite": true}
+{"query_id": "v3_hr/105", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 15.15, "prompt_tokens": 401, "finite": true}
+{"query_id": "v3_hr/110", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 10.33, "prompt_tokens": 299, "finite": true}
+{"query_id": "v3_hr/112", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 9.07, "prompt_tokens": 306, "finite": true}
+{"query_id": "v3_hr/115", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 14.31, "prompt_tokens": 468, "finite": true}
+{"query_id": "v3_hr/120", "language": "en", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 10.56, "prompt_tokens": 269, "finite": true}
+{"query_id": "v3_hr/121", "language": "en", "setting": "5x1280", "label": "partially correct", "auto": false, "attempts": 1, "seconds": 15.04, "prompt_tokens": 367, "finite": true}
+{"query_id": "v3_hr/126", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 10.74, "prompt_tokens": 273, "finite": true}
+{"query_id": "v3_hr/131", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 9.39, "prompt_tokens": 268, "finite": true}
+{"query_id": "v3_hr/132", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 8.78, "prompt_tokens": 258, "finite": true}
+{"query_id": "v3_hr/134", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 8.21, "prompt_tokens": 273, "finite": true}
+{"query_id": "v3_hr/139", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 7.97, "prompt_tokens": 254, "finite": true}
+{"query_id": "v3_hr/14", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 13.67, "prompt_tokens": 449, "finite": true}
+{"query_id": "v3_hr/140", "language": "en", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 15.14, "prompt_tokens": 289, "finite": true}
+{"query_id": "v3_hr/144", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 7.49, "prompt_tokens": 241, "finite": true}
+{"query_id": "v3_hr/146", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 13.84, "prompt_tokens": 325, "finite": true}
+{"query_id": "v3_hr/15", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 10.29, "prompt_tokens": 334, "finite": true}
+{"query_id": "v3_hr/150", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 7.51, "prompt_tokens": 256, "finite": true}
+{"query_id": "v3_hr/151", "language": "en", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 9.41, "prompt_tokens": 234, "finite": true}
+{"query_id": "v3_hr/152", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 11.64, "prompt_tokens": 386, "finite": true}
+{"query_id": "v3_hr/154", "language": "en", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 11.94, "prompt_tokens": 356, "finite": true}
+{"query_id": "v3_hr/160", "language": "en", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 12.42, "prompt_tokens": 324, "finite": true}
+{"query_id": "v3_hr/163", "language": "en", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 11.74, "prompt_tokens": 275, "finite": true}
+{"query_id": "v3_hr/165", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 9.65, "prompt_tokens": 272, "finite": true}
+{"query_id": "v3_hr/169", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 10.66, "prompt_tokens": 402, "finite": true}
+{"query_id": "v3_hr/170", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 8.19, "prompt_tokens": 249, "finite": true}
+{"query_id": "v3_hr/175", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 14.74, "prompt_tokens": 423, "finite": true}
+{"query_id": "v3_hr/176", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 10.46, "prompt_tokens": 321, "finite": true}
+{"query_id": "v3_hr/1806", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 11.51, "prompt_tokens": 274, "finite": true}
+{"query_id": "v3_hr/1810", "language": "en", "setting": "5x1280", "label": "partially correct", "auto": false, "attempts": 1, "seconds": 13.9, "prompt_tokens": 453, "finite": true}
+{"query_id": "v3_hr/1812", "language": "en", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 10.94, "prompt_tokens": 255, "finite": true}
+{"query_id": "v3_hr/1817", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 12.44, "prompt_tokens": 389, "finite": true}
+{"query_id": "v3_hr/1818", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 12.29, "prompt_tokens": 331, "finite": true}
+{"query_id": "v3_hr/1820", "language": "en", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 15.4, "prompt_tokens": 413, "finite": true}
+{"query_id": "v3_hr/1821", "language": "en", "setting": "5x1280", "label": "partially correct", "auto": false, "attempts": 1, "seconds": 14.72, "prompt_tokens": 396, "finite": true}
+{"query_id": "v3_hr/1822", "language": "en", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 10.9, "prompt_tokens": 330, "finite": true}
+{"query_id": "v3_hr/1823", "language": "fr", "setting": "5x1280", "label": "partially correct", "auto": false, "attempts": 1, "seconds": 12.77, "prompt_tokens": 307, "finite": true}
+{"query_id": "v3_hr/1827", "language": "fr", "setting": "5x1280", "label": "partially correct", "auto": false, "attempts": 1, "seconds": 14.49, "prompt_tokens": 505, "finite": true}
+{"query_id": "v3_hr/1829", "language": "fr", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 11.64, "prompt_tokens": 270, "finite": true}
+{"query_id": "v3_hr/183", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 8.31, "prompt_tokens": 260, "finite": true}
+{"query_id": "v3_hr/1834", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 11.59, "prompt_tokens": 477, "finite": true}
+{"query_id": "v3_hr/1835", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 12.7, "prompt_tokens": 365, "finite": true}
+{"query_id": "v3_hr/1837", "language": "fr", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 16.62, "prompt_tokens": 481, "finite": true}
+{"query_id": "v3_hr/1838", "language": "fr", "setting": "5x1280", "label": "partially correct", "auto": false, "attempts": 1, "seconds": 14.3, "prompt_tokens": 429, "finite": true}
+{"query_id": "v3_hr/1839", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 14.99, "prompt_tokens": 507, "finite": true}
+{"query_id": "v3_hr/187", "language": "en", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 10.92, "prompt_tokens": 271, "finite": true}
+{"query_id": "v3_hr/189", "language": "en", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 11.02, "prompt_tokens": 309, "finite": true}
+{"query_id": "v3_hr/19", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 14.2, "prompt_tokens": 359, "finite": true}
+{"query_id": "v3_hr/196", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 10.87, "prompt_tokens": 299, "finite": true}
+{"query_id": "v3_hr/199", "language": "en", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 9.47, "prompt_tokens": 251, "finite": true}
+{"query_id": "v3_hr/20", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 13.17, "prompt_tokens": 361, "finite": true}
+{"query_id": "v3_hr/201", "language": "en", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 15.89, "prompt_tokens": 262, "finite": true}
+{"query_id": "v3_hr/202", "language": "en", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 13.56, "prompt_tokens": 256, "finite": true}
+{"query_id": "v3_hr/205", "language": "en", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 11.75, "prompt_tokens": 276, "finite": true}
+{"query_id": "v3_hr/213", "language": "en", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 9.38, "prompt_tokens": 246, "finite": true}
+{"query_id": "v3_hr/214", "language": "en", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 13.3, "prompt_tokens": 263, "finite": true}
+{"query_id": "v3_hr/216", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 10.91, "prompt_tokens": 267, "finite": true}
+{"query_id": "v3_hr/223", "language": "en", "setting": "5x1280", "label": "partially correct", "auto": false, "attempts": 1, "seconds": 8.15, "prompt_tokens": 248, "finite": true}
+{"query_id": "v3_hr/226", "language": "en", "setting": "5x1280", "label": "partially correct", "auto": false, "attempts": 1, "seconds": 12.77, "prompt_tokens": 347, "finite": true}
+{"query_id": "v3_hr/227", "language": "en", "setting": "5x1280", "label": "partially correct", "auto": false, "attempts": 1, "seconds": 12.95, "prompt_tokens": 285, "finite": true}
+{"query_id": "v3_hr/23", "language": "en", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 11.52, "prompt_tokens": 365, "finite": true}
+{"query_id": "v3_hr/231", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 10.08, "prompt_tokens": 270, "finite": true}
+{"query_id": "v3_hr/233", "language": "en", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 13.97, "prompt_tokens": 309, "finite": true}
+{"query_id": "v3_hr/236", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 7.72, "prompt_tokens": 250, "finite": true}
+{"query_id": "v3_hr/24", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 11.85, "prompt_tokens": 338, "finite": true}
+{"query_id": "v3_hr/242", "language": "en", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 9.0, "prompt_tokens": 245, "finite": true}
+{"query_id": "v3_hr/243", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 11.57, "prompt_tokens": 267, "finite": true}
+{"query_id": "v3_hr/244", "language": "en", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 9.51, "prompt_tokens": 255, "finite": true}
+{"query_id": "v3_hr/245", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 6.54, "prompt_tokens": 227, "finite": true}
+{"query_id": "v3_hr/253", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 11.07, "prompt_tokens": 252, "finite": true}
+{"query_id": "v3_hr/257", "language": "en", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 13.24, "prompt_tokens": 258, "finite": true}
+{"query_id": "v3_hr/26", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 12.07, "prompt_tokens": 323, "finite": true}
+{"query_id": "v3_hr/261", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 11.84, "prompt_tokens": 288, "finite": true}
+{"query_id": "v3_hr/264", "language": "en", "setting": "5x1280", "label": "partially correct", "auto": false, "attempts": 1, "seconds": 12.36, "prompt_tokens": 308, "finite": true}
+{"query_id": "v3_hr/265", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 7.69, "prompt_tokens": 250, "finite": true}
+{"query_id": "v3_hr/278", "language": "en", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 13.75, "prompt_tokens": 362, "finite": true}
+{"query_id": "v3_hr/283", "language": "en", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 10.99, "prompt_tokens": 281, "finite": true}
+{"query_id": "v3_hr/284", "language": "en", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 11.22, "prompt_tokens": 245, "finite": true}
+{"query_id": "v3_hr/285", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 9.4, "prompt_tokens": 240, "finite": true}
+{"query_id": "v3_hr/289", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 13.38, "prompt_tokens": 377, "finite": true}
+{"query_id": "v3_hr/29", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 11.1, "prompt_tokens": 363, "finite": true}
+{"query_id": "v3_hr/291", "language": "en", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 13.77, "prompt_tokens": 318, "finite": true}
+{"query_id": "v3_hr/293", "language": "en", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 9.34, "prompt_tokens": 269, "finite": true}
+{"query_id": "v3_hr/295", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 7.63, "prompt_tokens": 240, "finite": true}
+{"query_id": "v3_hr/296", "language": "en", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 10.46, "prompt_tokens": 239, "finite": true}
+{"query_id": "v3_hr/299", "language": "en", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 10.55, "prompt_tokens": 283, "finite": true}
+{"query_id": "v3_hr/30", "language": "en", "setting": "5x1280", "label": "partially correct", "auto": false, "attempts": 1, "seconds": 19.05, "prompt_tokens": 616, "finite": true}
+{"query_id": "v3_hr/31", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 12.71, "prompt_tokens": 329, "finite": true}
+{"query_id": "v3_hr/311", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 13.5, "prompt_tokens": 393, "finite": true}
+{"query_id": "v3_hr/315", "language": "fr", "setting": "5x1280", "label": "partially correct", "auto": false, "attempts": 1, "seconds": 15.32, "prompt_tokens": 486, "finite": true}
+{"query_id": "v3_hr/316", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 9.44, "prompt_tokens": 348, "finite": true}
+{"query_id": "v3_hr/320", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 13.64, "prompt_tokens": 411, "finite": true}
+{"query_id": "v3_hr/321", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 15.18, "prompt_tokens": 433, "finite": true}
+{"query_id": "v3_hr/324", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 13.24, "prompt_tokens": 493, "finite": true}
+{"query_id": "v3_hr/325", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 14.11, "prompt_tokens": 486, "finite": true}
+{"query_id": "v3_hr/327", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 12.52, "prompt_tokens": 385, "finite": true}
+{"query_id": "v3_hr/330", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 11.67, "prompt_tokens": 446, "finite": true}
+{"query_id": "v3_hr/331", "language": "fr", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 12.56, "prompt_tokens": 548, "finite": true}
+{"query_id": "v3_hr/332", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 13.77, "prompt_tokens": 425, "finite": true}
+{"query_id": "v3_hr/341", "language": "fr", "setting": "5x1280", "label": "partially correct", "auto": false, "attempts": 1, "seconds": 18.08, "prompt_tokens": 369, "finite": true}
+{"query_id": "v3_hr/343", "language": "fr", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 15.39, "prompt_tokens": 333, "finite": true}
+{"query_id": "v3_hr/346", "language": "fr", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 16.99, "prompt_tokens": 379, "finite": true}
+{"query_id": "v3_hr/359", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 9.23, "prompt_tokens": 282, "finite": true}
+{"query_id": "v3_hr/362", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 15.79, "prompt_tokens": 544, "finite": true}
+{"query_id": "v3_hr/363", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 10.89, "prompt_tokens": 304, "finite": true}
+{"query_id": "v3_hr/366", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 11.28, "prompt_tokens": 354, "finite": true}
+{"query_id": "v3_hr/367", "language": "fr", "setting": "5x1280", "label": "partially correct", "auto": false, "attempts": 1, "seconds": 14.24, "prompt_tokens": 401, "finite": true}
+{"query_id": "v3_hr/369", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 8.26, "prompt_tokens": 325, "finite": true}
+{"query_id": "v3_hr/371", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 13.43, "prompt_tokens": 535, "finite": true}
+{"query_id": "v3_hr/372", "language": "fr", "setting": "5x1280", "label": "partially correct", "auto": false, "attempts": 1, "seconds": 17.33, "prompt_tokens": 598, "finite": true}
+{"query_id": "v3_hr/373", "language": "fr", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 10.06, "prompt_tokens": 262, "finite": true}
+{"query_id": "v3_hr/376", "language": "fr", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 10.14, "prompt_tokens": 298, "finite": true}
+{"query_id": "v3_hr/382", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 7.51, "prompt_tokens": 251, "finite": true}
+{"query_id": "v3_hr/383", "language": "fr", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 12.97, "prompt_tokens": 344, "finite": true}
+{"query_id": "v3_hr/384", "language": "fr", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 11.12, "prompt_tokens": 368, "finite": true}
+{"query_id": "v3_hr/388", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 9.71, "prompt_tokens": 287, "finite": true}
+{"query_id": "v3_hr/390", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 14.05, "prompt_tokens": 433, "finite": true}
+{"query_id": "v3_hr/393", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 8.05, "prompt_tokens": 275, "finite": true}
+{"query_id": "v3_hr/397", "language": "fr", "setting": "5x1280", "label": "partially correct", "auto": false, "attempts": 1, "seconds": 15.37, "prompt_tokens": 403, "finite": true}
+{"query_id": "v3_hr/399", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 14.95, "prompt_tokens": 549, "finite": true}
+{"query_id": "v3_hr/40", "language": "en", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 12.08, "prompt_tokens": 336, "finite": true}
+{"query_id": "v3_hr/402", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 11.91, "prompt_tokens": 298, "finite": true}
+{"query_id": "v3_hr/404", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 17.87, "prompt_tokens": 689, "finite": true}
+{"query_id": "v3_hr/406", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 13.12, "prompt_tokens": 457, "finite": true}
+{"query_id": "v3_hr/411", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 10.51, "prompt_tokens": 319, "finite": true}
+{"query_id": "v3_hr/413", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 8.78, "prompt_tokens": 338, "finite": true}
+{"query_id": "v3_hr/416", "language": "fr", "setting": "5x1280", "label": "partially correct", "auto": false, "attempts": 1, "seconds": 16.2, "prompt_tokens": 531, "finite": true}
+{"query_id": "v3_hr/42", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 12.07, "prompt_tokens": 292, "finite": true}
+{"query_id": "v3_hr/421", "language": "fr", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 10.76, "prompt_tokens": 290, "finite": true}
+{"query_id": "v3_hr/422", "language": "fr", "setting": "5x1280", "label": "partially correct", "auto": false, "attempts": 1, "seconds": 15.89, "prompt_tokens": 431, "finite": true}
+{"query_id": "v3_hr/427", "language": "fr", "setting": "5x1280", "label": "partially correct", "auto": false, "attempts": 1, "seconds": 11.46, "prompt_tokens": 293, "finite": true}
+{"query_id": "v3_hr/432", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 9.66, "prompt_tokens": 282, "finite": true}
+{"query_id": "v3_hr/433", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 8.96, "prompt_tokens": 282, "finite": true}
+{"query_id": "v3_hr/435", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 9.53, "prompt_tokens": 296, "finite": true}
+{"query_id": "v3_hr/440", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 10.69, "prompt_tokens": 278, "finite": true}
+{"query_id": "v3_hr/441", "language": "fr", "setting": "5x1280", "label": "partially correct", "auto": false, "attempts": 1, "seconds": 13.11, "prompt_tokens": 314, "finite": true}
+{"query_id": "v3_hr/445", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 7.52, "prompt_tokens": 256, "finite": true}
+{"query_id": "v3_hr/447", "language": "fr", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 14.3, "prompt_tokens": 380, "finite": true}
+{"query_id": "v3_hr/45", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 14.88, "prompt_tokens": 362, "finite": true}
+{"query_id": "v3_hr/451", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 8.02, "prompt_tokens": 274, "finite": true}
+{"query_id": "v3_hr/452", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 7.5, "prompt_tokens": 247, "finite": true}
+{"query_id": "v3_hr/453", "language": "fr", "setting": "5x1280", "label": "partially correct", "auto": false, "attempts": 1, "seconds": 14.85, "prompt_tokens": 421, "finite": true}
+{"query_id": "v3_hr/455", "language": "fr", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 12.46, "prompt_tokens": 376, "finite": true}
+{"query_id": "v3_hr/461", "language": "fr", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 13.26, "prompt_tokens": 351, "finite": true}
+{"query_id": "v3_hr/464", "language": "fr", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 11.47, "prompt_tokens": 300, "finite": true}
+{"query_id": "v3_hr/466", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 9.92, "prompt_tokens": 293, "finite": true}
+{"query_id": "v3_hr/470", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 12.52, "prompt_tokens": 426, "finite": true}
+{"query_id": "v3_hr/471", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 8.71, "prompt_tokens": 273, "finite": true}
+{"query_id": "v3_hr/476", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 13.77, "prompt_tokens": 461, "finite": true}
+{"query_id": "v3_hr/477", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 8.42, "prompt_tokens": 365, "finite": true}
+{"query_id": "v3_hr/484", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 9.2, "prompt_tokens": 276, "finite": true}
+{"query_id": "v3_hr/488", "language": "fr", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 17.4, "prompt_tokens": 330, "finite": true}
+{"query_id": "v3_hr/490", "language": "fr", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 11.2, "prompt_tokens": 340, "finite": true}
+{"query_id": "v3_hr/497", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 12.88, "prompt_tokens": 355, "finite": true}
+{"query_id": "v3_hr/500", "language": "fr", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 10.38, "prompt_tokens": 261, "finite": true}
+{"query_id": "v3_hr/502", "language": "fr", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 14.0, "prompt_tokens": 279, "finite": true}
+{"query_id": "v3_hr/503", "language": "fr", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 11.99, "prompt_tokens": 262, "finite": true}
+{"query_id": "v3_hr/506", "language": "fr", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 11.83, "prompt_tokens": 320, "finite": true}
+{"query_id": "v3_hr/514", "language": "fr", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 10.16, "prompt_tokens": 268, "finite": true}
+{"query_id": "v3_hr/515", "language": "fr", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 13.41, "prompt_tokens": 286, "finite": true}
+{"query_id": "v3_hr/517", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 10.85, "prompt_tokens": 295, "finite": true}
+{"query_id": "v3_hr/524", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 8.36, "prompt_tokens": 273, "finite": true}
+{"query_id": "v3_hr/527", "language": "fr", "setting": "5x1280", "label": "partially correct", "auto": false, "attempts": 1, "seconds": 13.5, "prompt_tokens": 416, "finite": true}
+{"query_id": "v3_hr/528", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 12.94, "prompt_tokens": 320, "finite": true}
+{"query_id": "v3_hr/532", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 10.98, "prompt_tokens": 295, "finite": true}
+{"query_id": "v3_hr/534", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 13.39, "prompt_tokens": 325, "finite": true}
+{"query_id": "v3_hr/537", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 10.02, "prompt_tokens": 277, "finite": true}
+{"query_id": "v3_hr/543", "language": "fr", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 9.73, "prompt_tokens": 271, "finite": true}
+{"query_id": "v3_hr/544", "language": "fr", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 14.31, "prompt_tokens": 280, "finite": true}
+{"query_id": "v3_hr/545", "language": "fr", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 10.71, "prompt_tokens": 271, "finite": true}
+{"query_id": "v3_hr/546", "language": "fr", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 9.25, "prompt_tokens": 232, "finite": true}
+{"query_id": "v3_hr/554", "language": "fr", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 12.79, "prompt_tokens": 262, "finite": true}
+{"query_id": "v3_hr/558", "language": "fr", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 11.74, "prompt_tokens": 265, "finite": true}
+{"query_id": "v3_hr/562", "language": "fr", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 13.14, "prompt_tokens": 329, "finite": true}
+{"query_id": "v3_hr/565", "language": "fr", "setting": "5x1280", "label": "partially correct", "auto": false, "attempts": 1, "seconds": 12.06, "prompt_tokens": 329, "finite": true}
+{"query_id": "v3_hr/566", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 9.86, "prompt_tokens": 286, "finite": true}
+{"query_id": "v3_hr/579", "language": "fr", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 13.82, "prompt_tokens": 401, "finite": true}
+{"query_id": "v3_hr/58", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 8.4, "prompt_tokens": 253, "finite": true}
+{"query_id": "v3_hr/584", "language": "fr", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 11.3, "prompt_tokens": 301, "finite": true}
+{"query_id": "v3_hr/585", "language": "fr", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 17.97, "prompt_tokens": 285, "finite": true}
+{"query_id": "v3_hr/586", "language": "fr", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 11.32, "prompt_tokens": 264, "finite": true}
+{"query_id": "v3_hr/590", "language": "fr", "setting": "5x1280", "label": "partially correct", "auto": false, "attempts": 1, "seconds": 13.17, "prompt_tokens": 380, "finite": true}
+{"query_id": "v3_hr/592", "language": "fr", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 11.02, "prompt_tokens": 354, "finite": true}
+{"query_id": "v3_hr/594", "language": "fr", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 8.98, "prompt_tokens": 287, "finite": true}
+{"query_id": "v3_hr/596", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 8.6, "prompt_tokens": 255, "finite": true}
+{"query_id": "v3_hr/597", "language": "fr", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 10.23, "prompt_tokens": 260, "finite": true}
+{"query_id": "v3_hr/600", "language": "fr", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 13.39, "prompt_tokens": 329, "finite": true}
+{"query_id": "v3_hr/61", "language": "en", "setting": "5x1280", "label": "partially correct", "auto": false, "attempts": 1, "seconds": 14.8, "prompt_tokens": 414, "finite": true}
+{"query_id": "v3_hr/62", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 9.57, "prompt_tokens": 273, "finite": true}
+{"query_id": "v3_hr/65", "language": "en", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 13.36, "prompt_tokens": 329, "finite": true}
+{"query_id": "v3_hr/66", "language": "en", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 10.4, "prompt_tokens": 369, "finite": true}
+{"query_id": "v3_hr/68", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 8.39, "prompt_tokens": 302, "finite": true}
+{"query_id": "v3_hr/70", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 15.23, "prompt_tokens": 470, "finite": true}
+{"query_id": "v3_hr/71", "language": "en", "setting": "5x1280", "label": "partially correct", "auto": false, "attempts": 1, "seconds": 20.84, "prompt_tokens": 421, "finite": true}
+{"query_id": "v3_hr/72", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 7.55, "prompt_tokens": 242, "finite": true}
+{"query_id": "v3_hr/75", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 11.87, "prompt_tokens": 292, "finite": true}
+{"query_id": "v3_hr/81", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 7.45, "prompt_tokens": 240, "finite": true}
+{"query_id": "v3_hr/82", "language": "en", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 8.78, "prompt_tokens": 293, "finite": true}
+{"query_id": "v3_hr/83", "language": "en", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 11.34, "prompt_tokens": 273, "finite": true}
+{"query_id": "v3_hr/87", "language": "en", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 9.75, "prompt_tokens": 257, "finite": true}
+{"query_id": "v3_hr/89", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 15.25, "prompt_tokens": 352, "finite": true}
+{"query_id": "v3_hr/92", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 8.0, "prompt_tokens": 259, "finite": true}
+{"query_id": "v3_hr/96", "language": "en", "setting": "5x1280", "label": "partially correct", "auto": false, "attempts": 1, "seconds": 13.91, "prompt_tokens": 350, "finite": true}
+{"query_id": "v3_hr/98", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 12.23, "prompt_tokens": 462, "finite": true}

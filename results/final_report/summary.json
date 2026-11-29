@@ -1,0 +1,158 @@
+{
+  "retrieval": {
+    "test_mean": {
+      "visual": 0.6087,
+      "rerank": 0.6426,
+      "dense": 0.5246,
+      "bm25": 0.3136,
+      "text": 0.4651,
+      "best": 0.6419
+    },
+    "dev_mean": {
+      "bm25": 0.4198,
+      "dense": 0.5749,
+      "text": 0.5385,
+      "visual": 0.708,
+      "rerank": 0.7005,
+      "best": 0.7228
+    },
+    "pipeline_minus": {
+      "bm25": {
+        "queries": 4838,
+        "delta": 0.3273,
+        "low": 0.3175,
+        "high": 0.3373
+      },
+      "dense": {
+        "queries": 4838,
+        "delta": 0.1189,
+        "low": 0.11,
+        "high": 0.128
+      },
+      "text": {
+        "queries": 4838,
+        "delta": 0.1768,
+        "low": 0.1679,
+        "high": 0.1857
+      },
+      "visual": {
+        "queries": 4838,
+        "delta": 0.033,
+        "low": 0.0291,
+        "high": 0.037
+      },
+      "rerank": {
+        "queries": 4838,
+        "delta": -0.0007,
+        "low": -0.0046,
+        "high": 0.0031
+      }
+    }
+  },
+  "answers": {
+    "per_dataset": {
+      "v3_computer_science": {
+        "accuracy": 0.825,
+        "correct_or_partial": 0.935
+      },
+      "v3_energy": {
+        "accuracy": 0.7091,
+        "correct_or_partial": 0.8318
+      },
+      "v3_finance_en": {
+        "accuracy": 0.6,
+        "correct_or_partial": 0.7047
+      },
+      "v3_finance_fr": {
+        "accuracy": 0.6311,
+        "correct_or_partial": 0.7525
+      },
+      "v3_hr": {
+        "accuracy": 0.5194,
+        "correct_or_partial": 0.6505
+      },
+      "v3_industrial": {
+        "accuracy": 0.5631,
+        "correct_or_partial": 0.7427
+      },
+      "v3_pharmaceuticals": {
+        "accuracy": 0.6421,
+        "correct_or_partial": 0.799
+      },
+      "v3_physics": {
+        "accuracy": 0.8218,
+        "correct_or_partial": 0.9356
+      }
+    },
+    "test_mean": {
+      "all": {
+        "mean": 0.664,
+        "low": 0.6357,
+        "high": 0.6915
+      },
+      "en": {
+        "mean": 0.6923,
+        "low": 0.6609,
+        "high": 0.7234
+      },
+      "fr": {
+        "mean": 0.6356,
+        "low": 0.6031,
+        "high": 0.6672
+      }
+    },
+    "dev_mean": {
+      "all": {
+        "mean": 0.6999,
+        "low": 0.6571,
+        "high": 0.7418
+      },
+      "en": {
+        "mean": 0.6915,
+        "low": 0.6338,
+        "high": 0.747
+      },
+      "fr": {
+        "mean": 0.7082,
+        "low": 0.6582,
+        "high": 0.7571
+      }
+    },
+    "paper_mean": 65.7,
+    "paper_hard": 54.7
+  },
+  "visual_check": {
+    "v3_computer_science": {
+      "ours": 0.7399,
+      "card": 0.7419
+    },
+    "v3_energy": {
+      "ours": 0.606,
+      "card": 0.6023
+    },
+    "v3_finance_en": {
+      "ours": 0.6756,
+      "card": 0.6753
+    },
+    "v3_finance_fr": {
+      "ours": 0.4235,
+      "card": 0.4202
+    },
+    "v3_hr": {
+      "ours": 0.6093,
+      "card": 0.6037
+    },
+    "v3_industrial": {
+      "ours": 0.5746,
+      "card": 0.5787
+    },
+    "v3_pharmaceuticals": {
+      "ours": 0.6612,
+      "card": 0.6612
+    },
+    "v3_physics": {
+      "ours": 0.4607,
+      "card": 0.464
+    }
+  }
+}

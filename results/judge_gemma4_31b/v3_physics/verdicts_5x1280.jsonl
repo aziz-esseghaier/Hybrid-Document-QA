@@ -1,0 +1,202 @@
+{"query_id": "v3_physics/1", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 14.05, "prompt_tokens": 523, "finite": true}
+{"query_id": "v3_physics/101", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 10.71, "prompt_tokens": 335, "finite": true}
+{"query_id": "v3_physics/103", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 12.59, "prompt_tokens": 467, "finite": true}
+{"query_id": "v3_physics/104", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 14.64, "prompt_tokens": 451, "finite": true}
+{"query_id": "v3_physics/107", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 8.46, "prompt_tokens": 238, "finite": true}
+{"query_id": "v3_physics/109", "language": "fr", "setting": "5x1280", "label": "partially correct", "auto": false, "attempts": 1, "seconds": 13.36, "prompt_tokens": 391, "finite": true}
+{"query_id": "v3_physics/113", "language": "fr", "setting": "5x1280", "label": "partially correct", "auto": false, "attempts": 1, "seconds": 18.05, "prompt_tokens": 528, "finite": true}
+{"query_id": "v3_physics/114", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 11.08, "prompt_tokens": 257, "finite": true}
+{"query_id": "v3_physics/115", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 11.16, "prompt_tokens": 334, "finite": true}
+{"query_id": "v3_physics/119", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 13.78, "prompt_tokens": 357, "finite": true}
+{"query_id": "v3_physics/120", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 12.43, "prompt_tokens": 422, "finite": true}
+{"query_id": "v3_physics/123", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 11.15, "prompt_tokens": 232, "finite": true}
+{"query_id": "v3_physics/128", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 12.42, "prompt_tokens": 396, "finite": true}
+{"query_id": "v3_physics/129", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 12.4, "prompt_tokens": 406, "finite": true}
+{"query_id": "v3_physics/13", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 13.73, "prompt_tokens": 410, "finite": true}
+{"query_id": "v3_physics/131", "language": "fr", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 11.78, "prompt_tokens": 262, "finite": true}
+{"query_id": "v3_physics/132", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 15.13, "prompt_tokens": 592, "finite": true}
+{"query_id": "v3_physics/133", "language": "fr", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 14.59, "prompt_tokens": 537, "finite": true}
+{"query_id": "v3_physics/136", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 11.49, "prompt_tokens": 354, "finite": true}
+{"query_id": "v3_physics/137", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 9.92, "prompt_tokens": 351, "finite": true}
+{"query_id": "v3_physics/14", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 14.6, "prompt_tokens": 546, "finite": true}
+{"query_id": "v3_physics/140", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 12.75, "prompt_tokens": 448, "finite": true}
+{"query_id": "v3_physics/141", "language": "fr", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 14.05, "prompt_tokens": 374, "finite": true}
+{"query_id": "v3_physics/146", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 12.22, "prompt_tokens": 361, "finite": true}
+{"query_id": "v3_physics/147", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 13.06, "prompt_tokens": 393, "finite": true}
+{"query_id": "v3_physics/148", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 11.98, "prompt_tokens": 309, "finite": true}
+{"query_id": "v3_physics/154", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 15.4, "prompt_tokens": 560, "finite": true}
+{"query_id": "v3_physics/157", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 8.48, "prompt_tokens": 226, "finite": true}
+{"query_id": "v3_physics/162", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 11.27, "prompt_tokens": 385, "finite": true}
+{"query_id": "v3_physics/167", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 10.48, "prompt_tokens": 278, "finite": true}
+{"query_id": "v3_physics/17", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 10.93, "prompt_tokens": 377, "finite": true}
+{"query_id": "v3_physics/171", "language": "fr", "setting": "5x1280", "label": "partially correct", "auto": false, "attempts": 1, "seconds": 13.48, "prompt_tokens": 296, "finite": true}
+{"query_id": "v3_physics/173", "language": "fr", "setting": "5x1280", "label": "partially correct", "auto": false, "attempts": 1, "seconds": 12.36, "prompt_tokens": 358, "finite": true}
+{"query_id": "v3_physics/174", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 13.53, "prompt_tokens": 462, "finite": true}
+{"query_id": "v3_physics/176", "language": "fr", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 13.05, "prompt_tokens": 449, "finite": true}
+{"query_id": "v3_physics/185", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 15.63, "prompt_tokens": 644, "finite": true}
+{"query_id": "v3_physics/187", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 9.3, "prompt_tokens": 258, "finite": true}
+{"query_id": "v3_physics/190", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 12.39, "prompt_tokens": 388, "finite": true}
+{"query_id": "v3_physics/192", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 11.53, "prompt_tokens": 313, "finite": true}
+{"query_id": "v3_physics/198", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 12.61, "prompt_tokens": 452, "finite": true}
+{"query_id": "v3_physics/203", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 11.69, "prompt_tokens": 423, "finite": true}
+{"query_id": "v3_physics/207", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 14.67, "prompt_tokens": 402, "finite": true}
+{"query_id": "v3_physics/209", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 9.4, "prompt_tokens": 273, "finite": true}
+{"query_id": "v3_physics/21", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 11.43, "prompt_tokens": 352, "finite": true}
+{"query_id": "v3_physics/211", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 12.42, "prompt_tokens": 400, "finite": true}
+{"query_id": "v3_physics/215", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 11.02, "prompt_tokens": 301, "finite": true}
+{"query_id": "v3_physics/216", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 14.63, "prompt_tokens": 493, "finite": true}
+{"query_id": "v3_physics/220", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 14.86, "prompt_tokens": 548, "finite": true}
+{"query_id": "v3_physics/221", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 11.61, "prompt_tokens": 377, "finite": true}
+{"query_id": "v3_physics/223", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 10.16, "prompt_tokens": 358, "finite": true}
+{"query_id": "v3_physics/228", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 12.86, "prompt_tokens": 418, "finite": true}
+{"query_id": "v3_physics/237", "language": "fr", "setting": "5x1280", "label": "partially correct", "auto": false, "attempts": 1, "seconds": 14.53, "prompt_tokens": 334, "finite": true}
+{"query_id": "v3_physics/238", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 11.99, "prompt_tokens": 435, "finite": true}
+{"query_id": "v3_physics/241", "language": "fr", "setting": "5x1280", "label": "partially correct", "auto": false, "attempts": 1, "seconds": 13.87, "prompt_tokens": 340, "finite": true}
+{"query_id": "v3_physics/245", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 11.16, "prompt_tokens": 281, "finite": true}
+{"query_id": "v3_physics/248", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 11.47, "prompt_tokens": 284, "finite": true}
+{"query_id": "v3_physics/249", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 11.17, "prompt_tokens": 381, "finite": true}
+{"query_id": "v3_physics/250", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 11.96, "prompt_tokens": 300, "finite": true}
+{"query_id": "v3_physics/252", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 13.16, "prompt_tokens": 442, "finite": true}
+{"query_id": "v3_physics/254", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 13.89, "prompt_tokens": 416, "finite": true}
+{"query_id": "v3_physics/255", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 8.74, "prompt_tokens": 253, "finite": true}
+{"query_id": "v3_physics/26", "language": "fr", "setting": "5x1280", "label": "partially correct", "auto": false, "attempts": 1, "seconds": 13.35, "prompt_tokens": 439, "finite": true}
+{"query_id": "v3_physics/261", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 11.52, "prompt_tokens": 294, "finite": true}
+{"query_id": "v3_physics/263", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 15.78, "prompt_tokens": 486, "finite": true}
+{"query_id": "v3_physics/269", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 10.29, "prompt_tokens": 327, "finite": true}
+{"query_id": "v3_physics/27", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 8.28, "prompt_tokens": 260, "finite": true}
+{"query_id": "v3_physics/271", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 8.29, "prompt_tokens": 262, "finite": true}
+{"query_id": "v3_physics/273", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 13.99, "prompt_tokens": 404, "finite": true}
+{"query_id": "v3_physics/274", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 15.45, "prompt_tokens": 570, "finite": true}
+{"query_id": "v3_physics/280", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 10.73, "prompt_tokens": 350, "finite": true}
+{"query_id": "v3_physics/282", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 17.15, "prompt_tokens": 414, "finite": true}
+{"query_id": "v3_physics/284", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 8.83, "prompt_tokens": 245, "finite": true}
+{"query_id": "v3_physics/29", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 12.44, "prompt_tokens": 372, "finite": true}
+{"query_id": "v3_physics/292", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 9.81, "prompt_tokens": 380, "finite": true}
+{"query_id": "v3_physics/298", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 7.73, "prompt_tokens": 249, "finite": true}
+{"query_id": "v3_physics/30", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 10.03, "prompt_tokens": 277, "finite": true}
+{"query_id": "v3_physics/303", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 11.53, "prompt_tokens": 435, "finite": true}
+{"query_id": "v3_physics/307", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 13.2, "prompt_tokens": 346, "finite": true}
+{"query_id": "v3_physics/308", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 12.15, "prompt_tokens": 360, "finite": true}
+{"query_id": "v3_physics/310", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 12.35, "prompt_tokens": 359, "finite": true}
+{"query_id": "v3_physics/311", "language": "en", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 12.39, "prompt_tokens": 315, "finite": true}
+{"query_id": "v3_physics/315", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 11.6, "prompt_tokens": 339, "finite": true}
+{"query_id": "v3_physics/316", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 13.31, "prompt_tokens": 454, "finite": true}
+{"query_id": "v3_physics/319", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 9.84, "prompt_tokens": 340, "finite": true}
+{"query_id": "v3_physics/32", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 9.37, "prompt_tokens": 264, "finite": true}
+{"query_id": "v3_physics/323", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 10.79, "prompt_tokens": 339, "finite": true}
+{"query_id": "v3_physics/328", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 13.15, "prompt_tokens": 378, "finite": true}
+{"query_id": "v3_physics/329", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 7.65, "prompt_tokens": 253, "finite": true}
+{"query_id": "v3_physics/331", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 14.7, "prompt_tokens": 339, "finite": true}
+{"query_id": "v3_physics/332", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 9.92, "prompt_tokens": 266, "finite": true}
+{"query_id": "v3_physics/334", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 7.43, "prompt_tokens": 245, "finite": true}
+{"query_id": "v3_physics/339", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 12.16, "prompt_tokens": 280, "finite": true}
+{"query_id": "v3_physics/346", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 12.39, "prompt_tokens": 354, "finite": true}
+{"query_id": "v3_physics/347", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 16.74, "prompt_tokens": 338, "finite": true}
+{"query_id": "v3_physics/352", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 2, "seconds": 21.7, "prompt_tokens": 248, "finite": true}
+{"query_id": "v3_physics/354", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 12.27, "prompt_tokens": 475, "finite": true}
+{"query_id": "v3_physics/355", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 12.47, "prompt_tokens": 313, "finite": true}
+{"query_id": "v3_physics/358", "language": "en", "setting": "5x1280", "label": "partially correct", "auto": false, "attempts": 1, "seconds": 16.37, "prompt_tokens": 388, "finite": true}
+{"query_id": "v3_physics/362", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 10.62, "prompt_tokens": 286, "finite": true}
+{"query_id": "v3_physics/37", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 12.09, "prompt_tokens": 322, "finite": true}
+{"query_id": "v3_physics/370", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 15.32, "prompt_tokens": 479, "finite": true}
+{"query_id": "v3_physics/372", "language": "en", "setting": "5x1280", "label": "partially correct", "auto": false, "attempts": 1, "seconds": 13.53, "prompt_tokens": 374, "finite": true}
+{"query_id": "v3_physics/375", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 11.65, "prompt_tokens": 344, "finite": true}
+{"query_id": "v3_physics/381", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 11.86, "prompt_tokens": 383, "finite": true}
+{"query_id": "v3_physics/383", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 12.19, "prompt_tokens": 320, "finite": true}
+{"query_id": "v3_physics/388", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 11.65, "prompt_tokens": 420, "finite": true}
+{"query_id": "v3_physics/389", "language": "en", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 9.68, "prompt_tokens": 254, "finite": true}
+{"query_id": "v3_physics/390", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 9.56, "prompt_tokens": 302, "finite": true}
+{"query_id": "v3_physics/391", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 12.23, "prompt_tokens": 376, "finite": true}
+{"query_id": "v3_physics/397", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 10.03, "prompt_tokens": 317, "finite": true}
+{"query_id": "v3_physics/398", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 12.71, "prompt_tokens": 432, "finite": true}
+{"query_id": "v3_physics/400", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 10.72, "prompt_tokens": 329, "finite": true}
+{"query_id": "v3_physics/403", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 9.81, "prompt_tokens": 315, "finite": true}
+{"query_id": "v3_physics/405", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 16.36, "prompt_tokens": 436, "finite": true}
+{"query_id": "v3_physics/406", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 14.97, "prompt_tokens": 429, "finite": true}
+{"query_id": "v3_physics/409", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 10.12, "prompt_tokens": 236, "finite": true}
+{"query_id": "v3_physics/411", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 10.26, "prompt_tokens": 323, "finite": true}
+{"query_id": "v3_physics/415", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 13.52, "prompt_tokens": 442, "finite": true}
+{"query_id": "v3_physics/416", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 9.33, "prompt_tokens": 241, "finite": true}
+{"query_id": "v3_physics/417", "language": "en", "setting": "5x1280", "label": "partially correct", "auto": false, "attempts": 1, "seconds": 14.16, "prompt_tokens": 300, "finite": true}
+{"query_id": "v3_physics/421", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 11.96, "prompt_tokens": 303, "finite": true}
+{"query_id": "v3_physics/422", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 12.53, "prompt_tokens": 336, "finite": true}
+{"query_id": "v3_physics/425", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 10.45, "prompt_tokens": 228, "finite": true}
+{"query_id": "v3_physics/430", "language": "en", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 9.27, "prompt_tokens": 306, "finite": true}
+{"query_id": "v3_physics/431", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 10.74, "prompt_tokens": 328, "finite": true}
+{"query_id": "v3_physics/433", "language": "en", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 11.89, "prompt_tokens": 296, "finite": true}
+{"query_id": "v3_physics/434", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 12.47, "prompt_tokens": 396, "finite": true}
+{"query_id": "v3_physics/435", "language": "en", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 13.04, "prompt_tokens": 453, "finite": true}
+{"query_id": "v3_physics/438", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 10.49, "prompt_tokens": 330, "finite": true}
+{"query_id": "v3_physics/439", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 13.43, "prompt_tokens": 310, "finite": true}
+{"query_id": "v3_physics/44", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 13.41, "prompt_tokens": 467, "finite": true}
+{"query_id": "v3_physics/442", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 12.06, "prompt_tokens": 329, "finite": true}
+{"query_id": "v3_physics/443", "language": "en", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 15.38, "prompt_tokens": 337, "finite": true}
+{"query_id": "v3_physics/448", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 11.14, "prompt_tokens": 304, "finite": true}
+{"query_id": "v3_physics/449", "language": "en", "setting": "5x1280", "label": "partially correct", "auto": false, "attempts": 1, "seconds": 14.63, "prompt_tokens": 442, "finite": true}
+{"query_id": "v3_physics/45", "language": "fr", "setting": "5x1280", "label": "partially correct", "auto": false, "attempts": 1, "seconds": 12.89, "prompt_tokens": 370, "finite": true}
+{"query_id": "v3_physics/450", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 11.68, "prompt_tokens": 302, "finite": true}
+{"query_id": "v3_physics/456", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 13.86, "prompt_tokens": 448, "finite": true}
+{"query_id": "v3_physics/459", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 7.83, "prompt_tokens": 220, "finite": true}
+{"query_id": "v3_physics/464", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 12.16, "prompt_tokens": 349, "finite": true}
+{"query_id": "v3_physics/469", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 10.44, "prompt_tokens": 258, "finite": true}
+{"query_id": "v3_physics/473", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 11.31, "prompt_tokens": 298, "finite": true}
+{"query_id": "v3_physics/475", "language": "en", "setting": "5x1280", "label": "partially correct", "auto": false, "attempts": 1, "seconds": 12.22, "prompt_tokens": 313, "finite": true}
+{"query_id": "v3_physics/476", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 13.64, "prompt_tokens": 406, "finite": true}
+{"query_id": "v3_physics/478", "language": "en", "setting": "5x1280", "label": "partially correct", "auto": false, "attempts": 1, "seconds": 16.13, "prompt_tokens": 402, "finite": true}
+{"query_id": "v3_physics/487", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 13.98, "prompt_tokens": 503, "finite": true}
+{"query_id": "v3_physics/489", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 7.85, "prompt_tokens": 244, "finite": true}
+{"query_id": "v3_physics/492", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 10.81, "prompt_tokens": 294, "finite": true}
+{"query_id": "v3_physics/494", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 12.3, "prompt_tokens": 281, "finite": true}
+{"query_id": "v3_physics/5", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 15.92, "prompt_tokens": 415, "finite": true}
+{"query_id": "v3_physics/50", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 11.55, "prompt_tokens": 260, "finite": true}
+{"query_id": "v3_physics/500", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 12.37, "prompt_tokens": 344, "finite": true}
+{"query_id": "v3_physics/505", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 11.1, "prompt_tokens": 372, "finite": true}
+{"query_id": "v3_physics/509", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 13.58, "prompt_tokens": 376, "finite": true}
+{"query_id": "v3_physics/511", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 8.87, "prompt_tokens": 254, "finite": true}
+{"query_id": "v3_physics/513", "language": "en", "setting": "5x1280", "label": "partially correct", "auto": false, "attempts": 1, "seconds": 12.45, "prompt_tokens": 374, "finite": true}
+{"query_id": "v3_physics/517", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 10.43, "prompt_tokens": 270, "finite": true}
+{"query_id": "v3_physics/518", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 12.5, "prompt_tokens": 373, "finite": true}
+{"query_id": "v3_physics/52", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 15.38, "prompt_tokens": 586, "finite": true}
+{"query_id": "v3_physics/522", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 13.19, "prompt_tokens": 468, "finite": true}
+{"query_id": "v3_physics/523", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 11.46, "prompt_tokens": 340, "finite": true}
+{"query_id": "v3_physics/525", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 11.68, "prompt_tokens": 330, "finite": true}
+{"query_id": "v3_physics/53", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 13.58, "prompt_tokens": 360, "finite": true}
+{"query_id": "v3_physics/530", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 10.94, "prompt_tokens": 375, "finite": true}
+{"query_id": "v3_physics/539", "language": "en", "setting": "5x1280", "label": "partially correct", "auto": false, "attempts": 1, "seconds": 14.75, "prompt_tokens": 299, "finite": true}
+{"query_id": "v3_physics/540", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 11.91, "prompt_tokens": 358, "finite": true}
+{"query_id": "v3_physics/543", "language": "en", "setting": "5x1280", "label": "partially correct", "auto": false, "attempts": 1, "seconds": 14.37, "prompt_tokens": 301, "finite": true}
+{"query_id": "v3_physics/547", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 12.33, "prompt_tokens": 265, "finite": true}
+{"query_id": "v3_physics/550", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 9.9, "prompt_tokens": 256, "finite": true}
+{"query_id": "v3_physics/551", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 12.12, "prompt_tokens": 337, "finite": true}
+{"query_id": "v3_physics/552", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 11.57, "prompt_tokens": 271, "finite": true}
+{"query_id": "v3_physics/554", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 13.02, "prompt_tokens": 375, "finite": true}
+{"query_id": "v3_physics/556", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 12.44, "prompt_tokens": 327, "finite": true}
+{"query_id": "v3_physics/557", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 7.49, "prompt_tokens": 242, "finite": true}
+{"query_id": "v3_physics/56", "language": "fr", "setting": "5x1280", "label": "partially correct", "auto": false, "attempts": 1, "seconds": 19.01, "prompt_tokens": 482, "finite": true}
+{"query_id": "v3_physics/563", "language": "en", "setting": "5x1280", "label": "partially correct", "auto": false, "attempts": 1, "seconds": 13.61, "prompt_tokens": 259, "finite": true}
+{"query_id": "v3_physics/565", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 14.6, "prompt_tokens": 428, "finite": true}
+{"query_id": "v3_physics/571", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 11.5, "prompt_tokens": 296, "finite": true}
+{"query_id": "v3_physics/573", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 7.69, "prompt_tokens": 249, "finite": true}
+{"query_id": "v3_physics/575", "language": "en", "setting": "5x1280", "label": "partially correct", "auto": false, "attempts": 1, "seconds": 13.27, "prompt_tokens": 348, "finite": true}
+{"query_id": "v3_physics/576", "language": "en", "setting": "5x1280", "label": "partially correct", "auto": false, "attempts": 1, "seconds": 15.47, "prompt_tokens": 476, "finite": true}
+{"query_id": "v3_physics/582", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 11.23, "prompt_tokens": 302, "finite": true}
+{"query_id": "v3_physics/584", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 11.96, "prompt_tokens": 356, "finite": true}
+{"query_id": "v3_physics/586", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 8.7, "prompt_tokens": 235, "finite": true}
+{"query_id": "v3_physics/594", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 9.3, "prompt_tokens": 313, "finite": true}
+{"query_id": "v3_physics/6", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 12.62, "prompt_tokens": 402, "finite": true}
+{"query_id": "v3_physics/60", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 11.76, "prompt_tokens": 357, "finite": true}
+{"query_id": "v3_physics/600", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 7.72, "prompt_tokens": 241, "finite": true}
+{"query_id": "v3_physics/68", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 12.87, "prompt_tokens": 605, "finite": true}
+{"query_id": "v3_physics/70", "language": "fr", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 15.13, "prompt_tokens": 487, "finite": true}
+{"query_id": "v3_physics/73", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 11.88, "prompt_tokens": 414, "finite": true}
+{"query_id": "v3_physics/79", "language": "fr", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 14.22, "prompt_tokens": 461, "finite": true}
+{"query_id": "v3_physics/8", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 13.28, "prompt_tokens": 399, "finite": true}
+{"query_id": "v3_physics/81", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 13.21, "prompt_tokens": 338, "finite": true}
+{"query_id": "v3_physics/86", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 13.81, "prompt_tokens": 492, "finite": true}
+{"query_id": "v3_physics/87", "language": "fr", "setting": "5x1280", "label": "partially correct", "auto": false, "attempts": 1, "seconds": 12.88, "prompt_tokens": 315, "finite": true}
+{"query_id": "v3_physics/88", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 9.53, "prompt_tokens": 323, "finite": true}
+{"query_id": "v3_physics/89", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 13.27, "prompt_tokens": 462, "finite": true}
+{"query_id": "v3_physics/9", "language": "fr", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 15.36, "prompt_tokens": 378, "finite": true}
+{"query_id": "v3_physics/95", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 12.65, "prompt_tokens": 357, "finite": true}
+{"query_id": "v3_physics/96", "language": "fr", "setting": "5x1280", "label": "partially correct", "auto": false, "attempts": 1, "seconds": 14.68, "prompt_tokens": 538, "finite": true}
+{"query_id": "v3_physics/98", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 10.9, "prompt_tokens": 366, "finite": true}

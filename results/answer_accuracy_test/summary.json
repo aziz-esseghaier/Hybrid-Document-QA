@@ -1,0 +1,228 @@
+{
+  "role": "test",
+  "judge": "gemma4_31b",
+  "setting": "5x1280",
+  "datasets": [
+    "v3_computer_science",
+    "v3_energy",
+    "v3_finance_en",
+    "v3_finance_fr",
+    "v3_hr",
+    "v3_industrial",
+    "v3_pharmaceuticals",
+    "v3_physics"
+  ],
+  "questions": 1654,
+  "groups": {
+    "v3_computer_science/en": {
+      "questions": 100,
+      "accuracy": {
+        "mean": 0.87,
+        "low": 0.8,
+        "high": 0.93
+      },
+      "correct_or_partial": 0.96,
+      "relevant_page_given": 0.98,
+      "accuracy_when_relevant_given": 0.8673,
+      "accuracy_when_none_given": 1.0
+    },
+    "v3_computer_science/fr": {
+      "questions": 100,
+      "accuracy": {
+        "mean": 0.78,
+        "low": 0.7,
+        "high": 0.86
+      },
+      "correct_or_partial": 0.91,
+      "relevant_page_given": 1.0,
+      "accuracy_when_relevant_given": 0.78,
+      "accuracy_when_none_given": null
+    },
+    "v3_energy/en": {
+      "questions": 110,
+      "accuracy": {
+        "mean": 0.7273,
+        "low": 0.6429,
+        "high": 0.8095
+      },
+      "correct_or_partial": 0.8273,
+      "relevant_page_given": 0.9273,
+      "accuracy_when_relevant_given": 0.7451,
+      "accuracy_when_none_given": 0.5
+    },
+    "v3_energy/fr": {
+      "questions": 110,
+      "accuracy": {
+        "mean": 0.6909,
+        "low": 0.6038,
+        "high": 0.7739
+      },
+      "correct_or_partial": 0.8364,
+      "relevant_page_given": 0.9364,
+      "accuracy_when_relevant_given": 0.699,
+      "accuracy_when_none_given": 0.5714
+    },
+    "v3_finance_en/en": {
+      "questions": 105,
+      "accuracy": {
+        "mean": 0.6762,
+        "low": 0.5833,
+        "high": 0.767
+      },
+      "correct_or_partial": 0.7714,
+      "relevant_page_given": 0.9714,
+      "accuracy_when_relevant_given": 0.6863,
+      "accuracy_when_none_given": 0.3333
+    },
+    "v3_finance_en/fr": {
+      "questions": 105,
+      "accuracy": {
+        "mean": 0.5238,
+        "low": 0.4231,
+        "high": 0.6226
+      },
+      "correct_or_partial": 0.6381,
+      "relevant_page_given": 0.9143,
+      "accuracy_when_relevant_given": 0.5417,
+      "accuracy_when_none_given": 0.3333
+    },
+    "v3_finance_fr/en": {
+      "questions": 103,
+      "accuracy": {
+        "mean": 0.6408,
+        "low": 0.549,
+        "high": 0.7327
+      },
+      "correct_or_partial": 0.7379,
+      "relevant_page_given": 0.8252,
+      "accuracy_when_relevant_given": 0.6941,
+      "accuracy_when_none_given": 0.3889
+    },
+    "v3_finance_fr/fr": {
+      "questions": 103,
+      "accuracy": {
+        "mean": 0.6214,
+        "low": 0.5248,
+        "high": 0.7129
+      },
+      "correct_or_partial": 0.767,
+      "relevant_page_given": 0.8252,
+      "accuracy_when_relevant_given": 0.6706,
+      "accuracy_when_none_given": 0.3889
+    },
+    "v3_hr/en": {
+      "questions": 103,
+      "accuracy": {
+        "mean": 0.5534,
+        "low": 0.46,
+        "high": 0.6471
+      },
+      "correct_or_partial": 0.6602,
+      "relevant_page_given": 0.9223,
+      "accuracy_when_relevant_given": 0.5684,
+      "accuracy_when_none_given": 0.375
+    },
+    "v3_hr/fr": {
+      "questions": 103,
+      "accuracy": {
+        "mean": 0.4854,
+        "low": 0.3883,
+        "high": 0.5825
+      },
+      "correct_or_partial": 0.6408,
+      "relevant_page_given": 0.8447,
+      "accuracy_when_relevant_given": 0.5632,
+      "accuracy_when_none_given": 0.0625
+    },
+    "v3_industrial/en": {
+      "questions": 103,
+      "accuracy": {
+        "mean": 0.5825,
+        "low": 0.4854,
+        "high": 0.6765
+      },
+      "correct_or_partial": 0.7767,
+      "relevant_page_given": 0.8447,
+      "accuracy_when_relevant_given": 0.6322,
+      "accuracy_when_none_given": 0.3125
+    },
+    "v3_industrial/fr": {
+      "questions": 103,
+      "accuracy": {
+        "mean": 0.5437,
+        "low": 0.4466,
+        "high": 0.6381
+      },
+      "correct_or_partial": 0.7087,
+      "relevant_page_given": 0.7379,
+      "accuracy_when_relevant_given": 0.6447,
+      "accuracy_when_none_given": 0.2593
+    },
+    "v3_pharmaceuticals/en": {
+      "questions": 102,
+      "accuracy": {
+        "mean": 0.6667,
+        "low": 0.5728,
+        "high": 0.7549
+      },
+      "correct_or_partial": 0.7941,
+      "relevant_page_given": 0.8922,
+      "accuracy_when_relevant_given": 0.7143,
+      "accuracy_when_none_given": 0.2727
+    },
+    "v3_pharmaceuticals/fr": {
+      "questions": 102,
+      "accuracy": {
+        "mean": 0.6176,
+        "low": 0.52,
+        "high": 0.71
+      },
+      "correct_or_partial": 0.8039,
+      "relevant_page_given": 0.9118,
+      "accuracy_when_relevant_given": 0.6452,
+      "accuracy_when_none_given": 0.3333
+    },
+    "v3_physics/en": {
+      "questions": 101,
+      "accuracy": {
+        "mean": 0.8218,
+        "low": 0.7451,
+        "high": 0.8911
+      },
+      "correct_or_partial": 0.9406,
+      "relevant_page_given": 0.8416,
+      "accuracy_when_relevant_given": 0.8471,
+      "accuracy_when_none_given": 0.6875
+    },
+    "v3_physics/fr": {
+      "questions": 101,
+      "accuracy": {
+        "mean": 0.8218,
+        "low": 0.7451,
+        "high": 0.8911
+      },
+      "correct_or_partial": 0.9307,
+      "relevant_page_given": 0.8416,
+      "accuracy_when_relevant_given": 0.8588,
+      "accuracy_when_none_given": 0.625
+    }
+  },
+  "macro": {
+    "all": {
+      "mean": 0.664,
+      "low": 0.6357,
+      "high": 0.6915
+    },
+    "en": {
+      "mean": 0.6923,
+      "low": 0.6609,
+      "high": 0.7234
+    },
+    "fr": {
+      "mean": 0.6356,
+      "low": 0.6031,
+      "high": 0.6672
+    }
+  },
+  "micro_accuracy": 0.6632
+}

@@ -1,0 +1,7 @@
+{
+  "collection": "text_v3_pharmaceuticals",
+  "points": 3194,
+  "dim": 2560,
+  "bm25_language": "english",
+  "bm25_avg_len": 115.6
+}

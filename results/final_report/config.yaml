@@ -1,0 +1,32 @@
+datasets_config: configs/datasets.yaml
+test:
+  retrieval: results/fusion_test/summary.json
+  answers: results/answer_accuracy_test/summary.json
+  qrels: results/qrels_test/{dataset}.jsonl
+  visual_rankings: results/visual_tomoro_eval/{dataset}/rankings_full.jsonl
+dev:
+  retrieval: results/fusion_rerank_tomoro_top20/summary.json
+  text: results/text_eval/{dataset}/metrics.json
+  answers: results/answer_accuracy/summary.json
+paper:
+  answer_accuracy:
+    v3_computer_science: 85.1
+    v3_energy: 62.7
+    v3_finance_en: 65.0
+    v3_finance_fr: 52.8
+    v3_hr: 64.8
+    v3_industrial: 59.4
+    v3_pharmaceuticals: 65.9
+    v3_physics: 69.9
+  answer_accuracy_mean: 65.7
+  answer_accuracy_hard: 54.7
+model_card:
+  ndcg@5_en:
+    v3_computer_science: 0.7419
+    v3_energy: 0.6023
+    v3_finance_en: 0.6753
+    v3_finance_fr: 0.4202
+    v3_hr: 0.6037
+    v3_industrial: 0.5787
+    v3_pharmaceuticals: 0.6612
+    v3_physics: 0.464

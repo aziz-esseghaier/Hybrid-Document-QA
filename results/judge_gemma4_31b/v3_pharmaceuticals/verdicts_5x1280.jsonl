@@ -1,0 +1,204 @@
+{"query_id": "v3_pharmaceuticals/10", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 12.92, "prompt_tokens": 362, "finite": true}
+{"query_id": "v3_pharmaceuticals/105", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 11.92, "prompt_tokens": 349, "finite": true}
+{"query_id": "v3_pharmaceuticals/108", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 9.93, "prompt_tokens": 341, "finite": true}
+{"query_id": "v3_pharmaceuticals/109", "language": "en", "setting": "5x1280", "label": "partially correct", "auto": false, "attempts": 1, "seconds": 12.98, "prompt_tokens": 269, "finite": true}
+{"query_id": "v3_pharmaceuticals/110", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 12.75, "prompt_tokens": 316, "finite": true}
+{"query_id": "v3_pharmaceuticals/111", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 10.26, "prompt_tokens": 322, "finite": true}
+{"query_id": "v3_pharmaceuticals/112", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 10.44, "prompt_tokens": 337, "finite": true}
+{"query_id": "v3_pharmaceuticals/113", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 9.4, "prompt_tokens": 372, "finite": true}
+{"query_id": "v3_pharmaceuticals/115", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 14.27, "prompt_tokens": 379, "finite": true}
+{"query_id": "v3_pharmaceuticals/119", "language": "en", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 16.85, "prompt_tokens": 319, "finite": true}
+{"query_id": "v3_pharmaceuticals/122", "language": "en", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 13.0, "prompt_tokens": 336, "finite": true}
+{"query_id": "v3_pharmaceuticals/123", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 10.5, "prompt_tokens": 268, "finite": true}
+{"query_id": "v3_pharmaceuticals/124", "language": "en", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 13.33, "prompt_tokens": 362, "finite": true}
+{"query_id": "v3_pharmaceuticals/125", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 11.38, "prompt_tokens": 332, "finite": true}
+{"query_id": "v3_pharmaceuticals/127", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 12.97, "prompt_tokens": 440, "finite": true}
+{"query_id": "v3_pharmaceuticals/129", "language": "en", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 11.77, "prompt_tokens": 370, "finite": true}
+{"query_id": "v3_pharmaceuticals/130", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 12.88, "prompt_tokens": 429, "finite": true}
+{"query_id": "v3_pharmaceuticals/133", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 11.9, "prompt_tokens": 298, "finite": true}
+{"query_id": "v3_pharmaceuticals/134", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 13.05, "prompt_tokens": 351, "finite": true}
+{"query_id": "v3_pharmaceuticals/141", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 12.56, "prompt_tokens": 349, "finite": true}
+{"query_id": "v3_pharmaceuticals/142", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 12.42, "prompt_tokens": 390, "finite": true}
+{"query_id": "v3_pharmaceuticals/146", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 13.45, "prompt_tokens": 354, "finite": true}
+{"query_id": "v3_pharmaceuticals/147", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 13.74, "prompt_tokens": 394, "finite": true}
+{"query_id": "v3_pharmaceuticals/150", "language": "en", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 11.26, "prompt_tokens": 307, "finite": true}
+{"query_id": "v3_pharmaceuticals/152", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 12.38, "prompt_tokens": 419, "finite": true}
+{"query_id": "v3_pharmaceuticals/156", "language": "en", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 12.73, "prompt_tokens": 286, "finite": true}
+{"query_id": "v3_pharmaceuticals/159", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 7.48, "prompt_tokens": 239, "finite": true}
+{"query_id": "v3_pharmaceuticals/160", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 14.89, "prompt_tokens": 492, "finite": true}
+{"query_id": "v3_pharmaceuticals/163", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 9.81, "prompt_tokens": 242, "finite": true}
+{"query_id": "v3_pharmaceuticals/167", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 7.66, "prompt_tokens": 230, "finite": true}
+{"query_id": "v3_pharmaceuticals/169", "language": "en", "setting": "5x1280", "label": "partially correct", "auto": false, "attempts": 1, "seconds": 14.97, "prompt_tokens": 469, "finite": true}
+{"query_id": "v3_pharmaceuticals/173", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 9.12, "prompt_tokens": 255, "finite": true}
+{"query_id": "v3_pharmaceuticals/175", "language": "en", "setting": "5x1280", "label": "partially correct", "auto": false, "attempts": 1, "seconds": 16.04, "prompt_tokens": 424, "finite": true}
+{"query_id": "v3_pharmaceuticals/176", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 11.64, "prompt_tokens": 381, "finite": true}
+{"query_id": "v3_pharmaceuticals/18", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 9.23, "prompt_tokens": 256, "finite": true}
+{"query_id": "v3_pharmaceuticals/180", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 13.88, "prompt_tokens": 353, "finite": true}
+{"query_id": "v3_pharmaceuticals/185", "language": "en", "setting": "5x1280", "label": "partially correct", "auto": false, "attempts": 1, "seconds": 10.87, "prompt_tokens": 316, "finite": true}
+{"query_id": "v3_pharmaceuticals/19", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 7.63, "prompt_tokens": 240, "finite": true}
+{"query_id": "v3_pharmaceuticals/190", "language": "en", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 11.62, "prompt_tokens": 280, "finite": true}
+{"query_id": "v3_pharmaceuticals/192", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 9.23, "prompt_tokens": 387, "finite": true}
+{"query_id": "v3_pharmaceuticals/195", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 11.31, "prompt_tokens": 298, "finite": true}
+{"query_id": "v3_pharmaceuticals/202", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 9.17, "prompt_tokens": 234, "finite": true}
+{"query_id": "v3_pharmaceuticals/205", "language": "en", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 11.15, "prompt_tokens": 340, "finite": true}
+{"query_id": "v3_pharmaceuticals/2052", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 12.44, "prompt_tokens": 370, "finite": true}
+{"query_id": "v3_pharmaceuticals/2053", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 10.18, "prompt_tokens": 364, "finite": true}
+{"query_id": "v3_pharmaceuticals/2055", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 14.52, "prompt_tokens": 366, "finite": true}
+{"query_id": "v3_pharmaceuticals/2056", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 10.74, "prompt_tokens": 330, "finite": true}
+{"query_id": "v3_pharmaceuticals/206", "language": "en", "setting": "5x1280", "label": "partially correct", "auto": false, "attempts": 1, "seconds": 13.76, "prompt_tokens": 278, "finite": true}
+{"query_id": "v3_pharmaceuticals/2061", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 11.41, "prompt_tokens": 350, "finite": true}
+{"query_id": "v3_pharmaceuticals/2073", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 11.12, "prompt_tokens": 374, "finite": true}
+{"query_id": "v3_pharmaceuticals/2074", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 13.52, "prompt_tokens": 424, "finite": true}
+{"query_id": "v3_pharmaceuticals/2075", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 15.26, "prompt_tokens": 440, "finite": true}
+{"query_id": "v3_pharmaceuticals/2077", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 12.71, "prompt_tokens": 403, "finite": true}
+{"query_id": "v3_pharmaceuticals/2078", "language": "fr", "setting": "5x1280", "label": "partially correct", "auto": false, "attempts": 1, "seconds": 16.02, "prompt_tokens": 390, "finite": true}
+{"query_id": "v3_pharmaceuticals/2083", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 13.23, "prompt_tokens": 417, "finite": true}
+{"query_id": "v3_pharmaceuticals/209", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 12.34, "prompt_tokens": 364, "finite": true}
+{"query_id": "v3_pharmaceuticals/2095", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 11.7, "prompt_tokens": 491, "finite": true}
+{"query_id": "v3_pharmaceuticals/211", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 10.03, "prompt_tokens": 326, "finite": true}
+{"query_id": "v3_pharmaceuticals/219", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 8.05, "prompt_tokens": 230, "finite": true}
+{"query_id": "v3_pharmaceuticals/22", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 12.45, "prompt_tokens": 376, "finite": true}
+{"query_id": "v3_pharmaceuticals/221", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 7.3, "prompt_tokens": 256, "finite": true}
+{"query_id": "v3_pharmaceuticals/222", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 8.56, "prompt_tokens": 285, "finite": true}
+{"query_id": "v3_pharmaceuticals/224", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 11.79, "prompt_tokens": 423, "finite": true}
+{"query_id": "v3_pharmaceuticals/236", "language": "en", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 9.87, "prompt_tokens": 256, "finite": true}
+{"query_id": "v3_pharmaceuticals/238", "language": "en", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 13.12, "prompt_tokens": 395, "finite": true}
+{"query_id": "v3_pharmaceuticals/240", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 9.03, "prompt_tokens": 290, "finite": true}
+{"query_id": "v3_pharmaceuticals/242", "language": "en", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 11.41, "prompt_tokens": 253, "finite": true}
+{"query_id": "v3_pharmaceuticals/257", "language": "en", "setting": "5x1280", "label": "partially correct", "auto": false, "attempts": 1, "seconds": 14.1, "prompt_tokens": 340, "finite": true}
+{"query_id": "v3_pharmaceuticals/267", "language": "en", "setting": "5x1280", "label": "partially correct", "auto": false, "attempts": 1, "seconds": 16.72, "prompt_tokens": 421, "finite": true}
+{"query_id": "v3_pharmaceuticals/269", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 7.71, "prompt_tokens": 246, "finite": true}
+{"query_id": "v3_pharmaceuticals/273", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 13.87, "prompt_tokens": 279, "finite": true}
+{"query_id": "v3_pharmaceuticals/289", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 14.87, "prompt_tokens": 359, "finite": true}
+{"query_id": "v3_pharmaceuticals/29", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 14.05, "prompt_tokens": 426, "finite": true}
+{"query_id": "v3_pharmaceuticals/290", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 14.42, "prompt_tokens": 455, "finite": true}
+{"query_id": "v3_pharmaceuticals/299", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 8.7, "prompt_tokens": 328, "finite": true}
+{"query_id": "v3_pharmaceuticals/3", "language": "en", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 12.33, "prompt_tokens": 382, "finite": true}
+{"query_id": "v3_pharmaceuticals/301", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 9.1, "prompt_tokens": 268, "finite": true}
+{"query_id": "v3_pharmaceuticals/302", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 11.17, "prompt_tokens": 282, "finite": true}
+{"query_id": "v3_pharmaceuticals/313", "language": "en", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 12.16, "prompt_tokens": 262, "finite": true}
+{"query_id": "v3_pharmaceuticals/319", "language": "en", "setting": "5x1280", "label": "partially correct", "auto": false, "attempts": 1, "seconds": 13.48, "prompt_tokens": 353, "finite": true}
+{"query_id": "v3_pharmaceuticals/320", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 12.94, "prompt_tokens": 381, "finite": true}
+{"query_id": "v3_pharmaceuticals/325", "language": "en", "setting": "5x1280", "label": "partially correct", "auto": false, "attempts": 1, "seconds": 13.5, "prompt_tokens": 368, "finite": true}
+{"query_id": "v3_pharmaceuticals/33", "language": "en", "setting": "5x1280", "label": "partially correct", "auto": false, "attempts": 1, "seconds": 14.08, "prompt_tokens": 407, "finite": true}
+{"query_id": "v3_pharmaceuticals/334", "language": "en", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 10.24, "prompt_tokens": 245, "finite": true}
+{"query_id": "v3_pharmaceuticals/336", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 7.43, "prompt_tokens": 244, "finite": true}
+{"query_id": "v3_pharmaceuticals/337", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 7.66, "prompt_tokens": 239, "finite": true}
+{"query_id": "v3_pharmaceuticals/339", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 12.41, "prompt_tokens": 522, "finite": true}
+{"query_id": "v3_pharmaceuticals/345", "language": "fr", "setting": "5x1280", "label": "partially correct", "auto": false, "attempts": 1, "seconds": 16.24, "prompt_tokens": 484, "finite": true}
+{"query_id": "v3_pharmaceuticals/347", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 13.35, "prompt_tokens": 432, "finite": true}
+{"query_id": "v3_pharmaceuticals/349", "language": "fr", "setting": "5x1280", "label": "partially correct", "auto": false, "attempts": 1, "seconds": 15.98, "prompt_tokens": 479, "finite": true}
+{"query_id": "v3_pharmaceuticals/35", "language": "en", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 12.78, "prompt_tokens": 413, "finite": true}
+{"query_id": "v3_pharmaceuticals/350", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 13.27, "prompt_tokens": 415, "finite": true}
+{"query_id": "v3_pharmaceuticals/352", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 14.35, "prompt_tokens": 474, "finite": true}
+{"query_id": "v3_pharmaceuticals/360", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 9.86, "prompt_tokens": 284, "finite": true}
+{"query_id": "v3_pharmaceuticals/361", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 8.4, "prompt_tokens": 251, "finite": true}
+{"query_id": "v3_pharmaceuticals/364", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 14.48, "prompt_tokens": 368, "finite": true}
+{"query_id": "v3_pharmaceuticals/371", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 14.28, "prompt_tokens": 465, "finite": true}
+{"query_id": "v3_pharmaceuticals/375", "language": "fr", "setting": "5x1280", "label": "partially correct", "auto": false, "attempts": 1, "seconds": 16.35, "prompt_tokens": 476, "finite": true}
+{"query_id": "v3_pharmaceuticals/377", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 13.86, "prompt_tokens": 538, "finite": true}
+{"query_id": "v3_pharmaceuticals/38", "language": "en", "setting": "5x1280", "label": "partially correct", "auto": false, "attempts": 1, "seconds": 14.32, "prompt_tokens": 286, "finite": true}
+{"query_id": "v3_pharmaceuticals/380", "language": "fr", "setting": "5x1280", "label": "partially correct", "auto": false, "attempts": 1, "seconds": 12.36, "prompt_tokens": 304, "finite": true}
+{"query_id": "v3_pharmaceuticals/381", "language": "fr", "setting": "5x1280", "label": "partially correct", "auto": false, "attempts": 1, "seconds": 14.88, "prompt_tokens": 388, "finite": true}
+{"query_id": "v3_pharmaceuticals/387", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 14.07, "prompt_tokens": 470, "finite": true}
+{"query_id": "v3_pharmaceuticals/39", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 10.84, "prompt_tokens": 313, "finite": true}
+{"query_id": "v3_pharmaceuticals/390", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 17.93, "prompt_tokens": 659, "finite": true}
+{"query_id": "v3_pharmaceuticals/391", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 19.46, "prompt_tokens": 375, "finite": true}
+{"query_id": "v3_pharmaceuticals/401", "language": "fr", "setting": "5x1280", "label": "partially correct", "auto": false, "attempts": 1, "seconds": 18.97, "prompt_tokens": 446, "finite": true}
+{"query_id": "v3_pharmaceuticals/408", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 13.04, "prompt_tokens": 367, "finite": true}
+{"query_id": "v3_pharmaceuticals/410", "language": "fr", "setting": "5x1280", "label": "partially correct", "auto": false, "attempts": 1, "seconds": 15.95, "prompt_tokens": 450, "finite": true}
+{"query_id": "v3_pharmaceuticals/412", "language": "fr", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 12.51, "prompt_tokens": 380, "finite": true}
+{"query_id": "v3_pharmaceuticals/416", "language": "fr", "setting": "5x1280", "label": "partially correct", "auto": false, "attempts": 1, "seconds": 18.47, "prompt_tokens": 470, "finite": true}
+{"query_id": "v3_pharmaceuticals/418", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 11.94, "prompt_tokens": 417, "finite": true}
+{"query_id": "v3_pharmaceuticals/419", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 12.81, "prompt_tokens": 351, "finite": true}
+{"query_id": "v3_pharmaceuticals/420", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 14.12, "prompt_tokens": 446, "finite": true}
+{"query_id": "v3_pharmaceuticals/424", "language": "fr", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 17.82, "prompt_tokens": 524, "finite": true}
+{"query_id": "v3_pharmaceuticals/425", "language": "fr", "setting": "5x1280", "label": "partially correct", "auto": false, "attempts": 1, "seconds": 15.52, "prompt_tokens": 356, "finite": true}
+{"query_id": "v3_pharmaceuticals/439", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 14.09, "prompt_tokens": 537, "finite": true}
+{"query_id": "v3_pharmaceuticals/441", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 9.5, "prompt_tokens": 265, "finite": true}
+{"query_id": "v3_pharmaceuticals/447", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 14.07, "prompt_tokens": 405, "finite": true}
+{"query_id": "v3_pharmaceuticals/45", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 13.3, "prompt_tokens": 424, "finite": true}
+{"query_id": "v3_pharmaceuticals/450", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 10.91, "prompt_tokens": 369, "finite": true}
+{"query_id": "v3_pharmaceuticals/451", "language": "fr", "setting": "5x1280", "label": "partially correct", "auto": false, "attempts": 1, "seconds": 12.87, "prompt_tokens": 318, "finite": true}
+{"query_id": "v3_pharmaceuticals/452", "language": "fr", "setting": "5x1280", "label": "partially correct", "auto": false, "attempts": 1, "seconds": 12.87, "prompt_tokens": 331, "finite": true}
+{"query_id": "v3_pharmaceuticals/453", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 11.72, "prompt_tokens": 403, "finite": true}
+{"query_id": "v3_pharmaceuticals/454", "language": "fr", "setting": "5x1280", "label": "partially correct", "auto": false, "attempts": 1, "seconds": 15.08, "prompt_tokens": 392, "finite": true}
+{"query_id": "v3_pharmaceuticals/455", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 11.58, "prompt_tokens": 429, "finite": true}
+{"query_id": "v3_pharmaceuticals/457", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 15.67, "prompt_tokens": 469, "finite": true}
+{"query_id": "v3_pharmaceuticals/461", "language": "fr", "setting": "5x1280", "label": "partially correct", "auto": false, "attempts": 1, "seconds": 16.85, "prompt_tokens": 443, "finite": true}
+{"query_id": "v3_pharmaceuticals/464", "language": "fr", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 14.37, "prompt_tokens": 472, "finite": true}
+{"query_id": "v3_pharmaceuticals/465", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 12.86, "prompt_tokens": 300, "finite": true}
+{"query_id": "v3_pharmaceuticals/466", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 17.14, "prompt_tokens": 447, "finite": true}
+{"query_id": "v3_pharmaceuticals/467", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 13.52, "prompt_tokens": 361, "finite": true}
+{"query_id": "v3_pharmaceuticals/469", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 13.76, "prompt_tokens": 514, "finite": true}
+{"query_id": "v3_pharmaceuticals/471", "language": "fr", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 12.98, "prompt_tokens": 410, "finite": true}
+{"query_id": "v3_pharmaceuticals/472", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 14.98, "prompt_tokens": 567, "finite": true}
+{"query_id": "v3_pharmaceuticals/475", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 11.79, "prompt_tokens": 325, "finite": true}
+{"query_id": "v3_pharmaceuticals/476", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 15.59, "prompt_tokens": 423, "finite": true}
+{"query_id": "v3_pharmaceuticals/48", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 14.81, "prompt_tokens": 481, "finite": true}
+{"query_id": "v3_pharmaceuticals/483", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 16.35, "prompt_tokens": 427, "finite": true}
+{"query_id": "v3_pharmaceuticals/484", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 13.41, "prompt_tokens": 408, "finite": true}
+{"query_id": "v3_pharmaceuticals/488", "language": "fr", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 16.47, "prompt_tokens": 398, "finite": true}
+{"query_id": "v3_pharmaceuticals/489", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 12.48, "prompt_tokens": 450, "finite": true}
+{"query_id": "v3_pharmaceuticals/49", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 14.05, "prompt_tokens": 329, "finite": true}
+{"query_id": "v3_pharmaceuticals/492", "language": "fr", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 15.13, "prompt_tokens": 424, "finite": true}
+{"query_id": "v3_pharmaceuticals/494", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 15.62, "prompt_tokens": 544, "finite": true}
+{"query_id": "v3_pharmaceuticals/498", "language": "fr", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 12.03, "prompt_tokens": 328, "finite": true}
+{"query_id": "v3_pharmaceuticals/5", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 12.33, "prompt_tokens": 352, "finite": true}
+{"query_id": "v3_pharmaceuticals/501", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 9.98, "prompt_tokens": 262, "finite": true}
+{"query_id": "v3_pharmaceuticals/502", "language": "fr", "setting": "5x1280", "label": "partially correct", "auto": false, "attempts": 1, "seconds": 18.26, "prompt_tokens": 570, "finite": true}
+{"query_id": "v3_pharmaceuticals/505", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 10.63, "prompt_tokens": 264, "finite": true}
+{"query_id": "v3_pharmaceuticals/509", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 8.95, "prompt_tokens": 238, "finite": true}
+{"query_id": "v3_pharmaceuticals/511", "language": "fr", "setting": "5x1280", "label": "partially correct", "auto": false, "attempts": 1, "seconds": 16.35, "prompt_tokens": 563, "finite": true}
+{"query_id": "v3_pharmaceuticals/515", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 9.44, "prompt_tokens": 280, "finite": true}
+{"query_id": "v3_pharmaceuticals/517", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 17.93, "prompt_tokens": 662, "finite": true}
+{"query_id": "v3_pharmaceuticals/518", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 14.27, "prompt_tokens": 505, "finite": true}
+{"query_id": "v3_pharmaceuticals/522", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 11.1, "prompt_tokens": 355, "finite": true}
+{"query_id": "v3_pharmaceuticals/527", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 11.54, "prompt_tokens": 365, "finite": true}
+{"query_id": "v3_pharmaceuticals/532", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 12.39, "prompt_tokens": 351, "finite": true}
+{"query_id": "v3_pharmaceuticals/534", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 12.47, "prompt_tokens": 472, "finite": true}
+{"query_id": "v3_pharmaceuticals/537", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 12.1, "prompt_tokens": 355, "finite": true}
+{"query_id": "v3_pharmaceuticals/544", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 9.56, "prompt_tokens": 237, "finite": true}
+{"query_id": "v3_pharmaceuticals/547", "language": "fr", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 15.46, "prompt_tokens": 448, "finite": true}
+{"query_id": "v3_pharmaceuticals/548", "language": "fr", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 10.52, "prompt_tokens": 289, "finite": true}
+{"query_id": "v3_pharmaceuticals/551", "language": "fr", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 11.27, "prompt_tokens": 426, "finite": true}
+{"query_id": "v3_pharmaceuticals/553", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 12.72, "prompt_tokens": 380, "finite": true}
+{"query_id": "v3_pharmaceuticals/561", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 8.06, "prompt_tokens": 240, "finite": true}
+{"query_id": "v3_pharmaceuticals/563", "language": "fr", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 9.7, "prompt_tokens": 303, "finite": true}
+{"query_id": "v3_pharmaceuticals/564", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 12.5, "prompt_tokens": 331, "finite": true}
+{"query_id": "v3_pharmaceuticals/566", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 11.12, "prompt_tokens": 412, "finite": true}
+{"query_id": "v3_pharmaceuticals/578", "language": "fr", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 10.45, "prompt_tokens": 266, "finite": true}
+{"query_id": "v3_pharmaceuticals/580", "language": "fr", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 11.11, "prompt_tokens": 372, "finite": true}
+{"query_id": "v3_pharmaceuticals/582", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 10.01, "prompt_tokens": 316, "finite": true}
+{"query_id": "v3_pharmaceuticals/584", "language": "fr", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 11.02, "prompt_tokens": 266, "finite": true}
+{"query_id": "v3_pharmaceuticals/59", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 12.44, "prompt_tokens": 393, "finite": true}
+{"query_id": "v3_pharmaceuticals/599", "language": "fr", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 13.31, "prompt_tokens": 389, "finite": true}
+{"query_id": "v3_pharmaceuticals/609", "language": "fr", "setting": "5x1280", "label": "partially correct", "auto": false, "attempts": 1, "seconds": 19.71, "prompt_tokens": 572, "finite": true}
+{"query_id": "v3_pharmaceuticals/611", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 8.21, "prompt_tokens": 262, "finite": true}
+{"query_id": "v3_pharmaceuticals/615", "language": "fr", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 14.15, "prompt_tokens": 311, "finite": true}
+{"query_id": "v3_pharmaceuticals/631", "language": "fr", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 16.49, "prompt_tokens": 403, "finite": true}
+{"query_id": "v3_pharmaceuticals/632", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 16.82, "prompt_tokens": 597, "finite": true}
+{"query_id": "v3_pharmaceuticals/641", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 10.02, "prompt_tokens": 381, "finite": true}
+{"query_id": "v3_pharmaceuticals/643", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 9.22, "prompt_tokens": 294, "finite": true}
+{"query_id": "v3_pharmaceuticals/644", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 10.93, "prompt_tokens": 339, "finite": true}
+{"query_id": "v3_pharmaceuticals/655", "language": "fr", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 11.54, "prompt_tokens": 267, "finite": true}
+{"query_id": "v3_pharmaceuticals/66", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 12.24, "prompt_tokens": 322, "finite": true}
+{"query_id": "v3_pharmaceuticals/661", "language": "fr", "setting": "5x1280", "label": "partially correct", "auto": false, "attempts": 1, "seconds": 17.58, "prompt_tokens": 392, "finite": true}
+{"query_id": "v3_pharmaceuticals/662", "language": "fr", "setting": "5x1280", "label": "partially correct", "auto": false, "attempts": 1, "seconds": 16.72, "prompt_tokens": 429, "finite": true}
+{"query_id": "v3_pharmaceuticals/667", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 16.47, "prompt_tokens": 491, "finite": true}
+{"query_id": "v3_pharmaceuticals/676", "language": "fr", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 10.03, "prompt_tokens": 269, "finite": true}
+{"query_id": "v3_pharmaceuticals/678", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 8.32, "prompt_tokens": 255, "finite": true}
+{"query_id": "v3_pharmaceuticals/679", "language": "fr", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 9.86, "prompt_tokens": 248, "finite": true}
+{"query_id": "v3_pharmaceuticals/68", "language": "en", "setting": "5x1280", "label": "partially correct", "auto": false, "attempts": 1, "seconds": 16.03, "prompt_tokens": 370, "finite": true}
+{"query_id": "v3_pharmaceuticals/681", "language": "fr", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 13.51, "prompt_tokens": 495, "finite": true}
+{"query_id": "v3_pharmaceuticals/7", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 12.39, "prompt_tokens": 395, "finite": true}
+{"query_id": "v3_pharmaceuticals/70", "language": "en", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 13.35, "prompt_tokens": 322, "finite": true}
+{"query_id": "v3_pharmaceuticals/74", "language": "en", "setting": "5x1280", "label": "partially correct", "auto": false, "attempts": 1, "seconds": 16.06, "prompt_tokens": 459, "finite": true}
+{"query_id": "v3_pharmaceuticals/76", "language": "en", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 10.24, "prompt_tokens": 283, "finite": true}
+{"query_id": "v3_pharmaceuticals/77", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 12.19, "prompt_tokens": 312, "finite": true}
+{"query_id": "v3_pharmaceuticals/78", "language": "en", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 10.75, "prompt_tokens": 342, "finite": true}
+{"query_id": "v3_pharmaceuticals/8", "language": "en", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 12.42, "prompt_tokens": 316, "finite": true}
+{"query_id": "v3_pharmaceuticals/82", "language": "en", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 14.55, "prompt_tokens": 413, "finite": true}
+{"query_id": "v3_pharmaceuticals/83", "language": "en", "setting": "5x1280", "label": "incorrect", "auto": false, "attempts": 1, "seconds": 12.58, "prompt_tokens": 303, "finite": true}
+{"query_id": "v3_pharmaceuticals/97", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 14.3, "prompt_tokens": 519, "finite": true}
+{"query_id": "v3_pharmaceuticals/99", "language": "en", "setting": "5x1280", "label": "correct", "auto": false, "attempts": 1, "seconds": 8.98, "prompt_tokens": 245, "finite": true}

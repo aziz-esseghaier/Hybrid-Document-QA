@@ -1,0 +1,9 @@
+{
+  "pages": 1110,
+  "empty_pages": 12,
+  "chunks": 2658,
+  "page_tokens_p50": 766,
+  "page_tokens_p90": 1342,
+  "page_tokens_max": 7480,
+  "pages_in_one_chunk": 0.216
+}

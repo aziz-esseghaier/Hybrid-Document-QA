@@ -1,0 +1,7 @@
+{
+  "collection": "text_v3_finance_en",
+  "points": 7221,
+  "dim": 2560,
+  "bm25_language": "english",
+  "bm25_avg_len": 172.3
+}

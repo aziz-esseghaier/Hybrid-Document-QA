@@ -1,0 +1,26 @@
+{
+  "workers": 2,
+  "embed_seconds": 4992,
+  "pool_seconds": 0,
+  "pages": 5244,
+  "queries": 566,
+  "dim": 320,
+  "vectors_per_page": {
+    "min": 1236,
+    "mean": 1250.3,
+    "max": 1271
+  },
+  "vectors_per_query": {
+    "min": 16,
+    "mean": 38.9,
+    "max": 83
+  },
+  "pool_factor": 1,
+  "pooled_vectors_per_page": {
+    "min": 1236,
+    "mean": 1250.3,
+    "max": 1271
+  },
+  "full_gb": 4.2,
+  "pooled_gb": 4.2
+}
