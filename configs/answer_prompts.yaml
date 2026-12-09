@@ -1,0 +1,18 @@
+# Prompt comparison on dev: configs/answer.yaml with a second system prompt. The "short" answers already exist, so
+# only "complete" runs. Dev rankings only, so it cannot run on the test set.
+name: answer                  # same folders as answer.yaml, so both prompts are compared question by question
+datasets_config: configs/datasets.yaml
+model: Qwen/Qwen3-VL-8B-Instruct
+revision: 0c351dd01ed87e9c1b53cbc748cba10e6187ff3b
+dtype: float16
+attn_implementation: sdpa_repeat_kv
+sdpa_backend: EFFICIENT_ATTENTION
+max_memory: {0: 11GiB, 1: 12GiB}
+rankings:
+  dev: results/fusion_rerank_tomoro_top20/{dataset}/rankings_fused.jsonl
+max_text_chars: 4000
+max_new_tokens: 512           # as for "short"; records count the replies that reach it
+retries: 2
+pages: [5]
+page_tokens: [1280]
+prompts: [short, complete]    # the first is the baseline

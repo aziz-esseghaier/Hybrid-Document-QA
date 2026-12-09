@@ -60,6 +60,34 @@ def test_steps_run_in_order_and_skip_finished_results(tmp_path):
     grading = steps[names.index("grading a")]
     assert grading.datasets == [] and "--answers" in grading.commands[0]
     assert str(text / "answer" / "a") in grading.commands[0]
+    assert len(steps[-1].commands) == 1
+
+
+def test_a_second_prompt_is_answered_graded_and_compared_with_the_first(tmp_path):
+    results, data, text = tmp_path / "results", tmp_path / "data", tmp_path / "text"
+    cfgs = {**CFGS, "answer": {**CFGS["answer"], "prompts": ["short", "complete"]}}
+    steps = {step.name: step for step in run_eval.plan_steps(CFG, cfgs, ["a"], results, data, text)}
+    answers = results / "answer_answers" / "a"
+    write(answers / "records_5x1280.jsonl", [{"query_id": "q1"}])
+    (answers / "summary.json").write_text(json.dumps({"questions": 1}))
+    assert not steps["answers a"].done()
+    write(answers / "records_5x1280-complete.jsonl", [{"query_id": "q1"}])
+    assert steps["answers a"].done()
+    plain, compared = steps["answer accuracy"].commands
+    assert "--setting" not in plain
+    assert compared[-4:] == ["--setting", "5x1280-complete", "--baseline", "5x1280"]
+
+
+def test_seeding_copies_the_repo_results_without_replacing_files(tmp_path, monkeypatch):
+    repo = tmp_path / "repo"
+    write(repo / "results" / "qrels" / "a.jsonl", [{"query_id": "q1"}])
+    write(repo / "results" / "kept.jsonl", [{"from": "repo"}])
+    write(tmp_path / "root" / "kept.jsonl", [{"from": "session"}])
+    monkeypatch.setattr(run_eval, "REPO_ROOT", repo)
+    run_eval.seed_results(tmp_path / "root")
+    assert (tmp_path / "root" / "qrels" / "a.jsonl").exists()
+    assert "session" in (tmp_path / "root" / "kept.jsonl").read_text()
+    run_eval.seed_results(repo / "results")  # the repo's own folder: nothing to do
 
 
 def test_visual_cleanup_frees_the_page_vectors(tmp_path):

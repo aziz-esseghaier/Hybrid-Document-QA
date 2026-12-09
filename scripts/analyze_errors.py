@@ -28,6 +28,7 @@ import numpy as np
 from doc_qa.core.config import get_settings, load_yaml, result_path
 from doc_qa.core.parallel import read_jsonl, write_jsonl
 from doc_qa.core.run_info import write_run_info
+from doc_qa.evaluation.answers import chosen_setting
 
 CAUSES = ("failed reply", "visual miss", "ranking miss", "said not found", "wrong page", "misread")
 RETRIEVAL = ("visual miss", "ranking miss")
@@ -174,7 +175,7 @@ def main() -> None:
     answer_cfg = load_yaml(args.answer_config)
     fusion_cfg = load_yaml(args.fusion_config)
     specs = load_yaml(Path(answer_cfg["datasets_config"]))["datasets"]
-    setting = f"{answer_cfg['pages'][0]}x{answer_cfg['page_tokens'][0]}"
+    setting = chosen_setting(answer_cfg)
     source, candidates = fusion_cfg["restrict"]["rerank"]
     if source != "visual":
         raise SystemExit(f"Expected the reranker to score the visual top pages, got {source}.")

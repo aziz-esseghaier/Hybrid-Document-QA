@@ -1,6 +1,23 @@
 """Tests for the answer prompt."""
 
-from doc_qa.answer.prompt import NO_TEXT, SYSTEM_PROMPT, PageInput, build_messages, retry_messages
+import pytest
+
+from doc_qa.answer.prompt import NO_TEXT, PROMPTS, SYSTEM_PROMPT, PageInput, build_messages, retry_messages
+
+
+def test_prompts_differ_only_in_the_length_rule():
+    short, complete = PROMPTS["short"].splitlines(), PROMPTS["complete"].splitlines()
+    assert SYSTEM_PROMPT == PROMPTS["short"] and len(short) == len(complete)
+    changed = [(a, b) for a, b in zip(short, complete) if a != b]
+    assert len(changed) == 1 and changed[0][0].endswith("Keep it short and specific.")
+    assert '{"answer": "<your answer>", "pages": [<label numbers>], "found": <true or false>}' in complete
+
+
+def test_messages_use_the_chosen_prompt():
+    page = [PageInput("d/1", "img", "t")]
+    assert build_messages("Q?", page, 100, "complete")[0]["content"][0]["text"] == PROMPTS["complete"]
+    with pytest.raises(ValueError, match="Unknown prompt"):
+        build_messages("Q?", page, 100, "long")
 
 
 def test_pages_are_labelled_in_order_with_image_and_text():

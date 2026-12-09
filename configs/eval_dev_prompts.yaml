@@ -1,0 +1,15 @@
+# Prompt comparison on dev, run by scripts/run_eval.py: answers and grades every dev question with each prompt of
+# configs/answer_prompts.yaml. Retrieval and the "short" answers come from the repo's results, so only the new
+# prompt is answered and graded.
+datasets_config: configs/datasets.yaml
+role: dev                     # every dataset of this role
+text_source: ocr              # page text: PaddleOCR-VL, as for the "short" answers
+state_dataset: eval-state-dev-prompts  # private Kaggle Dataset that carries results and answers between sessions
+seed_results: true            # start from the repo's results/
+configs:
+  text: configs/text.yaml
+  visual: configs/visual_tomoro.yaml
+  rerank: configs/rerank_tomoro.yaml
+  fusion: configs/fusion_rerank_tomoro_top20.yaml
+  answer: configs/answer_prompts.yaml
+  judges: configs/judges.yaml

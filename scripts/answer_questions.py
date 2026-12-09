@@ -3,22 +3,23 @@
 Usage:
     python scripts/answer_questions.py --dataset v2_esg_reports --out ANSWERS_DIR [--config configs/answer.yaml]
 
-Settings are every combination of `pages` (pages given per question) and `page_tokens` (image size per page). Questions
-without a reference answer are skipped, since they cannot be judged. On a test dataset, only `test_sample` questions
+Settings are every combination of `pages` (pages given per question), `page_tokens` (image size per page) and
+`prompts` (system prompt names, default "short"). Questions without a reference answer are skipped, since they cannot
+be judged. On a test dataset, only `test_sample` questions
 are answered, drawn at random with their translations. Each question is answered under all settings before the next,
 so a cut-off run leaves the settings comparable. Pages are the top of the retrieval ranking for the dataset's role,
 with page text from <DATA_ROOT>/derived/chunks/<dataset>/pages.jsonl (build_chunks.py).
 
-Writes <RESULTS_ROOT>/<name>_answers/<dataset>/: records_<pages>x<tokens>.jsonl (ids, cited pages, cost; no text),
-summary.json, config.yaml, run_info.json. The answers themselves contain document text, so they go to
-<ANSWERS_DIR>/<name>/<dataset>/answers_<pages>x<tokens>.jsonl (question, reference answers, answer, cited pages).
+Writes <RESULTS_ROOT>/<name>_answers/<dataset>/: records_<setting>.jsonl (ids, cited pages, cost; no text),
+summary.json (every setting with records), config.yaml, run_info.json. A setting is named <pages>x<tokens>, plus
+-<prompt> for a prompt other than the default. The answers themselves contain document text, so they go to
+<ANSWERS_DIR>/<name>/<dataset>/answers_<setting>.jsonl (question, reference answers, answer, cited pages).
 """
 
 from __future__ import annotations
 
 import argparse
 import gc
-import itertools
 import json
 from collections import defaultdict
 from pathlib import Path
@@ -32,22 +33,11 @@ from doc_qa.answer.prompt import PageInput
 from doc_qa.core.config import get_settings, load_yaml, result_path
 from doc_qa.core.parallel import append_jsonl, read_jsonl
 from doc_qa.core.run_info import write_run_info
-from doc_qa.evaluation.answers import AnswerRecord, sample_clusters, summarize_answers
+from doc_qa.evaluation.answers import (
+    AnswerRecord, answer_settings, sample_clusters, setting_name, summarize_answers,
+)
 from doc_qa.evaluation.vidore import iter_page_images, load_benchmark
 from doc_qa.retrieval.visual import decode_image, spread
-
-
-def setting_name(pages: int, page_tokens: int) -> str:
-    """Name a setting in file names.
-
-    Args:
-        pages (int): Pages given per question.
-        page_tokens (int): Image token budget per page.
-
-    Returns:
-        str: E.g. "5x640".
-    """
-    return f"{pages}x{page_tokens}"
 
 
 def summarize_setting(records: list[dict[str, Any]], relevance: dict[str, dict[str, int]]) -> dict[str, Any]:
@@ -58,7 +48,8 @@ def summarize_setting(records: list[dict[str, Any]], relevance: dict[str, dict[s
         relevance (dict[str, dict[str, int]]): Graded relevance per query id.
 
     Returns:
-        dict[str, Any]: Answer metrics per language, cost spreads, and error counts.
+        dict[str, Any]: Answer metrics per language, cost spreads, and error counts (replies_cut_off: replies that
+            reached max_new_tokens).
     """
     outcomes = [
         AnswerRecord(
@@ -74,6 +65,7 @@ def summarize_setting(records: list[dict[str, Any]], relevance: dict[str, dict[s
         "seconds_per_question": spread([r["seconds"] for r in costed]) if costed else None,
         "new_tokens": spread([r["new_tokens"] for r in costed]) if costed else None,
         "replies_with_nan_or_inf": sum(not r["finite"] for r in records),
+        "replies_cut_off": sum(r.get("cut_off", 0) for r in records),
         "out_of_memory": sum(r["error"] == "out of memory" for r in records),
     }
 
@@ -115,6 +107,8 @@ def main() -> None:
     spec = load_yaml(Path(cfg["datasets_config"]))["datasets"][args.dataset]
     bench = load_benchmark(args.dataset, spec, settings.data_root / "raw")
     pages_file = settings.data_root / "derived" / "chunks" / args.dataset / "pages.jsonl"
+    if spec["role"] not in cfg["rankings"]:
+        raise SystemExit(f"{args.config} has no {spec['role']} rankings, so it does not answer {args.dataset}.")
     texts = {row["page_id"]: row["text"] for row in read_jsonl([pages_file])}
     if not texts:
         raise SystemExit(f"No page text for {args.dataset} (run ocr_store.py pull and build_chunks.py first).")
@@ -132,7 +126,10 @@ def main() -> None:
     answerable = [q for q in judged if bench.queries[q].answers]
     sample = cfg.get("test_sample") if spec["role"] == "test" else None
     query_ids = choose_questions(answerable, relevance, sample)
-    combos = list(itertools.product(sorted(cfg["pages"]), sorted(cfg["page_tokens"])))
+    try:
+        combos = answer_settings(cfg)
+    except ValueError as error:
+        raise SystemExit(str(error)) from None
     most_pages = max(cfg["pages"])
 
     results_dir = settings.results_root / f"{cfg['name']}_answers" / args.dataset
@@ -141,7 +138,7 @@ def main() -> None:
     write_run_info(results_dir, extra={"dataset": args.dataset, "model": model_info})
     (results_dir / "config.yaml").write_text(yaml.safe_dump(cfg, sort_keys=False), encoding="utf-8")
 
-    def records_file(combo: tuple[int, int]) -> Path:
+    def records_file(combo: tuple[int, int, str]) -> Path:
         """Return a setting's records file."""
         return results_dir / f"records_{setting_name(*combo)}.jsonl"
 
@@ -151,14 +148,14 @@ def main() -> None:
           f"sample {sample}), {len(todo)} still to answer, settings: {[setting_name(*c) for c in combos]}", flush=True)
 
     def save_summary() -> None:
-        """Rewrite the summary from the records files."""
+        """Rewrite the summary from the records files, including settings of earlier runs."""
         summary = {
             "questions": len(query_ids),
             "skipped_without_reference_answer": len(judged) - len(answerable),
             "sample": {**sample, "queries_before_sampling": len(answerable)} if sample else None,
             "settings": {
-                setting_name(*combo): summarize_setting(read_jsonl([records_file(combo)]), relevance)
-                for combo in combos
+                path.stem.removeprefix("records_"): summarize_setting(read_jsonl([path]), relevance)
+                for path in sorted(results_dir.glob("records_*.jsonl"))
             },
         }
         (results_dir / "summary.json").write_text(json.dumps(summary, indent=2), encoding="utf-8")
@@ -177,18 +174,19 @@ def main() -> None:
         for combo in combos:
             if query_id in done[combo]:
                 continue
-            pages_kept, page_tokens = combo
+            pages_kept, page_tokens, prompt = combo
             given = ranked[query_id][:pages_kept]
             pages = [PageInput(p, fit_pixels(images[p], page_tokens), texts.get(p, "")) for p in given]
             record: dict[str, Any] = {
                 "query_id": query_id, "language": query.language, "given": given, "found": None, "cited": [],
-                "attempts": 0, "seconds": 0.0, "prompt_tokens": 0, "new_tokens": 0, "finite": True, "error": None,
+                "attempts": 0, "seconds": 0.0, "prompt_tokens": 0, "new_tokens": 0, "cut_off": 0, "finite": True,
+                "error": None,
             }
             answer: dict[str, Any] = {"answer": None, "errors": []}
             try:
                 result, generations = answer_question(
                     model, processor, query.text, pages, cfg["max_text_chars"], cfg["max_new_tokens"], cfg["retries"],
-                    cfg.get("sdpa_backend"),
+                    cfg.get("sdpa_backend"), prompt,
                 )
             except torch.cuda.OutOfMemoryError:
                 record["error"] = "out of memory"
@@ -203,6 +201,7 @@ def main() -> None:
                     seconds=round(sum(g.seconds for g in generations), 2),
                     prompt_tokens=generations[0].prompt_tokens,
                     new_tokens=sum(g.new_tokens for g in generations),
+                    cut_off=sum(g.new_tokens >= cfg["max_new_tokens"] for g in generations),
                     finite=all(g.finite for g in generations),
                 )
                 answer.update(answer=result.answer.text if result.answer else None, errors=list(result.errors))

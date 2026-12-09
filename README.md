@@ -145,6 +145,17 @@ python scripts/answer_accuracy.py
 
 We chose this judge with `label_sheet.py` and `compare_judges.py`, by its agreement with reference grades on 50 answers.
 
+### Prompt comparison
+
+`configs/answer_prompts.yaml` answers every dev question again with a second system prompt, "complete", which asks for every part of the question instead of a short answer. The run starts from the repo's results, so it only answers and grades the new prompt (about 7 GPU hours). After the setup cell, run this cell with Save & Run All, again until the log ends with "Every step is done":
+
+```python
+%env PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True
+!python scripts/run_eval.py --config configs/eval_dev_prompts.yaml --text-dir /kaggle/working/text
+```
+
+It writes the paired difference from the "short" prompt to `results/answer_accuracy_5x1280-complete/`, with a 95% interval.
+
 ### Test set
 
 `run_eval.py` runs the whole evaluation on the ViDoRe V3 test set, with every setting chosen on dev. It scores retrieval on every English and French question, and answers and grades a fixed random sample of about 100 questions per dataset, each in both languages. Questions that share the same relevant pages are drawn together. The page text is the text V3 ships with each page. The run needs about 27 GPU hours, so it spans several Kaggle sessions. After each step it saves its results to a private Kaggle Dataset, and the next session starts from there.

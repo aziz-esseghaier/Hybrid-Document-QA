@@ -17,10 +17,6 @@ def record(query_id, language="en", found=True, cited=("p1",), error=None, promp
     }
 
 
-def test_setting_name():
-    assert answer_questions.setting_name(5, 640) == "5x640"
-
-
 def test_choose_questions_samples_whole_clusters_on_request():
     relevance = {"q1en": {"p1": 1, "p9": 0}, "q1fr": {"p1": 2}, "q2en": {"p2": 1}, "q2fr": {"p2": 1}}
     assert answer_questions.choose_questions(["q2en", "q1en"], relevance, None) == ["q1en", "q2en"]
@@ -34,7 +30,9 @@ def test_summary_counts_failures_and_leaves_them_out_of_the_cost():
         record("q2", language="fr", cited=("p2",)),
         record("q3", found=None, cited=(), error="out of memory", prompt_tokens=0),
     ]
+    records[1]["cut_off"] = 2  # records written before the count have none
     summary = answer_questions.summarize_setting(records, {"q1": {"p1": 1}, "q2": {"p1": 1}})
+    assert summary["replies_cut_off"] == 2
     assert summary["answers"]["all"]["questions"] == 3
     assert summary["answers"]["all"]["failed"] == 0.3333
     assert summary["answers"]["all"]["citation_precision"] == 0.5

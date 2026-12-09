@@ -236,7 +236,7 @@ def answer(models: Models, cfg: dict[str, Any], question: str, pages: list[Index
     """
     from doc_qa.answer.model import answer_question, fit_pixels
     from doc_qa.answer.output import cited_page_ids
-    from doc_qa.answer.prompt import PageInput
+    from doc_qa.answer.prompt import DEFAULT_PROMPT, PageInput
     from doc_qa.retrieval.rerank import pair_ids, score_pairs
     from doc_qa.retrieval.visual import embed_queries, maxsim_matrix
 
@@ -273,6 +273,7 @@ def answer(models: Models, cfg: dict[str, Any], question: str, pages: list[Index
     result, _ = answer_question(
         models.answerer, models.answer_processor, question, inputs, settings["max_text_chars"],
         settings["max_new_tokens"], settings["retries"], settings.get("sdpa_backend"),
+        settings.get("prompt", DEFAULT_PROMPT),
     )
     timings["answer"] = round(time.perf_counter() - start, 2)
 

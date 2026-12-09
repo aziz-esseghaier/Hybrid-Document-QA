@@ -3,13 +3,17 @@
 Usage:
     python scripts/answer_accuracy.py [--role dev|test] [--datasets v2_esg_reports ...]
         [--judges-config configs/judges.yaml] [--answer-config configs/answer.yaml]
+        [--setting 5x1280-complete] [--baseline 5x1280]
 
 Accuracy is the share of questions graded correct. The overall score is the mean over dataset-language groups, so each
 group weighs the same, with a 95% bootstrap interval that resamples questions within each dataset, keeping a
 question's translations together. Accuracy is also split by whether a relevant page was among the pages the answer
 model read, to separate retrieval misses from answering mistakes. Reads the judge's verdicts (judge_answers.py), the
-answer records (answer_questions.py) and the judgments (export_qrels.py) of one dataset role, dev by default. Writes
-<RESULTS_ROOT>/answer_accuracy/summary.json for dev, answer_accuracy_test/ for test.
+answer records (answer_questions.py) and the judgments (export_qrels.py) of one dataset role, dev by default, for the
+setting the answer config chooses or --setting. --baseline adds the paired difference from another setting, over the
+questions graded under both, with the same mean over groups and bootstrap. Writes
+<RESULTS_ROOT>/answer_accuracy/summary.json for dev, answer_accuracy_test/ for test, and answer_accuracy_<setting>/
+when --setting is given.
 """
 
 from __future__ import annotations
@@ -24,6 +28,7 @@ import numpy as np
 from doc_qa.core.config import get_settings, load_yaml, role_name
 from doc_qa.core.parallel import read_jsonl
 from doc_qa.core.run_info import write_run_info
+from doc_qa.evaluation.answers import chosen_setting
 from doc_qa.evaluation.metrics import cluster_bootstrap_ci
 
 
@@ -100,7 +105,8 @@ def load_rows(
         qrels (str): Folder of the judgments, "qrels" for dev or "qrels_test".
 
     Returns:
-        list[dict[str, Any]]: {dataset, group, language, cluster, value, lenient, relevant_given} per judged question.
+        list[dict[str, Any]]: {query_id, dataset, group, language, cluster, value, lenient, relevant_given} per judged
+            question.
     """
     verdicts = read_jsonl([results_root / f"judge_{judge}" / dataset / f"verdicts_{setting}.jsonl"])
     given = {
@@ -113,6 +119,7 @@ def load_rows(
         query_id = verdict["query_id"]
         relevant = {page for page, grade in relevance[query_id].items() if grade > 0}
         rows.append({
+            "query_id": query_id,
             "dataset": dataset,
             "group": f"{dataset}/{verdict['language']}",
             "language": verdict["language"],
@@ -124,6 +131,45 @@ def load_rows(
     return rows
 
 
+def paired_difference(
+    rows: Sequence[dict[str, Any]], baseline_rows: Sequence[dict[str, Any]], resamples: int, seed: int
+) -> dict[str, Any]:
+    """Compare two settings' accuracy question by question, over the questions graded under both.
+
+    Args:
+        rows (Sequence[dict[str, Any]]): Questions of the setting, from load_rows.
+        baseline_rows (Sequence[dict[str, Any]]): Questions of the baseline setting, from load_rows.
+        resamples (int): Bootstrap samples.
+        seed (int): Random seed.
+
+    Returns:
+        dict[str, Any]: {questions, better, worse, accuracy and baseline_accuracy (mean over groups), difference
+            (setting - baseline, mean over groups with interval, overall and per language), groups (difference per
+            group)}.
+    """
+    before = {r["query_id"]: r for r in baseline_rows}
+    pairs = [(r, before[r["query_id"]]) for r in rows if r["query_id"] in before]
+    if not pairs:
+        raise ValueError("No question is graded under both settings.")
+    diffs = [{**new, "value": new["value"] - old["value"]} for new, old in pairs]
+    groups = sorted({r["group"] for r in diffs})
+    result: dict[str, Any] = {
+        "questions": len(pairs),
+        "better": sum(new["value"] > old["value"] for new, old in pairs),
+        "worse": sum(new["value"] < old["value"] for new, old in pairs),
+        "accuracy": macro_interval([new for new, _ in pairs], groups, resamples, seed)["mean"],
+        "baseline_accuracy": macro_interval([old for _, old in pairs], groups, resamples, seed)["mean"],
+        "difference": {"all": macro_interval(diffs, groups, resamples, seed)},
+    }
+    for language in sorted({r["language"] for r in diffs}):
+        language_groups = [g for g in groups if g.endswith(f"/{language}")]
+        result["difference"][language] = macro_interval(diffs, language_groups, resamples, seed)
+    result["groups"] = {
+        group: round(float(np.mean([r["value"] for r in diffs if r["group"] == group])), 4) for group in groups
+    }
+    return result
+
+
 def main() -> None:
     """Join the verdicts, compute the accuracies and write the summary."""
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
@@ -131,6 +177,8 @@ def main() -> None:
     parser.add_argument("--datasets", nargs="+", help="Default: every dataset of the role graded for the setting.")
     parser.add_argument("--judges-config", type=Path, default=Path("configs/judges.yaml"))
     parser.add_argument("--answer-config", type=Path, default=Path("configs/answer.yaml"))
+    parser.add_argument("--setting", help="Setting to score, e.g. 5x1280-complete. Default: the config's choice.")
+    parser.add_argument("--baseline", help="Setting to compare with, question by question, e.g. 5x1280.")
     parser.add_argument("--resamples", type=int, default=10_000)
     parser.add_argument("--seed", type=int, default=0)
     args = parser.parse_args()
@@ -139,7 +187,7 @@ def main() -> None:
     judge = load_yaml(args.judges_config)["judge"]
     answer_cfg = load_yaml(args.answer_config)
     specs = load_yaml(Path(answer_cfg["datasets_config"]))["datasets"]
-    setting = f"{answer_cfg['pages'][0]}x{answer_cfg['page_tokens'][0]}"
+    setting = args.setting or chosen_setting(answer_cfg)
     judge_dir = settings.results_root / f"judge_{judge}"
     judged = sorted(path.parent.name for path in judge_dir.glob(f"*/verdicts_{setting}.jsonl"))
     datasets = args.datasets or [d for d in judged if d in specs and specs[d]["role"] == args.role]
@@ -162,9 +210,21 @@ def main() -> None:
         language_groups = [g for g in groups if g.endswith(f"/{language}")]
         summary["macro"][language] = macro_interval(rows, language_groups, args.resamples, args.seed)
     summary["micro_accuracy"] = round(float(np.mean([r["value"] for r in rows])), 4)
+    if args.baseline:
+        baseline_rows = [
+            row for dataset in datasets for row in load_rows(settings.results_root, dataset, judge, args.baseline, qrels)
+        ]
+        try:
+            summary["versus_baseline"] = {
+                "baseline": args.baseline, **paired_difference(rows, baseline_rows, args.resamples, args.seed),
+            }
+        except ValueError as error:
+            raise SystemExit(str(error)) from None
 
-    results_dir = settings.results_root / role_name("answer_accuracy", args.role)
-    write_run_info(results_dir, seed=args.seed, extra={"judge": judge, "setting": setting, "datasets": datasets})
+    folder = role_name("answer_accuracy", args.role) + (f"_{setting}" if args.setting else "")
+    results_dir = settings.results_root / folder
+    extra = {"judge": judge, "setting": setting, "baseline": args.baseline, "datasets": datasets}
+    write_run_info(results_dir, seed=args.seed, extra=extra)
     (results_dir / "summary.json").write_text(json.dumps(summary, indent=2), encoding="utf-8")
     print(f"{args.role}: judge {judge}, setting {setting}, {len(rows)} questions")
     header = f"{'group':<30}{'n':>5}{'accuracy [95%]':>24}{'C or P':>8}{'rel. given':>11}"
@@ -179,6 +239,12 @@ def main() -> None:
               f"{row['correct_or_partial']:>8.3f}{row['relevant_page_given']:>11.3f}{given:>12.3f}{none:>11.3f}")
     for name, macro in summary["macro"].items():
         print(f"{'mean of groups, ' + name:<35}{macro['mean']:>9.3f} [{macro['low']:.3f}, {macro['high']:.3f}]")
+    if versus := summary.get("versus_baseline"):
+        print(f"versus {versus['baseline']} on {versus['questions']} questions graded under both: "
+              f"{versus['accuracy']:.3f} vs {versus['baseline_accuracy']:.3f}, {versus['better']} better, "
+              f"{versus['worse']} worse")
+        for name, diff in versus["difference"].items():
+            print(f"{'difference, ' + name:<35}{diff['mean']:>+9.3f} [{diff['low']:+.3f}, {diff['high']:+.3f}]")
 
 
 if __name__ == "__main__":

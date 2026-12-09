@@ -5,9 +5,11 @@ Usage:
         [--dry-run]
 
 Steps, in order: the judgments; per dataset, visual search, the text search baselines and reranking; fusion over all
-datasets; per dataset, answers and their grading; then the answer accuracy. Each step runs the usual scripts, each in
-its own process, and is skipped once its results exist, so a rerun picks up where the last one stopped. Raw data and
-page text are prepared once per session, only for the datasets a step needs.
+datasets; per dataset, answers and their grading; then the answer accuracy of the chosen setting, and of each other
+answer setting against it. Each step runs the usual scripts, each in its own process, and is skipped once its results
+exist, so a rerun picks up where the last one stopped. Raw data and page text are prepared once per session, only for
+the datasets a step needs. With `seed_results: true` in the config, a run with no saved state starts from the repo's
+results/, so the steps already done there are skipped (e.g. configs/eval_dev_prompts.yaml).
 
 The answers and the judge's explanations contain document text, so they go to --text-dir, never to RESULTS_ROOT.
 Unless --no-state, RESULTS_ROOT and --text-dir are saved after every step to a private Kaggle Dataset
@@ -36,6 +38,7 @@ from typing import Any, Callable
 from doc_qa.core.config import REPO_ROOT, get_settings, load_yaml, role_name
 from doc_qa.core.parallel import read_jsonl
 from doc_qa.core.run_info import git_state
+from doc_qa.evaluation.answers import answer_settings, chosen_setting, setting_name
 
 STATE_FILE = "state.tar.gz"
 MANIFEST = "run_eval_state.json"  # in RESULTS_ROOT once a state is restored or saved
@@ -139,7 +142,8 @@ def plan_steps(
     paths, role = cfg["configs"], cfg["role"]
     visual, rerank, fusion, answer = cfgs["visual"], cfgs["rerank"], cfgs["fusion"], cfgs["answer"]
     judge = cfgs["judges"]["judge"]
-    settings = [f"{p}x{t}" for p in sorted(answer["pages"]) for t in sorted(answer["page_tokens"])]
+    settings = [setting_name(*combo) for combo in answer_settings(answer)]
+    chosen = chosen_setting(answer)
     answers_dir = results / f"{answer['name']}_answers"
     verdicts_dir = results / f"judge_{judge}"
     qrels_dir = results / role_name("qrels", role)
@@ -196,14 +200,35 @@ def plan_steps(
             )],
             lambda d=d: judge_done(answers_dir / d, verdicts_dir / d, settings),
         ))
+    accuracy = ["--role", role, "--judges-config", paths["judges"], "--answer-config", paths["answer"]]
     steps.append(Step(
         "answer accuracy",
-        [script(
-            "answer_accuracy", "--role", role, "--judges-config", paths["judges"], "--answer-config", paths["answer"],
-        )],
+        [
+            script("answer_accuracy", *accuracy),
+            *(script("answer_accuracy", *accuracy, "--setting", s, "--baseline", chosen) for s in settings if s != chosen),
+        ],
         lambda: False,  # cheap: rerun whenever reached
     ))
     return steps
+
+
+def seed_results(results: Path) -> None:
+    """Copy the repo's saved results into RESULTS_ROOT, keeping files already there.
+
+    Args:
+        results (Path): RESULTS_ROOT.
+    """
+    source = REPO_ROOT / "results"
+    if not source.is_dir() or source.resolve() == results.resolve():
+        return
+
+    def copy_new(src: str, dst: str) -> None:
+        """Copy a file unless the destination exists."""
+        if not Path(dst).exists():
+            shutil.copy2(src, dst)
+
+    shutil.copytree(source, results, dirs_exist_ok=True, copy_function=copy_new)
+    print(f"Started from the repo's results ({source.name}/).", flush=True)
 
 
 def preparation(dataset: str, cfg: dict[str, Any], data: Path) -> list[list[str]]:
@@ -421,6 +446,8 @@ def main() -> None:
         store = StateStore(f"{username}/{cfg['state_dataset']}", {"results": settings.results_root, "text": text_dir})
         if not args.fresh and not (settings.results_root / MANIFEST).exists():
             store.restore()
+    if cfg.get("seed_results") and not (settings.results_root / MANIFEST).exists():
+        seed_results(settings.results_root)
 
     steps = plan_steps(cfg, cfgs, datasets, settings.results_root, settings.data_root, text_dir)
     pending = [step for step in steps if not step.done()]

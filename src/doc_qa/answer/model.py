@@ -13,7 +13,7 @@ from typing import Any
 from PIL import Image
 
 from doc_qa.answer.generate import AnswerResult, answer_with_retries
-from doc_qa.answer.prompt import PageInput, build_messages
+from doc_qa.answer.prompt import DEFAULT_PROMPT, PageInput, build_messages
 
 PIXELS_PER_TOKEN = 32 * 32  # Qwen3-VL: 16-pixel patches, merged 2 x 2 into one token
 
@@ -149,6 +149,7 @@ def answer_question(
     max_new_tokens: int,
     retries: int,
     sdpa_backend: str | None = None,
+    prompt: str = DEFAULT_PROMPT,
 ) -> tuple[AnswerResult, list[Generation]]:
     """Answer one question from its pages, retrying replies that break the rules.
 
@@ -161,6 +162,7 @@ def answer_question(
         max_new_tokens (int): Reply length limit.
         retries (int): Extra attempts after the first.
         sdpa_backend (str | None): Only allowed attention kernel, or None for any.
+        prompt (str): System prompt name, a key of `prompt.PROMPTS`.
 
     Returns:
         tuple[AnswerResult, list[Generation]]: The outcome, and one generation per attempt.
@@ -172,5 +174,5 @@ def answer_question(
         generations.append(generate_reply(model, processor, chat, max_new_tokens, sdpa_backend))
         return generations[-1].reply
 
-    messages = build_messages(question, pages, max_text_chars)
+    messages = build_messages(question, pages, max_text_chars, prompt)
     return answer_with_retries(generate, messages, len(pages), retries), generations

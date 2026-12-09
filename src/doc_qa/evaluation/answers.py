@@ -2,11 +2,57 @@
 
 from __future__ import annotations
 
+import itertools
 from collections import defaultdict
 from dataclasses import dataclass
-from typing import Hashable, Sequence
+from typing import Any, Hashable, Sequence
 
 import numpy as np
+
+from doc_qa.answer.prompt import DEFAULT_PROMPT, PROMPTS
+
+
+def setting_name(pages: int, page_tokens: int, prompt: str = DEFAULT_PROMPT) -> str:
+    """Name an answer setting in file names.
+
+    Args:
+        pages (int): Pages given per question.
+        page_tokens (int): Image token budget per page.
+        prompt (str): System prompt name; the default prompt adds nothing, so earlier names stay valid.
+
+    Returns:
+        str: E.g. "5x640", or "5x640-complete" for another prompt.
+    """
+    base = f"{pages}x{page_tokens}"
+    return base if prompt == DEFAULT_PROMPT else f"{base}-{prompt}"
+
+
+def answer_settings(cfg: dict[str, Any]) -> list[tuple[int, int, str]]:
+    """List an answer config's settings: every combination of `pages`, `page_tokens` and `prompts`.
+
+    Args:
+        cfg (dict[str, Any]): Answer config; `prompts` defaults to the default prompt.
+
+    Returns:
+        list[tuple[int, int, str]]: (pages, page tokens, prompt) per setting.
+    """
+    prompts = cfg.get("prompts", [DEFAULT_PROMPT])
+    unknown = [p for p in prompts if p not in PROMPTS]
+    if unknown:
+        raise ValueError(f"Unknown prompts {unknown}; known: {', '.join(PROMPTS)}.")
+    return list(itertools.product(sorted(cfg["pages"]), sorted(cfg["page_tokens"]), prompts))
+
+
+def chosen_setting(cfg: dict[str, Any]) -> str:
+    """Name the setting an answer config chooses: the first of its `pages`, `page_tokens` and `prompts`.
+
+    Args:
+        cfg (dict[str, Any]): Answer config.
+
+    Returns:
+        str: Setting name.
+    """
+    return setting_name(cfg["pages"][0], cfg["page_tokens"][0], cfg.get("prompts", [DEFAULT_PROMPT])[0])
 
 
 def sample_clusters(clusters: dict[str, Hashable], count: int, seed: int) -> list[str]:

@@ -7,7 +7,8 @@ Usage:
 Reads ANSWERS_DIR/answers_<setting>.jsonl (answer_questions.py; the last row per question counts). Replies that failed
 the checks are graded "incorrect" without calling the judge. --only grades just the listed {query_id, setting} pairs,
 e.g. the hand-graded sample. Writes <RESULTS_ROOT>/judge_<judge>/<dataset>/: verdicts_<setting>.jsonl (ids, label,
-cost; no text), summary.json (accuracy = share graded correct, per setting and language), config.yaml, run_info.json.
+cost; no text), summary.json (accuracy = share graded correct, per setting with verdicts and language), config.yaml,
+run_info.json.
 The explanations quote the answers, so they go to TEXT_DIR/judge_<judge>/<dataset>/explanations_<setting>.jsonl.
 """
 
@@ -110,8 +111,11 @@ def main() -> None:
     print(f"{len(todo)} answers to grade with {args.judge}", flush=True)
 
     def save_summary() -> None:
-        """Rewrite the summary from the verdicts files."""
-        summary = {setting: summarize(read_jsonl([verdicts_file(setting)])) for setting in answers}
+        """Rewrite the summary from the verdicts files, including settings graded in earlier runs."""
+        summary = {
+            path.stem.removeprefix("verdicts_"): summarize(read_jsonl([path]))
+            for path in sorted(results_dir.glob("verdicts_*.jsonl"))
+        }
         (results_dir / "summary.json").write_text(json.dumps(summary, indent=2), encoding="utf-8")
 
     import torch
