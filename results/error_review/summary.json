@@ -1,0 +1,96 @@
+{
+  "reviewer": "claude",
+  "answers": 149,
+  "all": {
+    "incomplete": 32,
+    "wrong value": 25,
+    "off target": 26,
+    "extra wrong claim": 12,
+    "no answer": 12,
+    "judge too strict": 18,
+    "reference problem": 24
+  },
+  "by_language": {
+    "en": {
+      "incomplete": 16,
+      "wrong value": 10,
+      "off target": 13,
+      "extra wrong claim": 7,
+      "no answer": 9,
+      "judge too strict": 10,
+      "reference problem": 10
+    },
+    "fr": {
+      "incomplete": 16,
+      "wrong value": 15,
+      "off target": 13,
+      "extra wrong claim": 5,
+      "no answer": 3,
+      "judge too strict": 8,
+      "reference problem": 14
+    }
+  },
+  "by_cause": {
+    "failed reply": {
+      "incomplete": 0,
+      "wrong value": 0,
+      "off target": 0,
+      "extra wrong claim": 0,
+      "no answer": 5,
+      "judge too strict": 0,
+      "reference problem": 0
+    },
+    "said not found": {
+      "incomplete": 0,
+      "wrong value": 0,
+      "off target": 0,
+      "extra wrong claim": 0,
+      "no answer": 5,
+      "judge too strict": 0,
+      "reference problem": 1
+    },
+    "wrong page": {
+      "incomplete": 4,
+      "wrong value": 7,
+      "off target": 11,
+      "extra wrong claim": 1,
+      "no answer": 1,
+      "judge too strict": 2,
+      "reference problem": 5
+    },
+    "misread": {
+      "incomplete": 28,
+      "wrong value": 18,
+      "off target": 15,
+      "extra wrong claim": 11,
+      "no answer": 1,
+      "judge too strict": 16,
+      "reference problem": 18
+    }
+  },
+  "by_judge_label": {
+    "incorrect": {
+      "incomplete": 3,
+      "wrong value": 21,
+      "off target": 20,
+      "extra wrong claim": 2,
+      "no answer": 12,
+      "judge too strict": 3,
+      "reference problem": 16
+    },
+    "partially correct": {
+      "incomplete": 29,
+      "wrong value": 4,
+      "off target": 6,
+      "extra wrong claim": 10,
+      "no answer": 0,
+      "judge too strict": 15,
+      "reference problem": 8
+    }
+  },
+  "wrong_value_with_numbers": {
+    "answers": 20,
+    "all_in_relevant_text": 12,
+    "none_in_relevant_text": 4
+  }
+}

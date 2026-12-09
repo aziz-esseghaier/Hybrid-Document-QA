@@ -1,0 +1,149 @@
+{"query_id": "v1_shiftproject/q0", "language": "fr", "label": "incorrect", "cause": "misread", "code": "V", "sub_cause": "wrong value"}
+{"query_id": "v1_shiftproject/q3", "language": "fr", "label": "incorrect", "cause": "wrong page", "code": "V", "sub_cause": "wrong value"}
+{"query_id": "v1_shiftproject/q10", "language": "fr", "label": "partially correct", "cause": "misread", "code": "V", "sub_cause": "wrong value"}
+{"query_id": "v1_shiftproject/q14", "language": "fr", "label": "incorrect", "cause": "misread", "code": "V", "sub_cause": "wrong value"}
+{"query_id": "v1_shiftproject/q16", "language": "fr", "label": "incorrect", "cause": "misread", "code": "R", "sub_cause": "reference problem"}
+{"query_id": "v1_shiftproject/q17", "language": "fr", "label": "incorrect", "cause": "wrong page", "code": "V", "sub_cause": "wrong value"}
+{"query_id": "v1_shiftproject/q18", "language": "fr", "label": "partially correct", "cause": "misread", "code": "V", "sub_cause": "wrong value"}
+{"query_id": "v1_shiftproject/q25", "language": "fr", "label": "incorrect", "cause": "wrong page", "code": "R", "sub_cause": "reference problem"}
+{"query_id": "v1_shiftproject/q29", "language": "fr", "label": "incorrect", "cause": "wrong page", "code": "R", "sub_cause": "reference problem"}
+{"query_id": "v1_shiftproject/q31", "language": "fr", "label": "incorrect", "cause": "misread", "code": "R", "sub_cause": "reference problem"}
+{"query_id": "v1_shiftproject/q32", "language": "fr", "label": "partially correct", "cause": "misread", "code": "J", "sub_cause": "judge too strict"}
+{"query_id": "v1_shiftproject/q41", "language": "fr", "label": "incorrect", "cause": "misread", "code": "V", "sub_cause": "wrong value"}
+{"query_id": "v1_shiftproject/q46", "language": "fr", "label": "partially correct", "cause": "misread", "code": "X", "sub_cause": "extra wrong claim"}
+{"query_id": "v1_shiftproject/q47", "language": "fr", "label": "incorrect", "cause": "misread", "code": "V", "sub_cause": "wrong value"}
+{"query_id": "v1_shiftproject/q53", "language": "fr", "label": "partially correct", "cause": "misread", "code": "I", "sub_cause": "incomplete"}
+{"query_id": "v1_shiftproject/q56", "language": "fr", "label": "incorrect", "cause": "wrong page", "code": "V", "sub_cause": "wrong value"}
+{"query_id": "v1_shiftproject/q67", "language": "fr", "label": "incorrect", "cause": "misread", "code": "V", "sub_cause": "wrong value"}
+{"query_id": "v1_shiftproject/q83", "language": "fr", "label": "incorrect", "cause": "misread", "code": "V", "sub_cause": "wrong value"}
+{"query_id": "v1_shiftproject/q97", "language": "fr", "label": "partially correct", "cause": "misread", "code": "I", "sub_cause": "incomplete"}
+{"query_id": "v2_biomedical_lectures/5", "language": "en", "label": "partially correct", "cause": "misread", "code": "X", "sub_cause": "extra wrong claim"}
+{"query_id": "v2_biomedical_lectures/8", "language": "en", "label": "partially correct", "cause": "misread", "code": "X", "sub_cause": "extra wrong claim"}
+{"query_id": "v2_biomedical_lectures/21", "language": "en", "label": "incorrect", "cause": "wrong page", "code": "V", "sub_cause": "wrong value"}
+{"query_id": "v2_biomedical_lectures/22", "language": "en", "label": "partially correct", "cause": "misread", "code": "I", "sub_cause": "incomplete"}
+{"query_id": "v2_biomedical_lectures/23", "language": "en", "label": "partially correct", "cause": "misread", "code": "O", "sub_cause": "off target"}
+{"query_id": "v2_biomedical_lectures/31", "language": "en", "label": "incorrect", "cause": "wrong page", "code": "O", "sub_cause": "off target"}
+{"query_id": "v2_biomedical_lectures/36", "language": "en", "label": "partially correct", "cause": "misread", "code": "R", "sub_cause": "reference problem"}
+{"query_id": "v2_biomedical_lectures/44", "language": "en", "label": "incorrect", "cause": "misread", "code": "O", "sub_cause": "off target"}
+{"query_id": "v2_biomedical_lectures/47", "language": "en", "label": "partially correct", "cause": "misread", "code": "I", "sub_cause": "incomplete"}
+{"query_id": "v2_biomedical_lectures/49", "language": "en", "label": "incorrect", "cause": "misread", "code": "I", "sub_cause": "incomplete"}
+{"query_id": "v2_biomedical_lectures/50", "language": "en", "label": "incorrect", "cause": "wrong page", "code": "O", "sub_cause": "off target"}
+{"query_id": "v2_biomedical_lectures/51", "language": "en", "label": "incorrect", "cause": "misread", "code": "V", "sub_cause": "wrong value"}
+{"query_id": "v2_biomedical_lectures/55", "language": "en", "label": "partially correct", "cause": "misread", "code": "X", "sub_cause": "extra wrong claim"}
+{"query_id": "v2_biomedical_lectures/59", "language": "en", "label": "partially correct", "cause": "misread", "code": "J", "sub_cause": "judge too strict"}
+{"query_id": "v2_biomedical_lectures/73", "language": "en", "label": "partially correct", "cause": "wrong page", "code": "I", "sub_cause": "incomplete"}
+{"query_id": "v2_biomedical_lectures/79", "language": "en", "label": "incorrect", "cause": "misread", "code": "V", "sub_cause": "wrong value"}
+{"query_id": "v2_biomedical_lectures/88", "language": "en", "label": "incorrect", "cause": "wrong page", "code": "O", "sub_cause": "off target"}
+{"query_id": "v2_biomedical_lectures/92", "language": "en", "label": "partially correct", "cause": "misread", "code": "J", "sub_cause": "judge too strict"}
+{"query_id": "v2_biomedical_lectures/96", "language": "en", "label": "partially correct", "cause": "misread", "code": "I", "sub_cause": "incomplete"}
+{"query_id": "v2_biomedical_lectures/118", "language": "en", "label": "partially correct", "cause": "misread", "code": "I", "sub_cause": "incomplete"}
+{"query_id": "v2_biomedical_lectures/124", "language": "en", "label": "incorrect", "cause": "misread", "code": "X", "sub_cause": "extra wrong claim"}
+{"query_id": "v2_biomedical_lectures/131", "language": "en", "label": "incorrect", "cause": "misread", "code": "O", "sub_cause": "off target"}
+{"query_id": "v2_biomedical_lectures/133", "language": "en", "label": "incorrect", "cause": "misread", "code": "I", "sub_cause": "incomplete"}
+{"query_id": "v2_biomedical_lectures/135", "language": "en", "label": "incorrect", "cause": "wrong page", "code": "O", "sub_cause": "off target"}
+{"query_id": "v2_biomedical_lectures/138", "language": "en", "label": "incorrect", "cause": "said not found", "code": "R", "sub_cause": "reference problem"}
+{"query_id": "v2_biomedical_lectures/139", "language": "en", "label": "partially correct", "cause": "wrong page", "code": "J", "sub_cause": "judge too strict"}
+{"query_id": "v2_biomedical_lectures/143", "language": "en", "label": "partially correct", "cause": "misread", "code": "I", "sub_cause": "incomplete"}
+{"query_id": "v2_biomedical_lectures/144", "language": "en", "label": "incorrect", "cause": "misread", "code": "O", "sub_cause": "off target"}
+{"query_id": "v2_biomedical_lectures/158", "language": "en", "label": "incorrect", "cause": "wrong page", "code": "N", "sub_cause": "no answer"}
+{"query_id": "v2_biomedical_lectures/159", "language": "en", "label": "incorrect", "cause": "wrong page", "code": "O", "sub_cause": "off target"}
+{"query_id": "v2_biomedical_lectures/168", "language": "fr", "label": "partially correct", "cause": "misread", "code": "X", "sub_cause": "extra wrong claim"}
+{"query_id": "v2_biomedical_lectures/181", "language": "fr", "label": "incorrect", "cause": "wrong page", "code": "V", "sub_cause": "wrong value"}
+{"query_id": "v2_biomedical_lectures/183", "language": "fr", "label": "partially correct", "cause": "misread", "code": "I", "sub_cause": "incomplete"}
+{"query_id": "v2_biomedical_lectures/184", "language": "fr", "label": "partially correct", "cause": "wrong page", "code": "I", "sub_cause": "incomplete"}
+{"query_id": "v2_biomedical_lectures/196", "language": "fr", "label": "incorrect", "cause": "misread", "code": "R", "sub_cause": "reference problem"}
+{"query_id": "v2_biomedical_lectures/204", "language": "fr", "label": "incorrect", "cause": "misread", "code": "O", "sub_cause": "off target"}
+{"query_id": "v2_biomedical_lectures/207", "language": "fr", "label": "partially correct", "cause": "misread", "code": "I", "sub_cause": "incomplete"}
+{"query_id": "v2_biomedical_lectures/209", "language": "fr", "label": "incorrect", "cause": "misread", "code": "O", "sub_cause": "off target"}
+{"query_id": "v2_biomedical_lectures/217", "language": "fr", "label": "incorrect", "cause": "said not found", "code": "N", "sub_cause": "no answer"}
+{"query_id": "v2_biomedical_lectures/219", "language": "fr", "label": "partially correct", "cause": "misread", "code": "J", "sub_cause": "judge too strict"}
+{"query_id": "v2_biomedical_lectures/239", "language": "fr", "label": "incorrect", "cause": "misread", "code": "V", "sub_cause": "wrong value"}
+{"query_id": "v2_biomedical_lectures/252", "language": "fr", "label": "partially correct", "cause": "misread", "code": "I", "sub_cause": "incomplete"}
+{"query_id": "v2_biomedical_lectures/270", "language": "fr", "label": "partially correct", "cause": "misread", "code": "J", "sub_cause": "judge too strict"}
+{"query_id": "v2_biomedical_lectures/278", "language": "fr", "label": "partially correct", "cause": "misread", "code": "J", "sub_cause": "judge too strict"}
+{"query_id": "v2_biomedical_lectures/284", "language": "fr", "label": "incorrect", "cause": "wrong page", "code": "J", "sub_cause": "judge too strict"}
+{"query_id": "v2_biomedical_lectures/287", "language": "fr", "label": "incorrect", "cause": "wrong page", "code": "O", "sub_cause": "off target"}
+{"query_id": "v2_biomedical_lectures/293", "language": "fr", "label": "incorrect", "cause": "misread", "code": "O", "sub_cause": "off target"}
+{"query_id": "v2_biomedical_lectures/295", "language": "fr", "label": "incorrect", "cause": "wrong page", "code": "O", "sub_cause": "off target"}
+{"query_id": "v2_biomedical_lectures/298", "language": "fr", "label": "incorrect", "cause": "misread", "code": "R", "sub_cause": "reference problem"}
+{"query_id": "v2_biomedical_lectures/301", "language": "fr", "label": "partially correct", "cause": "misread", "code": "I", "sub_cause": "incomplete"}
+{"query_id": "v2_biomedical_lectures/302", "language": "fr", "label": "partially correct", "cause": "misread", "code": "I", "sub_cause": "incomplete"}
+{"query_id": "v2_biomedical_lectures/303", "language": "fr", "label": "partially correct", "cause": "misread", "code": "I", "sub_cause": "incomplete"}
+{"query_id": "v2_biomedical_lectures/304", "language": "fr", "label": "incorrect", "cause": "misread", "code": "O", "sub_cause": "off target"}
+{"query_id": "v2_biomedical_lectures/307", "language": "fr", "label": "partially correct", "cause": "misread", "code": "X", "sub_cause": "extra wrong claim"}
+{"query_id": "v2_biomedical_lectures/313", "language": "fr", "label": "incorrect", "cause": "wrong page", "code": "R", "sub_cause": "reference problem"}
+{"query_id": "v2_biomedical_lectures/319", "language": "fr", "label": "incorrect", "cause": "wrong page", "code": "O", "sub_cause": "off target"}
+{"query_id": "v2_economics_reports/8", "language": "en", "label": "partially correct", "cause": "misread", "code": "J", "sub_cause": "judge too strict"}
+{"query_id": "v2_economics_reports/15", "language": "en", "label": "partially correct", "cause": "misread", "code": "X", "sub_cause": "extra wrong claim"}
+{"query_id": "v2_economics_reports/18", "language": "en", "label": "partially correct", "cause": "misread", "code": "R", "sub_cause": "reference problem"}
+{"query_id": "v2_economics_reports/27", "language": "en", "label": "incorrect", "cause": "misread", "code": "J", "sub_cause": "judge too strict"}
+{"query_id": "v2_economics_reports/28", "language": "en", "label": "partially correct", "cause": "wrong page", "code": "O", "sub_cause": "off target"}
+{"query_id": "v2_economics_reports/31", "language": "en", "label": "partially correct", "cause": "misread", "code": "J", "sub_cause": "judge too strict"}
+{"query_id": "v2_economics_reports/34", "language": "en", "label": "partially correct", "cause": "misread", "code": "V", "sub_cause": "wrong value"}
+{"query_id": "v2_economics_reports/37", "language": "en", "label": "partially correct", "cause": "misread", "code": "J", "sub_cause": "judge too strict"}
+{"query_id": "v2_economics_reports/42", "language": "en", "label": "partially correct", "cause": "misread", "code": "R", "sub_cause": "reference problem"}
+{"query_id": "v2_economics_reports/43", "language": "en", "label": "partially correct", "cause": "misread", "code": "J", "sub_cause": "judge too strict"}
+{"query_id": "v2_economics_reports/48", "language": "en", "label": "partially correct", "cause": "misread", "code": "O", "sub_cause": "off target"}
+{"query_id": "v2_economics_reports/49", "language": "en", "label": "incorrect", "cause": "said not found", "code": "N", "sub_cause": "no answer"}
+{"query_id": "v2_economics_reports/66", "language": "fr", "label": "partially correct", "cause": "misread", "code": "V", "sub_cause": "wrong value"}
+{"query_id": "v2_economics_reports/70", "language": "fr", "label": "incorrect", "cause": "failed reply", "code": "N", "sub_cause": "no answer"}
+{"query_id": "v2_economics_reports/72", "language": "fr", "label": "partially correct", "cause": "wrong page", "code": "I", "sub_cause": "incomplete"}
+{"query_id": "v2_economics_reports/85", "language": "fr", "label": "incorrect", "cause": "misread", "code": "J", "sub_cause": "judge too strict"}
+{"query_id": "v2_economics_reports/86", "language": "fr", "label": "partially correct", "cause": "misread", "code": "R", "sub_cause": "reference problem"}
+{"query_id": "v2_economics_reports/91", "language": "fr", "label": "incorrect", "cause": "failed reply", "code": "N", "sub_cause": "no answer"}
+{"query_id": "v2_economics_reports/92", "language": "fr", "label": "partially correct", "cause": "wrong page", "code": "X", "sub_cause": "extra wrong claim"}
+{"query_id": "v2_economics_reports/100", "language": "fr", "label": "partially correct", "cause": "misread", "code": "R", "sub_cause": "reference problem"}
+{"query_id": "v2_economics_reports/115", "language": "fr", "label": "incorrect", "cause": "wrong page", "code": "O", "sub_cause": "off target"}
+{"query_id": "v2_esg_reports/1", "language": "fr", "label": "incorrect", "cause": "misread", "code": "R", "sub_cause": "reference problem"}
+{"query_id": "v2_esg_reports/2", "language": "fr", "label": "partially correct", "cause": "misread", "code": "R", "sub_cause": "reference problem"}
+{"query_id": "v2_esg_reports/3", "language": "fr", "label": "partially correct", "cause": "misread", "code": "I", "sub_cause": "incomplete"}
+{"query_id": "v2_esg_reports/6", "language": "fr", "label": "partially correct", "cause": "misread", "code": "O", "sub_cause": "off target"}
+{"query_id": "v2_esg_reports/7", "language": "fr", "label": "partially correct", "cause": "misread", "code": "J", "sub_cause": "judge too strict"}
+{"query_id": "v2_esg_reports/8", "language": "fr", "label": "partially correct", "cause": "misread", "code": "I", "sub_cause": "incomplete"}
+{"query_id": "v2_esg_reports/9", "language": "fr", "label": "partially correct", "cause": "misread", "code": "I", "sub_cause": "incomplete"}
+{"query_id": "v2_esg_reports/12", "language": "fr", "label": "incorrect", "cause": "misread", "code": "R", "sub_cause": "reference problem"}
+{"query_id": "v2_esg_reports/13", "language": "fr", "label": "incorrect", "cause": "misread", "code": "O", "sub_cause": "off target"}
+{"query_id": "v2_esg_reports/15", "language": "fr", "label": "partially correct", "cause": "misread", "code": "I", "sub_cause": "incomplete"}
+{"query_id": "v2_esg_reports/18", "language": "fr", "label": "partially correct", "cause": "misread", "code": "J", "sub_cause": "judge too strict"}
+{"query_id": "v2_esg_reports/19", "language": "fr", "label": "incorrect", "cause": "misread", "code": "R", "sub_cause": "reference problem"}
+{"query_id": "v2_esg_reports/20", "language": "fr", "label": "incorrect", "cause": "misread", "code": "R", "sub_cause": "reference problem"}
+{"query_id": "v2_esg_reports/21", "language": "fr", "label": "partially correct", "cause": "misread", "code": "I", "sub_cause": "incomplete"}
+{"query_id": "v2_esg_reports/26", "language": "fr", "label": "partially correct", "cause": "misread", "code": "O", "sub_cause": "off target"}
+{"query_id": "v2_esg_reports/38", "language": "fr", "label": "partially correct", "cause": "misread", "code": "O", "sub_cause": "off target"}
+{"query_id": "v2_esg_reports/42", "language": "fr", "label": "partially correct", "cause": "misread", "code": "X", "sub_cause": "extra wrong claim"}
+{"query_id": "v2_esg_reports/47", "language": "fr", "label": "incorrect", "cause": "wrong page", "code": "O", "sub_cause": "off target"}
+{"query_id": "v2_esg_reports/49", "language": "fr", "label": "partially correct", "cause": "misread", "code": "I", "sub_cause": "incomplete"}
+{"query_id": "v2_esg_reports/55", "language": "fr", "label": "incorrect", "cause": "wrong page", "code": "V", "sub_cause": "wrong value"}
+{"query_id": "v2_esg_reports/58", "language": "en", "label": "incorrect", "cause": "misread", "code": "R", "sub_cause": "reference problem"}
+{"query_id": "v2_esg_reports/61", "language": "en", "label": "incorrect", "cause": "misread", "code": "O", "sub_cause": "off target"}
+{"query_id": "v2_esg_reports/65", "language": "en", "label": "partially correct", "cause": "misread", "code": "I", "sub_cause": "incomplete"}
+{"query_id": "v2_esg_reports/69", "language": "en", "label": "incorrect", "cause": "misread", "code": "R", "sub_cause": "reference problem"}
+{"query_id": "v2_esg_reports/71", "language": "en", "label": "incorrect", "cause": "failed reply", "code": "N", "sub_cause": "no answer"}
+{"query_id": "v2_esg_reports/73", "language": "en", "label": "incorrect", "cause": "misread", "code": "I", "sub_cause": "incomplete"}
+{"query_id": "v2_esg_reports/76", "language": "en", "label": "incorrect", "cause": "misread", "code": "R", "sub_cause": "reference problem"}
+{"query_id": "v2_esg_reports/77", "language": "en", "label": "incorrect", "cause": "misread", "code": "V", "sub_cause": "wrong value"}
+{"query_id": "v2_esg_reports/79", "language": "en", "label": "partially correct", "cause": "misread", "code": "J", "sub_cause": "judge too strict"}
+{"query_id": "v2_esg_reports/80", "language": "en", "label": "incorrect", "cause": "said not found", "code": "N", "sub_cause": "no answer"}
+{"query_id": "v2_esg_reports/102", "language": "en", "label": "partially correct", "cause": "misread", "code": "J", "sub_cause": "judge too strict"}
+{"query_id": "v2_esg_reports/112", "language": "en", "label": "incorrect", "cause": "failed reply", "code": "N", "sub_cause": "no answer"}
+{"query_id": "v2_esg_reports/113", "language": "en", "label": "incorrect", "cause": "failed reply", "code": "N", "sub_cause": "no answer"}
+{"query_id": "v2_esg_reports_human/1", "language": "en", "label": "partially correct", "cause": "misread", "code": "X", "sub_cause": "extra wrong claim"}
+{"query_id": "v2_esg_reports_human/9", "language": "en", "label": "incorrect", "cause": "said not found", "code": "N", "sub_cause": "no answer"}
+{"query_id": "v2_esg_reports_human/14", "language": "en", "label": "incorrect", "cause": "misread", "code": "X", "sub_cause": "extra wrong claim"}
+{"query_id": "v2_esg_reports_human/16", "language": "en", "label": "incorrect", "cause": "misread", "code": "V", "sub_cause": "wrong value"}
+{"query_id": "v2_esg_reports_human/17", "language": "en", "label": "incorrect", "cause": "misread", "code": "V", "sub_cause": "wrong value"}
+{"query_id": "v2_esg_reports_human/20", "language": "en", "label": "incorrect", "cause": "misread", "code": "O", "sub_cause": "off target"}
+{"query_id": "v2_esg_reports_human/23", "language": "en", "label": "incorrect", "cause": "misread", "code": "V", "sub_cause": "wrong value"}
+{"query_id": "v2_esg_reports_human/24", "language": "en", "label": "incorrect", "cause": "wrong page", "code": "V", "sub_cause": "wrong value"}
+{"query_id": "v2_esg_reports_human/27", "language": "en", "label": "incorrect", "cause": "wrong page", "code": "R", "sub_cause": "reference problem"}
+{"query_id": "v2_esg_reports_human/29", "language": "en", "label": "partially correct", "cause": "misread", "code": "I", "sub_cause": "incomplete"}
+{"query_id": "v2_esg_reports_human/30", "language": "en", "label": "incorrect", "cause": "said not found", "code": "N", "sub_cause": "no answer"}
+{"query_id": "v2_esg_reports_human/33", "language": "en", "label": "partially correct", "cause": "misread", "code": "R", "sub_cause": "reference problem"}
+{"query_id": "v2_esg_reports_human/34", "language": "en", "label": "partially correct", "cause": "misread", "code": "I", "sub_cause": "incomplete"}
+{"query_id": "v2_esg_reports_human/38", "language": "en", "label": "partially correct", "cause": "wrong page", "code": "I", "sub_cause": "incomplete"}
+{"query_id": "v2_esg_reports_human/39", "language": "en", "label": "partially correct", "cause": "wrong page", "code": "R", "sub_cause": "reference problem"}
+{"query_id": "v2_esg_reports_human/40", "language": "en", "label": "partially correct", "cause": "misread", "code": "I", "sub_cause": "incomplete"}
+{"query_id": "v2_esg_reports_human/41", "language": "en", "label": "incorrect", "cause": "misread", "code": "V", "sub_cause": "wrong value"}
+{"query_id": "v2_esg_reports_human/43", "language": "en", "label": "partially correct", "cause": "misread", "code": "I", "sub_cause": "incomplete"}
+{"query_id": "v2_esg_reports_human/44", "language": "en", "label": "partially correct", "cause": "misread", "code": "I", "sub_cause": "incomplete"}
+{"query_id": "v2_esg_reports_human/49", "language": "en", "label": "incorrect", "cause": "misread", "code": "N", "sub_cause": "no answer"}
