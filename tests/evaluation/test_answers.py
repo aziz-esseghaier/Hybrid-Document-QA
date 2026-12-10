@@ -10,12 +10,17 @@ from doc_qa.evaluation.answers import (
 
 def test_settings_are_named_and_the_default_prompt_keeps_earlier_names():
     assert setting_name(5, 640) == "5x640" and setting_name(5, 640, "complete") == "5x640-complete"
+    assert setting_name(5, 640, "short", 512) == "5x640" and setting_name(5, 640, "short", 1024) == "5x640-max1024"
+    assert setting_name(5, 640, "complete", 1024) == "5x640-complete-max1024"
     cfg = {"pages": [10, 5], "page_tokens": [1280]}
-    assert answer_settings(cfg) == [(5, 1280, "short"), (10, 1280, "short")]
+    assert answer_settings(cfg) == [(5, 1280, "short", 512), (10, 1280, "short", 512)]
     assert chosen_setting(cfg) == "10x1280"  # the first listed
     cfg["prompts"] = ["complete", "short"]
     assert [setting_name(*s) for s in answer_settings(cfg)][:2] == ["5x1280-complete", "5x1280"]
     assert chosen_setting(cfg) == "10x1280-complete"
+    cfg["max_new_tokens"] = 1024
+    assert [setting_name(*s) for s in answer_settings(cfg)][:2] == ["5x1280-complete-max1024", "5x1280-max1024"]
+    assert chosen_setting(cfg) == "10x1280-complete-max1024"
     with pytest.raises(ValueError, match="Unknown prompts"):
         answer_settings({**cfg, "prompts": ["long"]})
 

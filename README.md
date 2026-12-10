@@ -156,6 +156,8 @@ We chose this judge with `label_sheet.py` and `compare_judges.py`, by its agreem
 
 It writes the paired difference from the "short" prompt to `results/answer_accuracy_5x1280-complete/`, with a 95% interval.
 
+Longer answers can reach the 512-token reply limit, so both prompts run again with a 1,024-token limit, in the same way: first `configs/eval_dev_short_max1024.yaml`, then, once its results are committed, `configs/eval_dev_complete_max1024.yaml`, which is compared with it in `results/answer_accuracy_5x1280-complete-max1024/`. The answers files keep the raw text of rejected replies.
+
 ### Test set
 
 `run_eval.py` runs the whole evaluation on the ViDoRe V3 test set, with every setting chosen on dev. It scores retrieval on every English and French question, and answers and grades a fixed random sample of about 100 questions per dataset, each in both languages. Questions that share the same relevant pages are drawn together. The page text is the text V3 ships with each page. The run needs about 27 GPU hours, so it spans several Kaggle sessions. After each step it saves its results to a private Kaggle Dataset, and the next session starts from there.

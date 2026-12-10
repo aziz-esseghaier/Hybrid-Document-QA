@@ -17,6 +17,18 @@ def record(query_id, language="en", found=True, cited=("p1",), error=None, promp
     }
 
 
+def test_rejected_replies_are_the_attempts_before_the_accepted_one():
+    from doc_qa.answer.generate import AnswerResult
+    from doc_qa.answer.model import Generation
+
+    generations = [Generation(text, 10, 5, 1.0, True) for text in ("cut", "still cut", '{"answer": "ok"}')]
+    accepted = AnswerResult(object(), 3, ("no JSON", "no JSON"))
+    assert answer_questions.rejected_replies(accepted, generations) == ["cut", "still cut"]
+    failed = AnswerResult(None, 3, ("no JSON",) * 3)
+    assert answer_questions.rejected_replies(failed, generations) == ["cut", "still cut", '{"answer": "ok"}']
+    assert answer_questions.rejected_replies(AnswerResult(object(), 1, ()), generations[:1]) == []
+
+
 def test_choose_questions_samples_whole_clusters_on_request():
     relevance = {"q1en": {"p1": 1, "p9": 0}, "q1fr": {"p1": 2}, "q2en": {"p2": 1}, "q2fr": {"p2": 1}}
     assert answer_questions.choose_questions(["q2en", "q1en"], relevance, None) == ["q1en", "q2en"]

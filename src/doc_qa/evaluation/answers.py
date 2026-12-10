@@ -12,35 +12,47 @@ import numpy as np
 from doc_qa.answer.prompt import DEFAULT_PROMPT, PROMPTS
 
 
-def setting_name(pages: int, page_tokens: int, prompt: str = DEFAULT_PROMPT) -> str:
-    """Name an answer setting in file names.
+DEFAULT_MAX_NEW_TOKENS = 512  # reply length limit of the first runs; settings with another limit are named after it
+
+
+def setting_name(
+    pages: int, page_tokens: int, prompt: str = DEFAULT_PROMPT, max_new_tokens: int = DEFAULT_MAX_NEW_TOKENS
+) -> str:
+    """Name an answer setting in file names; default values add nothing, so earlier names stay valid.
 
     Args:
         pages (int): Pages given per question.
         page_tokens (int): Image token budget per page.
-        prompt (str): System prompt name; the default prompt adds nothing, so earlier names stay valid.
+        prompt (str): System prompt name.
+        max_new_tokens (int): Reply length limit.
 
     Returns:
-        str: E.g. "5x640", or "5x640-complete" for another prompt.
+        str: E.g. "5x640", "5x640-complete" for another prompt, "5x640-complete-max1024" for another limit too.
     """
-    base = f"{pages}x{page_tokens}"
-    return base if prompt == DEFAULT_PROMPT else f"{base}-{prompt}"
+    name = f"{pages}x{page_tokens}"
+    if prompt != DEFAULT_PROMPT:
+        name += f"-{prompt}"
+    if max_new_tokens != DEFAULT_MAX_NEW_TOKENS:
+        name += f"-max{max_new_tokens}"
+    return name
 
 
-def answer_settings(cfg: dict[str, Any]) -> list[tuple[int, int, str]]:
+def answer_settings(cfg: dict[str, Any]) -> list[tuple[int, int, str, int]]:
     """List an answer config's settings: every combination of `pages`, `page_tokens` and `prompts`.
 
     Args:
-        cfg (dict[str, Any]): Answer config; `prompts` defaults to the default prompt.
+        cfg (dict[str, Any]): Answer config; `prompts` defaults to the default prompt, `max_new_tokens` (one value
+            for all settings) to 512.
 
     Returns:
-        list[tuple[int, int, str]]: (pages, page tokens, prompt) per setting.
+        list[tuple[int, int, str, int]]: (pages, page tokens, prompt, max new tokens) per setting.
     """
     prompts = cfg.get("prompts", [DEFAULT_PROMPT])
     unknown = [p for p in prompts if p not in PROMPTS]
     if unknown:
         raise ValueError(f"Unknown prompts {unknown}; known: {', '.join(PROMPTS)}.")
-    return list(itertools.product(sorted(cfg["pages"]), sorted(cfg["page_tokens"]), prompts))
+    limit = cfg.get("max_new_tokens", DEFAULT_MAX_NEW_TOKENS)
+    return [(*combo, limit) for combo in itertools.product(sorted(cfg["pages"]), sorted(cfg["page_tokens"]), prompts)]
 
 
 def chosen_setting(cfg: dict[str, Any]) -> str:
@@ -52,7 +64,10 @@ def chosen_setting(cfg: dict[str, Any]) -> str:
     Returns:
         str: Setting name.
     """
-    return setting_name(cfg["pages"][0], cfg["page_tokens"][0], cfg.get("prompts", [DEFAULT_PROMPT])[0])
+    return setting_name(
+        cfg["pages"][0], cfg["page_tokens"][0], cfg.get("prompts", [DEFAULT_PROMPT])[0],
+        cfg.get("max_new_tokens", DEFAULT_MAX_NEW_TOKENS),
+    )
 
 
 def sample_clusters(clusters: dict[str, Hashable], count: int, seed: int) -> list[str]:

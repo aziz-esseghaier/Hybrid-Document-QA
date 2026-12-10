@@ -6,9 +6,10 @@ Usage:
 
 Steps, in order: the judgments; per dataset, visual search, the text search baselines and reranking; fusion over all
 datasets; per dataset, answers and their grading; then the answer accuracy of the chosen setting, and of each other
-answer setting against it. Each step runs the usual scripts, each in its own process, and is skipped once its results
-exist, so a rerun picks up where the last one stopped. Raw data and page text are prepared once per session, only for
-the datasets a step needs. With `seed_results: true` in the config, a run with no saved state starts from the repo's
+answer setting against it (or, when the answer config names a `baseline` setting, of every setting against that
+one). Each step runs the usual scripts, each in its own process, and is skipped once its results exist, so a rerun
+picks up where the last one stopped. Raw data and page text are prepared once per session, only for the datasets a
+step needs. With `seed_results: true` in the config, a run with no saved state starts from the repo's
 results/, so the steps already done there are skipped (e.g. configs/eval_dev_prompts.yaml).
 
 The answers and the judge's explanations contain document text, so they go to --text-dir, never to RESULTS_ROOT.
@@ -201,15 +202,28 @@ def plan_steps(
             lambda d=d: judge_done(answers_dir / d, verdicts_dir / d, settings),
         ))
     accuracy = ["--role", role, "--judges-config", paths["judges"], "--answer-config", paths["answer"]]
-    steps.append(Step(
-        "answer accuracy",
-        [
-            script("answer_accuracy", *accuracy),
-            *(script("answer_accuracy", *accuracy, "--setting", s, "--baseline", chosen) for s in settings if s != chosen),
-        ],
-        lambda: False,  # cheap: rerun whenever reached
-    ))
+    baseline = answer.get("baseline")  # an experiment: compare every setting with a setting of an earlier run
+    compared = [s for s in settings if s != (baseline or chosen)]
+    scores = [script("answer_accuracy", *accuracy, "--setting", s, "--baseline", baseline or chosen) for s in compared]
+    if not baseline:
+        scores.insert(0, script("answer_accuracy", *accuracy))
+    steps.append(Step("answer accuracy", scores, lambda: False))  # cheap: rerun whenever reached
     return steps
+
+
+def baseline_graded(answer: dict[str, Any], judge: str, results: Path) -> bool:
+    """Tell whether the baseline setting an answer config names has verdicts.
+
+    Args:
+        answer (dict[str, Any]): Answer config.
+        judge (str): Judge name.
+        results (Path): RESULTS_ROOT.
+
+    Returns:
+        bool: True when some dataset has the baseline's verdicts, or when the config names no baseline.
+    """
+    baseline = answer.get("baseline")
+    return not baseline or any((results / f"judge_{judge}").glob(f"*/verdicts_{baseline}.jsonl"))
 
 
 def seed_results(results: Path) -> None:
@@ -448,6 +462,8 @@ def main() -> None:
             store.restore()
     if cfg.get("seed_results") and not (settings.results_root / MANIFEST).exists():
         seed_results(settings.results_root)
+    if not baseline_graded(cfgs["answer"], cfgs["judges"]["judge"], settings.results_root):
+        raise SystemExit(f"No verdicts for the baseline {cfgs['answer']['baseline']}: run and commit its results first.")
 
     steps = plan_steps(cfg, cfgs, datasets, settings.results_root, settings.data_root, text_dir)
     pending = [step for step in steps if not step.done()]

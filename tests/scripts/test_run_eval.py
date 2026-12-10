@@ -78,6 +78,17 @@ def test_a_second_prompt_is_answered_graded_and_compared_with_the_first(tmp_path
     assert compared[-4:] == ["--setting", "5x1280-complete", "--baseline", "5x1280"]
 
 
+def test_an_experiment_is_compared_with_its_baseline_without_rewriting_the_dev_accuracy(tmp_path):
+    answer = {**CFGS["answer"], "prompts": ["complete"], "max_new_tokens": 1024, "baseline": "5x1280"}
+    steps = run_eval.plan_steps(CFG, {**CFGS, "answer": answer}, ["a"], tmp_path / "r", tmp_path / "d", tmp_path / "t")
+    (command,) = steps[-1].commands
+    assert command[-4:] == ["--setting", "5x1280-complete-max1024", "--baseline", "5x1280"]
+    assert run_eval.baseline_graded(CFGS["answer"], "j", tmp_path)  # no baseline named
+    assert not run_eval.baseline_graded(answer, "j", tmp_path)
+    write(tmp_path / "judge_j" / "a" / "verdicts_5x1280.jsonl", [{"query_id": "q1"}])
+    assert run_eval.baseline_graded(answer, "j", tmp_path)
+
+
 def test_seeding_copies_the_repo_results_without_replacing_files(tmp_path, monkeypatch):
     repo = tmp_path / "repo"
     write(repo / "results" / "qrels" / "a.jsonl", [{"query_id": "q1"}])

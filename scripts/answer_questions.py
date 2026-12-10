@@ -4,16 +4,17 @@ Usage:
     python scripts/answer_questions.py --dataset v2_esg_reports --out ANSWERS_DIR [--config configs/answer.yaml]
 
 Settings are every combination of `pages` (pages given per question), `page_tokens` (image size per page) and
-`prompts` (system prompt names, default "short"). Questions without a reference answer are skipped, since they cannot
-be judged. On a test dataset, only `test_sample` questions
+`prompts` (system prompt names, default "short"), each with the reply length limit `max_new_tokens`. Questions without
+a reference answer are skipped, since they cannot be judged. On a test dataset, only `test_sample` questions
 are answered, drawn at random with their translations. Each question is answered under all settings before the next,
 so a cut-off run leaves the settings comparable. Pages are the top of the retrieval ranking for the dataset's role,
 with page text from <DATA_ROOT>/derived/chunks/<dataset>/pages.jsonl (build_chunks.py).
 
 Writes <RESULTS_ROOT>/<name>_answers/<dataset>/: records_<setting>.jsonl (ids, cited pages, cost; no text),
 summary.json (every setting with records), config.yaml, run_info.json. A setting is named <pages>x<tokens>, plus
--<prompt> for a prompt other than the default. The answers themselves contain document text, so they go to
-<ANSWERS_DIR>/<name>/<dataset>/answers_<setting>.jsonl (question, reference answers, answer, cited pages).
+-<prompt> for a prompt other than the default and -max<limit> for a limit other than 512. The answers themselves
+contain document text, so they go to <ANSWERS_DIR>/<name>/<dataset>/answers_<setting>.jsonl (question, reference
+answers, answer, cited pages, and the raw text of rejected replies).
 """
 
 from __future__ import annotations
@@ -27,7 +28,8 @@ from typing import Any
 
 import yaml
 
-from doc_qa.answer.model import answer_question, fit_pixels, load_answer_model
+from doc_qa.answer.generate import AnswerResult
+from doc_qa.answer.model import Generation, answer_question, fit_pixels, load_answer_model
 from doc_qa.answer.output import cited_page_ids
 from doc_qa.answer.prompt import PageInput
 from doc_qa.core.config import get_settings, load_yaml, result_path
@@ -68,6 +70,19 @@ def summarize_setting(records: list[dict[str, Any]], relevance: dict[str, dict[s
         "replies_cut_off": sum(r.get("cut_off", 0) for r in records),
         "out_of_memory": sum(r["error"] == "out of memory" for r in records),
     }
+
+
+def rejected_replies(result: AnswerResult, generations: list[Generation]) -> list[str]:
+    """Return the raw text of the replies that failed the checks, in order.
+
+    Args:
+        result (AnswerResult): Outcome; it has one error per rejected attempt, and the rejected attempts come first.
+        generations (list[Generation]): One generation per attempt.
+
+    Returns:
+        list[str]: Raw replies, one per error.
+    """
+    return [g.reply for g in generations[: len(result.errors)]]
 
 
 def choose_questions(
@@ -138,7 +153,7 @@ def main() -> None:
     write_run_info(results_dir, extra={"dataset": args.dataset, "model": model_info})
     (results_dir / "config.yaml").write_text(yaml.safe_dump(cfg, sort_keys=False), encoding="utf-8")
 
-    def records_file(combo: tuple[int, int, str]) -> Path:
+    def records_file(combo: tuple[int, int, str, int]) -> Path:
         """Return a setting's records file."""
         return results_dir / f"records_{setting_name(*combo)}.jsonl"
 
@@ -174,7 +189,7 @@ def main() -> None:
         for combo in combos:
             if query_id in done[combo]:
                 continue
-            pages_kept, page_tokens, prompt = combo
+            pages_kept, page_tokens, prompt, max_new_tokens = combo
             given = ranked[query_id][:pages_kept]
             pages = [PageInput(p, fit_pixels(images[p], page_tokens), texts.get(p, "")) for p in given]
             record: dict[str, Any] = {
@@ -182,10 +197,10 @@ def main() -> None:
                 "attempts": 0, "seconds": 0.0, "prompt_tokens": 0, "new_tokens": 0, "cut_off": 0, "finite": True,
                 "error": None,
             }
-            answer: dict[str, Any] = {"answer": None, "errors": []}
+            answer: dict[str, Any] = {"answer": None, "errors": [], "rejected_replies": []}
             try:
                 result, generations = answer_question(
-                    model, processor, query.text, pages, cfg["max_text_chars"], cfg["max_new_tokens"], cfg["retries"],
+                    model, processor, query.text, pages, cfg["max_text_chars"], max_new_tokens, cfg["retries"],
                     cfg.get("sdpa_backend"), prompt,
                 )
             except torch.cuda.OutOfMemoryError:
@@ -201,10 +216,14 @@ def main() -> None:
                     seconds=round(sum(g.seconds for g in generations), 2),
                     prompt_tokens=generations[0].prompt_tokens,
                     new_tokens=sum(g.new_tokens for g in generations),
-                    cut_off=sum(g.new_tokens >= cfg["max_new_tokens"] for g in generations),
+                    cut_off=sum(g.new_tokens >= max_new_tokens for g in generations),
                     finite=all(g.finite for g in generations),
                 )
-                answer.update(answer=result.answer.text if result.answer else None, errors=list(result.errors))
+                answer.update(
+                    answer=result.answer.text if result.answer else None,
+                    errors=list(result.errors),
+                    rejected_replies=rejected_replies(result, generations),
+                )
             append_jsonl(answers_dir / f"answers_{setting_name(*combo)}.jsonl", [{
                 "query_id": query_id, "language": query.language, "question": query.text,
                 "reference_answers": list(query.answers), "given": given, "found": record["found"],

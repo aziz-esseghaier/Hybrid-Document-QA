@@ -1,0 +1,20 @@
+# The "short" prompt again on dev, with replies up to 1024 tokens: the baseline for "complete" at 1024 tokens. At 512,
+# 2 questions failed because every attempt was cut off; greedy decoding leaves every other reply unchanged, which this
+# run checks. Rejected replies are saved with the answers. Dev rankings only, so it cannot run on test.
+name: answer                  # same folders as answer.yaml, so settings are compared question by question
+datasets_config: configs/datasets.yaml
+model: Qwen/Qwen3-VL-8B-Instruct
+revision: 0c351dd01ed87e9c1b53cbc748cba10e6187ff3b
+dtype: float16
+attn_implementation: sdpa_repeat_kv
+sdpa_backend: EFFICIENT_ATTENTION
+max_memory: {0: 11GiB, 1: 12GiB}
+rankings:
+  dev: results/fusion_rerank_tomoro_top20/{dataset}/rankings_fused.jsonl
+max_text_chars: 4000
+max_new_tokens: 1024          # setting 5x1280-max1024
+retries: 2
+pages: [5]
+page_tokens: [1280]
+prompts: [short]
+baseline: 5x1280              # the same prompt at 512 tokens (configs/answer.yaml)

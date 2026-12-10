@@ -1,0 +1,14 @@
+# The "short" prompt with replies up to 1024 tokens on dev, run by scripts/run_eval.py: answers and grades every dev
+# question with configs/answer_short_max1024.yaml. Retrieval and earlier answers come from the repo's results.
+datasets_config: configs/datasets.yaml
+role: dev                     # every dataset of this role
+text_source: ocr              # page text: PaddleOCR-VL, as for earlier dev answers
+state_dataset: eval-state-dev-short-max1024  # private Kaggle Dataset that carries the state between sessions
+seed_results: true            # start from the repo's results/
+configs:
+  text: configs/text.yaml
+  visual: configs/visual_tomoro.yaml
+  rerank: configs/rerank_tomoro.yaml
+  fusion: configs/fusion_rerank_tomoro_top20.yaml
+  answer: configs/answer_short_max1024.yaml
+  judges: configs/judges.yaml
