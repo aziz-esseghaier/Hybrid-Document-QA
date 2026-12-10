@@ -1,4 +1,22 @@
 {
+  "5x1280-complete": {
+    "all": {
+      "questions": 100,
+      "accuracy": 0.79,
+      "correct": 79,
+      "partially correct": 6,
+      "incorrect": 15,
+      "unjudged": 0
+    },
+    "fr": {
+      "questions": 100,
+      "accuracy": 0.79,
+      "correct": 79,
+      "partially correct": 6,
+      "incorrect": 15,
+      "unjudged": 0
+    }
+  },
   "5x1280": {
     "all": {
       "questions": 100,

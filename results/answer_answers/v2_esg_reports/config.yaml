@@ -8,23 +8,15 @@ sdpa_backend: EFFICIENT_ATTENTION
 max_memory:
   0: 11GiB
   1: 12GiB
-rankings: results/fusion_rerank_tomoro_top20/{dataset}/rankings_fused.jsonl
+rankings:
+  dev: results/fusion_rerank_tomoro_top20/{dataset}/rankings_fused.jsonl
 max_text_chars: 4000
 max_new_tokens: 512
 retries: 2
 pages:
 - 5
-- 10
 page_tokens:
-- 640
 - 1280
-check:
-  dataset: v2_esg_reports
-  seed: 0
-  questions: 6
-  pages:
-  - 5
-  - 10
-  page_tokens:
-  - 640
-  - 1280
+prompts:
+- short
+- complete

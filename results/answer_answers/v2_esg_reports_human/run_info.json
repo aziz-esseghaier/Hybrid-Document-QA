@@ -1,6 +1,6 @@
 {
-  "started_at": "2026-11-22T19:53:10+00:00",
-  "git_commit": "abeff3aa1262956d58f6c9942c7b9778793bab5e",
+  "started_at": "2026-12-09T22:23:12+00:00",
+  "git_commit": "fe3f19ba73554214397d37a48fdc84fdb0395721",
   "git_dirty": false,
   "seed": null,
   "python": "3.13.16",
@@ -64,6 +64,7 @@
     "betterproto==2.0.0b7",
     "bigframes==2.51.0",
     "bigquery-magics==0.14.0",
+    "bitsandbytes==0.50.2",
     "black==26.10.1",
     "blake3==1.0.11",
     "bleach==6.4.0",

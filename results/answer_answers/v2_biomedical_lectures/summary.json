@@ -1,7 +1,69 @@
 {
   "questions": 320,
   "skipped_without_reference_answer": 0,
+  "sample": null,
   "settings": {
+    "5x1280-complete": {
+      "answers": {
+        "all": {
+          "questions": 320,
+          "relevant_page_given": 0.9125,
+          "found": 0.9688,
+          "not_found": 0.0281,
+          "failed": 0.0031,
+          "not_found_when_no_relevant_page": 0.0714,
+          "citation_precision": 0.6158,
+          "retried": 0.0187,
+          "seconds_per_question": 23.1243,
+          "judged": 0,
+          "accuracy": null
+        },
+        "en": {
+          "questions": 160,
+          "relevant_page_given": 0.9187,
+          "found": 0.9625,
+          "not_found": 0.0375,
+          "failed": 0.0,
+          "not_found_when_no_relevant_page": 0.0769,
+          "citation_precision": 0.6168,
+          "retried": 0.0187,
+          "seconds_per_question": 20.1307,
+          "judged": 0,
+          "accuracy": null
+        },
+        "fr": {
+          "questions": 160,
+          "relevant_page_given": 0.9062,
+          "found": 0.975,
+          "not_found": 0.0187,
+          "failed": 0.0063,
+          "not_found_when_no_relevant_page": 0.0667,
+          "citation_precision": 0.6149,
+          "retried": 0.0187,
+          "seconds_per_question": 26.1178,
+          "judged": 0,
+          "accuracy": null
+        }
+      },
+      "prompt_tokens": {
+        "min": 4034,
+        "mean": 5074.2,
+        "max": 7752
+      },
+      "seconds_per_question": {
+        "min": 9.19,
+        "mean": 23.1,
+        "max": 205.22
+      },
+      "new_tokens": {
+        "min": 22,
+        "mean": 143.9,
+        "max": 1536
+      },
+      "replies_with_nan_or_inf": 0,
+      "replies_cut_off": 3,
+      "out_of_memory": 0
+    },
     "5x1280": {
       "answers": {
         "all": {
@@ -60,6 +122,7 @@
         "max": 237
       },
       "replies_with_nan_or_inf": 0,
+      "replies_cut_off": 0,
       "out_of_memory": 0
     }
   }

@@ -1,0 +1,164 @@
+{
+  "role": "dev",
+  "judge": "gemma4_31b",
+  "setting": "5x1280-complete",
+  "datasets": [
+    "v1_shiftproject",
+    "v2_biomedical_lectures",
+    "v2_economics_reports",
+    "v2_esg_reports",
+    "v2_esg_reports_human"
+  ],
+  "questions": 702,
+  "groups": {
+    "v1_shiftproject/fr": {
+      "questions": 100,
+      "accuracy": {
+        "mean": 0.79,
+        "low": 0.71,
+        "high": 0.87
+      },
+      "correct_or_partial": 0.85,
+      "relevant_page_given": 0.92,
+      "accuracy_when_relevant_given": 0.837,
+      "accuracy_when_none_given": 0.25
+    },
+    "v2_biomedical_lectures/en": {
+      "questions": 160,
+      "accuracy": {
+        "mean": 0.8187,
+        "low": 0.7564,
+        "high": 0.8773
+      },
+      "correct_or_partial": 0.9,
+      "relevant_page_given": 0.9187,
+      "accuracy_when_relevant_given": 0.8503,
+      "accuracy_when_none_given": 0.4615
+    },
+    "v2_biomedical_lectures/fr": {
+      "questions": 160,
+      "accuracy": {
+        "mean": 0.8063,
+        "low": 0.7419,
+        "high": 0.8659
+      },
+      "correct_or_partial": 0.8812,
+      "relevant_page_given": 0.9062,
+      "accuracy_when_relevant_given": 0.869,
+      "accuracy_when_none_given": 0.2
+    },
+    "v2_economics_reports/en": {
+      "questions": 58,
+      "accuracy": {
+        "mean": 0.8276,
+        "low": 0.7241,
+        "high": 0.9167
+      },
+      "correct_or_partial": 0.8966,
+      "relevant_page_given": 0.9483,
+      "accuracy_when_relevant_given": 0.8364,
+      "accuracy_when_none_given": 0.6667
+    },
+    "v2_economics_reports/fr": {
+      "questions": 58,
+      "accuracy": {
+        "mean": 0.7069,
+        "low": 0.5862,
+        "high": 0.8214
+      },
+      "correct_or_partial": 0.7586,
+      "relevant_page_given": 0.9138,
+      "accuracy_when_relevant_given": 0.7358,
+      "accuracy_when_none_given": 0.4
+    },
+    "v2_esg_reports/en": {
+      "questions": 57,
+      "accuracy": {
+        "mean": 0.6842,
+        "low": 0.5614,
+        "high": 0.8036
+      },
+      "correct_or_partial": 0.7544,
+      "relevant_page_given": 0.8596,
+      "accuracy_when_relevant_given": 0.7551,
+      "accuracy_when_none_given": 0.25
+    },
+    "v2_esg_reports/fr": {
+      "questions": 57,
+      "accuracy": {
+        "mean": 0.6667,
+        "low": 0.5439,
+        "high": 0.7857
+      },
+      "correct_or_partial": 0.7193,
+      "relevant_page_given": 0.8772,
+      "accuracy_when_relevant_given": 0.74,
+      "accuracy_when_none_given": 0.1429
+    },
+    "v2_esg_reports_human/en": {
+      "questions": 52,
+      "accuracy": {
+        "mean": 0.6731,
+        "low": 0.5385,
+        "high": 0.8039
+      },
+      "correct_or_partial": 0.7308,
+      "relevant_page_given": 0.9808,
+      "accuracy_when_relevant_given": 0.6863,
+      "accuracy_when_none_given": 0.0
+    }
+  },
+  "macro": {
+    "all": {
+      "mean": 0.7467,
+      "low": 0.7037,
+      "high": 0.7885
+    },
+    "en": {
+      "mean": 0.7509,
+      "low": 0.6966,
+      "high": 0.8025
+    },
+    "fr": {
+      "mean": 0.7425,
+      "low": 0.6933,
+      "high": 0.791
+    }
+  },
+  "micro_accuracy": 0.7692,
+  "versus_baseline": {
+    "baseline": "5x1280",
+    "questions": 702,
+    "better": 69,
+    "worse": 35,
+    "accuracy": 0.7467,
+    "baseline_accuracy": 0.6999,
+    "difference": {
+      "all": {
+        "mean": 0.0468,
+        "low": 0.0102,
+        "high": 0.0832
+      },
+      "en": {
+        "mean": 0.0594,
+        "low": 0.0102,
+        "high": 0.1102
+      },
+      "fr": {
+        "mean": 0.0342,
+        "low": -0.0151,
+        "high": 0.0848
+      }
+    },
+    "groups": {
+      "v1_shiftproject/fr": 0.05,
+      "v2_biomedical_lectures/en": 0.0563,
+      "v2_biomedical_lectures/fr": 0.05,
+      "v2_economics_reports/en": 0.0517,
+      "v2_economics_reports/fr": -0.1034,
+      "v2_esg_reports/en": 0.0526,
+      "v2_esg_reports/fr": 0.1404,
+      "v2_esg_reports_human/en": 0.0769
+    }
+  }
+}
