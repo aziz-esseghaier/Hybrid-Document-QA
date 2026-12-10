@@ -11,7 +11,7 @@ max_memory:
 rankings:
   dev: results/fusion_rerank_tomoro_top20/{dataset}/rankings_fused.jsonl
 max_text_chars: 4000
-max_new_tokens: 512
+max_new_tokens: 1024
 retries: 2
 pages:
 - 5
@@ -19,4 +19,4 @@ page_tokens:
 - 1280
 prompts:
 - short
-- complete
+baseline: 5x1280

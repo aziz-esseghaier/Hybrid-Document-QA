@@ -17,6 +17,24 @@
       "unjudged": 0
     }
   },
+  "5x1280-max1024": {
+    "all": {
+      "questions": 52,
+      "accuracy": 0.5962,
+      "correct": 31,
+      "partially correct": 9,
+      "incorrect": 12,
+      "unjudged": 0
+    },
+    "en": {
+      "questions": 52,
+      "accuracy": 0.5962,
+      "correct": 31,
+      "partially correct": 9,
+      "incorrect": 12,
+      "unjudged": 0
+    }
+  },
   "5x1280": {
     "all": {
       "questions": 52,
