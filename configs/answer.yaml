@@ -14,13 +14,15 @@ test_sample:                  # test only: questions drawn at random per dataset
   questions: 100
   seed: 0
 max_text_chars: 4000          # OCR text kept per page (90% of ESG pages have under about 780 tokens)
-max_new_tokens: 512
+max_new_tokens: 1024          # at 512, 21 "complete" dev answers were cut off; at 1024 only repetition loops reach it
 retries: 2                    # extra attempts when a reply breaks the rules
 # answer_questions.py answers each question once per setting (pages given x image tokens per page x prompt). Chosen on
 # ESG dev (results/answer_settings/): 5 x 1280 is within 3 points of the best (not significant) at half its time.
 pages: [5]
 page_tokens: [1280]           # 32 x 32 pixels per token
-prompts: [short]              # system prompt, a key of PROMPTS in src/doc_qa/answer/prompt.py
+# System prompt, a key of PROMPTS in src/doc_qa/answer/prompt.py. Chosen on dev at 1024 tokens: "complete" scores
+# 6.8 points [3.1, 10.5] above "short" (results/answer_accuracy_5x1280-complete-max1024/), at about 1.7x the time.
+prompts: [complete]
 
 check:                        # does the model run on 2 x T4, and at what cost?
   dataset: v2_esg_reports

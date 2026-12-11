@@ -36,6 +36,9 @@ def test_demo_uses_the_evaluated_models_and_settings():
     answer = load("answer.yaml")
     for key in ("max_text_chars", "max_new_tokens", "retries", "attn_implementation"):
         assert demo["answer"][key] == answer[key]
+    assert (demo["answer"]["prompt"], demo["answer"]["pages"], demo["answer"]["page_tokens"]) == (
+        answer["prompts"][0], answer["pages"][0], answer["page_tokens"][0]
+    )
 
 
 def test_helpers():

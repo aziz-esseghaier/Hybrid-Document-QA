@@ -1,5 +1,5 @@
-# Prompt comparison on dev: configs/answer.yaml with a second system prompt. The "short" answers already exist, so
-# only "complete" runs. Dev rankings only, so it cannot run on the test set.
+# Prompt comparison on dev: the first answer settings ("short" prompt, 512 tokens) with a second system prompt. The
+# "short" answers already exist, so only "complete" runs. Dev rankings only, so it cannot run on the test set.
 name: answer                  # same folders as answer.yaml, so both prompts are compared question by question
 datasets_config: configs/datasets.yaml
 model: Qwen/Qwen3-VL-8B-Instruct

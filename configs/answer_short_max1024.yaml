@@ -17,4 +17,4 @@ retries: 2
 pages: [5]
 page_tokens: [1280]
 prompts: [short]
-baseline: 5x1280              # the same prompt at 512 tokens (configs/answer.yaml)
+baseline: 5x1280              # the same prompt at 512 tokens (the first runs)

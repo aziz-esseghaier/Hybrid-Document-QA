@@ -156,7 +156,7 @@ We chose this judge with `label_sheet.py` and `compare_judges.py`, by its agreem
 
 It writes the paired difference from the "short" prompt to `results/answer_accuracy_5x1280-complete/`, with a 95% interval.
 
-Longer answers can reach the 512-token reply limit, so both prompts run again with a 1,024-token limit, in the same way: first `configs/eval_dev_short_max1024.yaml`, then, once its results are committed, `configs/eval_dev_complete_max1024.yaml`, which is compared with it in `results/answer_accuracy_5x1280-complete-max1024/`. The answers files keep the raw text of rejected replies.
+Longer answers can reach the 512-token reply limit, so both prompts run again with a 1,024-token limit, in the same way: first `configs/eval_dev_short_max1024.yaml`, then, once its results are committed, `configs/eval_dev_complete_max1024.yaml`, which is compared with it in `results/answer_accuracy_5x1280-complete-max1024/`. The answers files keep the raw text of rejected replies. From these runs, `configs/answer.yaml` and `configs/demo.yaml` use "complete" with a 1,024-token limit.
 
 ### Test set
 

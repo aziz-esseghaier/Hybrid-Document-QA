@@ -34,8 +34,9 @@ answer:
   revision: 0c351dd01ed87e9c1b53cbc748cba10e6187ff3b
   attn_implementation: sdpa_repeat_kv
   sdpa_backend: null          # any kernel: demo GPUs have FlashAttention (the T4 runs force the memory-efficient one)
-  pages: 5                  # pages given per question (to revisit once answers are judged)
+  pages: 5                    # pages given per question
   page_tokens: 1280
   max_text_chars: 4000
-  max_new_tokens: 512
+  max_new_tokens: 1024
   retries: 2
+  prompt: complete            # system prompt, a key of PROMPTS in src/doc_qa/answer/prompt.py
