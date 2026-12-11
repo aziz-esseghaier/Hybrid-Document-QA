@@ -1,4 +1,30 @@
 {
+  "5x1280-complete-max1024": {
+    "all": {
+      "questions": 116,
+      "accuracy": 0.8362,
+      "correct": 97,
+      "partially correct": 8,
+      "incorrect": 11,
+      "unjudged": 0
+    },
+    "en": {
+      "questions": 58,
+      "accuracy": 0.8448,
+      "correct": 49,
+      "partially correct": 4,
+      "incorrect": 5,
+      "unjudged": 0
+    },
+    "fr": {
+      "questions": 58,
+      "accuracy": 0.8276,
+      "correct": 48,
+      "partially correct": 4,
+      "incorrect": 6,
+      "unjudged": 0
+    }
+  },
   "5x1280-complete": {
     "all": {
       "questions": 116,

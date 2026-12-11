@@ -3,6 +3,54 @@
   "skipped_without_reference_answer": 0,
   "sample": null,
   "settings": {
+    "5x1280-complete-max1024": {
+      "answers": {
+        "all": {
+          "questions": 52,
+          "relevant_page_given": 0.9808,
+          "found": 0.8846,
+          "not_found": 0.0962,
+          "failed": 0.0192,
+          "not_found_when_no_relevant_page": 0.0,
+          "citation_precision": 0.7522,
+          "retried": 0.0769,
+          "seconds_per_question": 44.5004,
+          "judged": 0,
+          "accuracy": null
+        },
+        "en": {
+          "questions": 52,
+          "relevant_page_given": 0.9808,
+          "found": 0.8846,
+          "not_found": 0.0962,
+          "failed": 0.0192,
+          "not_found_when_no_relevant_page": 0.0,
+          "citation_precision": 0.7522,
+          "retried": 0.0769,
+          "seconds_per_question": 44.5004,
+          "judged": 0,
+          "accuracy": null
+        }
+      },
+      "prompt_tokens": {
+        "min": 7581,
+        "mean": 9024.5,
+        "max": 11576
+      },
+      "seconds_per_question": {
+        "min": 15.46,
+        "mean": 44.5,
+        "max": 613.37
+      },
+      "new_tokens": {
+        "min": 19,
+        "mean": 171.8,
+        "max": 3072
+      },
+      "replies_with_nan_or_inf": 0,
+      "replies_cut_off": 3,
+      "out_of_memory": 0
+    },
     "5x1280-complete": {
       "answers": {
         "all": {

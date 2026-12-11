@@ -51,6 +51,32 @@
       "unjudged": 0
     }
   },
+  "5x1280-complete-max1024": {
+    "all": {
+      "questions": 114,
+      "accuracy": 0.7193,
+      "correct": 82,
+      "partially correct": 7,
+      "incorrect": 25,
+      "unjudged": 0
+    },
+    "fr": {
+      "questions": 57,
+      "accuracy": 0.7368,
+      "correct": 42,
+      "partially correct": 3,
+      "incorrect": 12,
+      "unjudged": 0
+    },
+    "en": {
+      "questions": 57,
+      "accuracy": 0.7018,
+      "correct": 40,
+      "partially correct": 4,
+      "incorrect": 13,
+      "unjudged": 0
+    }
+  },
   "5x1280-complete": {
     "all": {
       "questions": 114,

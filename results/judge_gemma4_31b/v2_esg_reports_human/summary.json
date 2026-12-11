@@ -1,4 +1,22 @@
 {
+  "5x1280-complete-max1024": {
+    "all": {
+      "questions": 52,
+      "accuracy": 0.6731,
+      "correct": 35,
+      "partially correct": 3,
+      "incorrect": 14,
+      "unjudged": 0
+    },
+    "en": {
+      "questions": 52,
+      "accuracy": 0.6731,
+      "correct": 35,
+      "partially correct": 3,
+      "incorrect": 14,
+      "unjudged": 0
+    }
+  },
   "5x1280-complete": {
     "all": {
       "questions": 52,

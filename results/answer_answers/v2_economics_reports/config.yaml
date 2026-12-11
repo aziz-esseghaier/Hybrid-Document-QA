@@ -18,5 +18,5 @@ pages:
 page_tokens:
 - 1280
 prompts:
-- short
-baseline: 5x1280
+- complete
+baseline: 5x1280-max1024

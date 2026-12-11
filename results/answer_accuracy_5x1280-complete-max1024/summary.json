@@ -1,0 +1,164 @@
+{
+  "role": "dev",
+  "judge": "gemma4_31b",
+  "setting": "5x1280-complete-max1024",
+  "datasets": [
+    "v1_shiftproject",
+    "v2_biomedical_lectures",
+    "v2_economics_reports",
+    "v2_esg_reports",
+    "v2_esg_reports_human"
+  ],
+  "questions": 702,
+  "groups": {
+    "v1_shiftproject/fr": {
+      "questions": 100,
+      "accuracy": {
+        "mean": 0.8,
+        "low": 0.72,
+        "high": 0.8702
+      },
+      "correct_or_partial": 0.86,
+      "relevant_page_given": 0.92,
+      "accuracy_when_relevant_given": 0.8478,
+      "accuracy_when_none_given": 0.25
+    },
+    "v2_biomedical_lectures/en": {
+      "questions": 160,
+      "accuracy": {
+        "mean": 0.8187,
+        "low": 0.7564,
+        "high": 0.8773
+      },
+      "correct_or_partial": 0.9,
+      "relevant_page_given": 0.9187,
+      "accuracy_when_relevant_given": 0.8503,
+      "accuracy_when_none_given": 0.4615
+    },
+    "v2_biomedical_lectures/fr": {
+      "questions": 160,
+      "accuracy": {
+        "mean": 0.8063,
+        "low": 0.7419,
+        "high": 0.8659
+      },
+      "correct_or_partial": 0.8812,
+      "relevant_page_given": 0.9062,
+      "accuracy_when_relevant_given": 0.869,
+      "accuracy_when_none_given": 0.2
+    },
+    "v2_economics_reports/en": {
+      "questions": 58,
+      "accuracy": {
+        "mean": 0.8448,
+        "low": 0.7414,
+        "high": 0.931
+      },
+      "correct_or_partial": 0.9138,
+      "relevant_page_given": 0.9483,
+      "accuracy_when_relevant_given": 0.8545,
+      "accuracy_when_none_given": 0.6667
+    },
+    "v2_economics_reports/fr": {
+      "questions": 58,
+      "accuracy": {
+        "mean": 0.8276,
+        "low": 0.7241,
+        "high": 0.9194
+      },
+      "correct_or_partial": 0.8966,
+      "relevant_page_given": 0.9138,
+      "accuracy_when_relevant_given": 0.8491,
+      "accuracy_when_none_given": 0.6
+    },
+    "v2_esg_reports/en": {
+      "questions": 57,
+      "accuracy": {
+        "mean": 0.7018,
+        "low": 0.5862,
+        "high": 0.8214
+      },
+      "correct_or_partial": 0.7719,
+      "relevant_page_given": 0.8596,
+      "accuracy_when_relevant_given": 0.7755,
+      "accuracy_when_none_given": 0.25
+    },
+    "v2_esg_reports/fr": {
+      "questions": 57,
+      "accuracy": {
+        "mean": 0.7368,
+        "low": 0.6207,
+        "high": 0.8421
+      },
+      "correct_or_partial": 0.7895,
+      "relevant_page_given": 0.8772,
+      "accuracy_when_relevant_given": 0.82,
+      "accuracy_when_none_given": 0.1429
+    },
+    "v2_esg_reports_human/en": {
+      "questions": 52,
+      "accuracy": {
+        "mean": 0.6731,
+        "low": 0.5385,
+        "high": 0.8039
+      },
+      "correct_or_partial": 0.7308,
+      "relevant_page_given": 0.9808,
+      "accuracy_when_relevant_given": 0.6863,
+      "accuracy_when_none_given": 0.0
+    }
+  },
+  "macro": {
+    "all": {
+      "mean": 0.7761,
+      "low": 0.7335,
+      "high": 0.8167
+    },
+    "en": {
+      "mean": 0.7596,
+      "low": 0.7066,
+      "high": 0.8107
+    },
+    "fr": {
+      "mean": 0.7927,
+      "low": 0.746,
+      "high": 0.8366
+    }
+  },
+  "micro_accuracy": 0.7892,
+  "versus_baseline": {
+    "baseline": "5x1280-max1024",
+    "questions": 702,
+    "better": 72,
+    "worse": 28,
+    "accuracy": 0.7761,
+    "baseline_accuracy": 0.7086,
+    "difference": {
+      "all": {
+        "mean": 0.0676,
+        "low": 0.031,
+        "high": 0.1047
+      },
+      "en": {
+        "mean": 0.0593,
+        "low": 0.0109,
+        "high": 0.1095
+      },
+      "fr": {
+        "mean": 0.0758,
+        "low": 0.0269,
+        "high": 0.1245
+      }
+    },
+    "groups": {
+      "v1_shiftproject/fr": 0.06,
+      "v2_biomedical_lectures/en": 0.0563,
+      "v2_biomedical_lectures/fr": 0.05,
+      "v2_economics_reports/en": 0.069,
+      "v2_economics_reports/fr": -0.0172,
+      "v2_esg_reports/en": 0.0351,
+      "v2_esg_reports/fr": 0.2105,
+      "v2_esg_reports_human/en": 0.0769
+    }
+  }
+}
