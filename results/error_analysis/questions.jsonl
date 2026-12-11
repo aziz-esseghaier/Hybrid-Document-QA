@@ -1,15 +1,15 @@
-{"query_id": "v1_shiftproject/q0", "group": "v1_shiftproject/fr", "language": "fr", "label": "incorrect", "cause": "misread", "visual_rank": 1, "fused_rank": 2, "relevant_pages": 1, "coverage": 1.0}
+{"query_id": "v1_shiftproject/q0", "group": "v1_shiftproject/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 2, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v1_shiftproject/q1", "group": "v1_shiftproject/fr", "language": "fr", "label": "incorrect", "cause": "ranking miss", "visual_rank": 3, "fused_rank": 6, "relevant_pages": 1, "coverage": 0.0}
-{"query_id": "v1_shiftproject/q10", "group": "v1_shiftproject/fr", "language": "fr", "label": "partially correct", "cause": "misread", "visual_rank": 6, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
+{"query_id": "v1_shiftproject/q10", "group": "v1_shiftproject/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 6, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v1_shiftproject/q11", "group": "v1_shiftproject/fr", "language": "fr", "label": "incorrect", "cause": "ranking miss", "visual_rank": 2, "fused_rank": 8, "relevant_pages": 1, "coverage": 0.0}
 {"query_id": "v1_shiftproject/q12", "group": "v1_shiftproject/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v1_shiftproject/q13", "group": "v1_shiftproject/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 3, "fused_rank": 2, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v1_shiftproject/q14", "group": "v1_shiftproject/fr", "language": "fr", "label": "incorrect", "cause": "misread", "visual_rank": 2, "fused_rank": 2, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v1_shiftproject/q15", "group": "v1_shiftproject/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
-{"query_id": "v1_shiftproject/q16", "group": "v1_shiftproject/fr", "language": "fr", "label": "incorrect", "cause": "misread", "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
-{"query_id": "v1_shiftproject/q17", "group": "v1_shiftproject/fr", "language": "fr", "label": "incorrect", "cause": "wrong page", "visual_rank": 1, "fused_rank": 4, "relevant_pages": 1, "coverage": 1.0}
+{"query_id": "v1_shiftproject/q16", "group": "v1_shiftproject/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
+{"query_id": "v1_shiftproject/q17", "group": "v1_shiftproject/fr", "language": "fr", "label": "incorrect", "cause": "misread", "visual_rank": 1, "fused_rank": 4, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v1_shiftproject/q18", "group": "v1_shiftproject/fr", "language": "fr", "label": "partially correct", "cause": "misread", "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
-{"query_id": "v1_shiftproject/q19", "group": "v1_shiftproject/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 3, "fused_rank": 3, "relevant_pages": 1, "coverage": 1.0}
+{"query_id": "v1_shiftproject/q19", "group": "v1_shiftproject/fr", "language": "fr", "label": "partially correct", "cause": "misread", "visual_rank": 3, "fused_rank": 3, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v1_shiftproject/q2", "group": "v1_shiftproject/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v1_shiftproject/q20", "group": "v1_shiftproject/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 20, "fused_rank": 9, "relevant_pages": 1, "coverage": 0.0}
 {"query_id": "v1_shiftproject/q21", "group": "v1_shiftproject/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
@@ -24,7 +24,7 @@
 {"query_id": "v1_shiftproject/q3", "group": "v1_shiftproject/fr", "language": "fr", "label": "incorrect", "cause": "wrong page", "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v1_shiftproject/q30", "group": "v1_shiftproject/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 3, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v1_shiftproject/q31", "group": "v1_shiftproject/fr", "language": "fr", "label": "incorrect", "cause": "misread", "visual_rank": 3, "fused_rank": 2, "relevant_pages": 1, "coverage": 1.0}
-{"query_id": "v1_shiftproject/q32", "group": "v1_shiftproject/fr", "language": "fr", "label": "partially correct", "cause": "misread", "visual_rank": 2, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
+{"query_id": "v1_shiftproject/q32", "group": "v1_shiftproject/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 2, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v1_shiftproject/q33", "group": "v1_shiftproject/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v1_shiftproject/q34", "group": "v1_shiftproject/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v1_shiftproject/q35", "group": "v1_shiftproject/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
@@ -32,22 +32,22 @@
 {"query_id": "v1_shiftproject/q37", "group": "v1_shiftproject/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v1_shiftproject/q38", "group": "v1_shiftproject/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v1_shiftproject/q39", "group": "v1_shiftproject/fr", "language": "fr", "label": "incorrect", "cause": "ranking miss", "visual_rank": 14, "fused_rank": 6, "relevant_pages": 1, "coverage": 0.0}
-{"query_id": "v1_shiftproject/q4", "group": "v1_shiftproject/fr", "language": "fr", "label": "incorrect", "cause": "ranking miss", "visual_rank": 1, "fused_rank": 8, "relevant_pages": 1, "coverage": 0.0}
+{"query_id": "v1_shiftproject/q4", "group": "v1_shiftproject/fr", "language": "fr", "label": "partially correct", "cause": "ranking miss", "visual_rank": 1, "fused_rank": 8, "relevant_pages": 1, "coverage": 0.0}
 {"query_id": "v1_shiftproject/q40", "group": "v1_shiftproject/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
-{"query_id": "v1_shiftproject/q41", "group": "v1_shiftproject/fr", "language": "fr", "label": "incorrect", "cause": "misread", "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
+{"query_id": "v1_shiftproject/q41", "group": "v1_shiftproject/fr", "language": "fr", "label": "partially correct", "cause": "misread", "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v1_shiftproject/q42", "group": "v1_shiftproject/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v1_shiftproject/q43", "group": "v1_shiftproject/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 2, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v1_shiftproject/q44", "group": "v1_shiftproject/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v1_shiftproject/q45", "group": "v1_shiftproject/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
-{"query_id": "v1_shiftproject/q46", "group": "v1_shiftproject/fr", "language": "fr", "label": "partially correct", "cause": "misread", "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
+{"query_id": "v1_shiftproject/q46", "group": "v1_shiftproject/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v1_shiftproject/q47", "group": "v1_shiftproject/fr", "language": "fr", "label": "incorrect", "cause": "misread", "visual_rank": 1, "fused_rank": 2, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v1_shiftproject/q48", "group": "v1_shiftproject/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v1_shiftproject/q49", "group": "v1_shiftproject/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v1_shiftproject/q5", "group": "v1_shiftproject/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v1_shiftproject/q50", "group": "v1_shiftproject/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 4, "fused_rank": 2, "relevant_pages": 1, "coverage": 1.0}
-{"query_id": "v1_shiftproject/q51", "group": "v1_shiftproject/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
+{"query_id": "v1_shiftproject/q51", "group": "v1_shiftproject/fr", "language": "fr", "label": "partially correct", "cause": "misread", "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v1_shiftproject/q52", "group": "v1_shiftproject/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
-{"query_id": "v1_shiftproject/q53", "group": "v1_shiftproject/fr", "language": "fr", "label": "partially correct", "cause": "misread", "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
+{"query_id": "v1_shiftproject/q53", "group": "v1_shiftproject/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v1_shiftproject/q54", "group": "v1_shiftproject/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v1_shiftproject/q55", "group": "v1_shiftproject/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v1_shiftproject/q56", "group": "v1_shiftproject/fr", "language": "fr", "label": "incorrect", "cause": "wrong page", "visual_rank": 2, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
@@ -59,7 +59,7 @@
 {"query_id": "v1_shiftproject/q61", "group": "v1_shiftproject/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v1_shiftproject/q62", "group": "v1_shiftproject/fr", "language": "fr", "label": "incorrect", "cause": "ranking miss", "visual_rank": 1, "fused_rank": 10, "relevant_pages": 1, "coverage": 0.0}
 {"query_id": "v1_shiftproject/q63", "group": "v1_shiftproject/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
-{"query_id": "v1_shiftproject/q64", "group": "v1_shiftproject/fr", "language": "fr", "label": "partially correct", "cause": "visual miss", "visual_rank": 60, "fused_rank": 60, "relevant_pages": 1, "coverage": 0.0}
+{"query_id": "v1_shiftproject/q64", "group": "v1_shiftproject/fr", "language": "fr", "label": "incorrect", "cause": "visual miss", "visual_rank": 60, "fused_rank": 60, "relevant_pages": 1, "coverage": 0.0}
 {"query_id": "v1_shiftproject/q65", "group": "v1_shiftproject/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v1_shiftproject/q66", "group": "v1_shiftproject/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v1_shiftproject/q67", "group": "v1_shiftproject/fr", "language": "fr", "label": "incorrect", "cause": "misread", "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
@@ -80,12 +80,12 @@
 {"query_id": "v1_shiftproject/q80", "group": "v1_shiftproject/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v1_shiftproject/q81", "group": "v1_shiftproject/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v1_shiftproject/q82", "group": "v1_shiftproject/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
-{"query_id": "v1_shiftproject/q83", "group": "v1_shiftproject/fr", "language": "fr", "label": "incorrect", "cause": "misread", "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
+{"query_id": "v1_shiftproject/q83", "group": "v1_shiftproject/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v1_shiftproject/q84", "group": "v1_shiftproject/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v1_shiftproject/q85", "group": "v1_shiftproject/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v1_shiftproject/q86", "group": "v1_shiftproject/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v1_shiftproject/q87", "group": "v1_shiftproject/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 4, "fused_rank": 3, "relevant_pages": 1, "coverage": 1.0}
-{"query_id": "v1_shiftproject/q88", "group": "v1_shiftproject/fr", "language": "fr", "label": "partially correct", "cause": "ranking miss", "visual_rank": 9, "fused_rank": 6, "relevant_pages": 1, "coverage": 0.0}
+{"query_id": "v1_shiftproject/q88", "group": "v1_shiftproject/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 9, "fused_rank": 6, "relevant_pages": 1, "coverage": 0.0}
 {"query_id": "v1_shiftproject/q89", "group": "v1_shiftproject/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 3, "fused_rank": 2, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v1_shiftproject/q9", "group": "v1_shiftproject/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 2, "fused_rank": 2, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v1_shiftproject/q90", "group": "v1_shiftproject/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
@@ -115,14 +115,14 @@
 {"query_id": "v2_biomedical_lectures/110", "group": "v2_biomedical_lectures/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 2, "fused_rank": 2, "relevant_pages": 4, "coverage": 0.5}
 {"query_id": "v2_biomedical_lectures/111", "group": "v2_biomedical_lectures/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v2_biomedical_lectures/112", "group": "v2_biomedical_lectures/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 3, "coverage": 0.6667}
-{"query_id": "v2_biomedical_lectures/113", "group": "v2_biomedical_lectures/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 5, "fused_rank": 3, "relevant_pages": 11, "coverage": 0.4}
+{"query_id": "v2_biomedical_lectures/113", "group": "v2_biomedical_lectures/en", "language": "en", "label": "partially correct", "cause": "misread", "visual_rank": 5, "fused_rank": 3, "relevant_pages": 11, "coverage": 0.4}
 {"query_id": "v2_biomedical_lectures/114", "group": "v2_biomedical_lectures/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 4, "fused_rank": 5, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v2_biomedical_lectures/115", "group": "v2_biomedical_lectures/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 3, "fused_rank": 1, "relevant_pages": 15, "coverage": 0.4}
 {"query_id": "v2_biomedical_lectures/116", "group": "v2_biomedical_lectures/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 3, "coverage": 0.6667}
 {"query_id": "v2_biomedical_lectures/117", "group": "v2_biomedical_lectures/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 7, "coverage": 0.8}
 {"query_id": "v2_biomedical_lectures/118", "group": "v2_biomedical_lectures/en", "language": "en", "label": "partially correct", "cause": "misread", "visual_rank": 5, "fused_rank": 2, "relevant_pages": 11, "coverage": 0.2}
 {"query_id": "v2_biomedical_lectures/119", "group": "v2_biomedical_lectures/en", "language": "en", "label": "incorrect", "cause": "ranking miss", "visual_rank": 14, "fused_rank": 9, "relevant_pages": 29, "coverage": 0.0}
-{"query_id": "v2_biomedical_lectures/12", "group": "v2_biomedical_lectures/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
+{"query_id": "v2_biomedical_lectures/12", "group": "v2_biomedical_lectures/en", "language": "en", "label": "incorrect", "cause": "said not found", "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v2_biomedical_lectures/120", "group": "v2_biomedical_lectures/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 8, "coverage": 0.6}
 {"query_id": "v2_biomedical_lectures/121", "group": "v2_biomedical_lectures/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v2_biomedical_lectures/122", "group": "v2_biomedical_lectures/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 6, "coverage": 0.8}
@@ -130,31 +130,31 @@
 {"query_id": "v2_biomedical_lectures/124", "group": "v2_biomedical_lectures/en", "language": "en", "label": "incorrect", "cause": "misread", "visual_rank": 1, "fused_rank": 3, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v2_biomedical_lectures/125", "group": "v2_biomedical_lectures/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v2_biomedical_lectures/126", "group": "v2_biomedical_lectures/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
-{"query_id": "v2_biomedical_lectures/127", "group": "v2_biomedical_lectures/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 4, "relevant_pages": 1, "coverage": 1.0}
+{"query_id": "v2_biomedical_lectures/127", "group": "v2_biomedical_lectures/en", "language": "en", "label": "incorrect", "cause": "wrong page", "visual_rank": 1, "fused_rank": 4, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v2_biomedical_lectures/128", "group": "v2_biomedical_lectures/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v2_biomedical_lectures/129", "group": "v2_biomedical_lectures/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v2_biomedical_lectures/13", "group": "v2_biomedical_lectures/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v2_biomedical_lectures/130", "group": "v2_biomedical_lectures/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
-{"query_id": "v2_biomedical_lectures/131", "group": "v2_biomedical_lectures/en", "language": "en", "label": "incorrect", "cause": "misread", "visual_rank": 2, "fused_rank": 3, "relevant_pages": 2, "coverage": 0.5}
+{"query_id": "v2_biomedical_lectures/131", "group": "v2_biomedical_lectures/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 2, "fused_rank": 3, "relevant_pages": 2, "coverage": 0.5}
 {"query_id": "v2_biomedical_lectures/132", "group": "v2_biomedical_lectures/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 2, "coverage": 0.5}
 {"query_id": "v2_biomedical_lectures/133", "group": "v2_biomedical_lectures/en", "language": "en", "label": "incorrect", "cause": "misread", "visual_rank": 5, "fused_rank": 4, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v2_biomedical_lectures/134", "group": "v2_biomedical_lectures/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 17, "coverage": 0.2}
-{"query_id": "v2_biomedical_lectures/135", "group": "v2_biomedical_lectures/en", "language": "en", "label": "incorrect", "cause": "wrong page", "visual_rank": 1, "fused_rank": 1, "relevant_pages": 4, "coverage": 0.75}
+{"query_id": "v2_biomedical_lectures/135", "group": "v2_biomedical_lectures/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 4, "coverage": 0.75}
 {"query_id": "v2_biomedical_lectures/136", "group": "v2_biomedical_lectures/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v2_biomedical_lectures/137", "group": "v2_biomedical_lectures/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 2, "coverage": 0.5}
 {"query_id": "v2_biomedical_lectures/138", "group": "v2_biomedical_lectures/en", "language": "en", "label": "incorrect", "cause": "said not found", "visual_rank": 1, "fused_rank": 1, "relevant_pages": 2, "coverage": 1.0}
-{"query_id": "v2_biomedical_lectures/139", "group": "v2_biomedical_lectures/en", "language": "en", "label": "partially correct", "cause": "wrong page", "visual_rank": 1, "fused_rank": 1, "relevant_pages": 2, "coverage": 0.5}
+{"query_id": "v2_biomedical_lectures/139", "group": "v2_biomedical_lectures/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 2, "coverage": 0.5}
 {"query_id": "v2_biomedical_lectures/14", "group": "v2_biomedical_lectures/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v2_biomedical_lectures/140", "group": "v2_biomedical_lectures/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 3, "coverage": 1.0}
 {"query_id": "v2_biomedical_lectures/141", "group": "v2_biomedical_lectures/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 3, "coverage": 0.6667}
 {"query_id": "v2_biomedical_lectures/142", "group": "v2_biomedical_lectures/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 2, "coverage": 0.5}
 {"query_id": "v2_biomedical_lectures/143", "group": "v2_biomedical_lectures/en", "language": "en", "label": "partially correct", "cause": "misread", "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
-{"query_id": "v2_biomedical_lectures/144", "group": "v2_biomedical_lectures/en", "language": "en", "label": "incorrect", "cause": "misread", "visual_rank": 5, "fused_rank": 2, "relevant_pages": 1, "coverage": 1.0}
+{"query_id": "v2_biomedical_lectures/144", "group": "v2_biomedical_lectures/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 5, "fused_rank": 2, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v2_biomedical_lectures/145", "group": "v2_biomedical_lectures/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v2_biomedical_lectures/146", "group": "v2_biomedical_lectures/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 2, "fused_rank": 1, "relevant_pages": 5, "coverage": 0.8}
 {"query_id": "v2_biomedical_lectures/147", "group": "v2_biomedical_lectures/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 2, "coverage": 1.0}
 {"query_id": "v2_biomedical_lectures/148", "group": "v2_biomedical_lectures/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 2, "coverage": 0.5}
-{"query_id": "v2_biomedical_lectures/149", "group": "v2_biomedical_lectures/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 2, "fused_rank": 2, "relevant_pages": 2, "coverage": 0.5}
+{"query_id": "v2_biomedical_lectures/149", "group": "v2_biomedical_lectures/en", "language": "en", "label": "partially correct", "cause": "misread", "visual_rank": 2, "fused_rank": 2, "relevant_pages": 2, "coverage": 0.5}
 {"query_id": "v2_biomedical_lectures/15", "group": "v2_biomedical_lectures/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v2_biomedical_lectures/150", "group": "v2_biomedical_lectures/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 4, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v2_biomedical_lectures/151", "group": "v2_biomedical_lectures/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 2, "fused_rank": 2, "relevant_pages": 5, "coverage": 0.4}
@@ -164,7 +164,7 @@
 {"query_id": "v2_biomedical_lectures/155", "group": "v2_biomedical_lectures/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 2, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v2_biomedical_lectures/156", "group": "v2_biomedical_lectures/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 3, "coverage": 0.6667}
 {"query_id": "v2_biomedical_lectures/157", "group": "v2_biomedical_lectures/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
-{"query_id": "v2_biomedical_lectures/158", "group": "v2_biomedical_lectures/en", "language": "en", "label": "incorrect", "cause": "wrong page", "visual_rank": 3, "fused_rank": 2, "relevant_pages": 1, "coverage": 1.0}
+{"query_id": "v2_biomedical_lectures/158", "group": "v2_biomedical_lectures/en", "language": "en", "label": "incorrect", "cause": "said not found", "visual_rank": 3, "fused_rank": 2, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v2_biomedical_lectures/159", "group": "v2_biomedical_lectures/en", "language": "en", "label": "incorrect", "cause": "wrong page", "visual_rank": 3, "fused_rank": 3, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v2_biomedical_lectures/16", "group": "v2_biomedical_lectures/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v2_biomedical_lectures/160", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 3, "fused_rank": 3, "relevant_pages": 4, "coverage": 0.25}
@@ -175,7 +175,7 @@
 {"query_id": "v2_biomedical_lectures/165", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 2, "coverage": 0.5}
 {"query_id": "v2_biomedical_lectures/166", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 2, "fused_rank": 5, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v2_biomedical_lectures/167", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 6, "coverage": 0.4}
-{"query_id": "v2_biomedical_lectures/168", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "partially correct", "cause": "misread", "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
+{"query_id": "v2_biomedical_lectures/168", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "incorrect", "cause": "misread", "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v2_biomedical_lectures/169", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 4, "coverage": 0.75}
 {"query_id": "v2_biomedical_lectures/17", "group": "v2_biomedical_lectures/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v2_biomedical_lectures/170", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 2, "coverage": 1.0}
@@ -192,11 +192,11 @@
 {"query_id": "v2_biomedical_lectures/180", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v2_biomedical_lectures/181", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "incorrect", "cause": "wrong page", "visual_rank": 2, "fused_rank": 4, "relevant_pages": 2, "coverage": 0.5}
 {"query_id": "v2_biomedical_lectures/182", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 7, "fused_rank": 5, "relevant_pages": 10, "coverage": 0.2}
-{"query_id": "v2_biomedical_lectures/183", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "partially correct", "cause": "misread", "visual_rank": 5, "fused_rank": 3, "relevant_pages": 2, "coverage": 0.5}
+{"query_id": "v2_biomedical_lectures/183", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 5, "fused_rank": 3, "relevant_pages": 2, "coverage": 0.5}
 {"query_id": "v2_biomedical_lectures/184", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "partially correct", "cause": "wrong page", "visual_rank": 5, "fused_rank": 2, "relevant_pages": 3, "coverage": 0.3333}
 {"query_id": "v2_biomedical_lectures/185", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 3, "relevant_pages": 11, "coverage": 0.6}
 {"query_id": "v2_biomedical_lectures/186", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 2, "relevant_pages": 5, "coverage": 0.6}
-{"query_id": "v2_biomedical_lectures/187", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "incorrect", "cause": "ranking miss", "visual_rank": 12, "fused_rank": 13, "relevant_pages": 3, "coverage": 0.0}
+{"query_id": "v2_biomedical_lectures/187", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "partially correct", "cause": "ranking miss", "visual_rank": 12, "fused_rank": 13, "relevant_pages": 3, "coverage": 0.0}
 {"query_id": "v2_biomedical_lectures/188", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "incorrect", "cause": "visual miss", "visual_rank": null, "fused_rank": null, "relevant_pages": 1, "coverage": 0.0}
 {"query_id": "v2_biomedical_lectures/189", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 2, "coverage": 1.0}
 {"query_id": "v2_biomedical_lectures/19", "group": "v2_biomedical_lectures/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 7, "coverage": 0.6}
@@ -204,9 +204,9 @@
 {"query_id": "v2_biomedical_lectures/191", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "incorrect", "cause": "ranking miss", "visual_rank": 8, "fused_rank": 7, "relevant_pages": 1, "coverage": 0.0}
 {"query_id": "v2_biomedical_lectures/192", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v2_biomedical_lectures/193", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 2, "coverage": 1.0}
-{"query_id": "v2_biomedical_lectures/194", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 12, "fused_rank": 15, "relevant_pages": 1, "coverage": 0.0}
-{"query_id": "v2_biomedical_lectures/195", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "partially correct", "cause": "ranking miss", "visual_rank": 5, "fused_rank": 10, "relevant_pages": 7, "coverage": 0.0}
-{"query_id": "v2_biomedical_lectures/196", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "incorrect", "cause": "misread", "visual_rank": 4, "fused_rank": 3, "relevant_pages": 4, "coverage": 0.5}
+{"query_id": "v2_biomedical_lectures/194", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "incorrect", "cause": "ranking miss", "visual_rank": 12, "fused_rank": 15, "relevant_pages": 1, "coverage": 0.0}
+{"query_id": "v2_biomedical_lectures/195", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 5, "fused_rank": 10, "relevant_pages": 7, "coverage": 0.0}
+{"query_id": "v2_biomedical_lectures/196", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 4, "fused_rank": 3, "relevant_pages": 4, "coverage": 0.5}
 {"query_id": "v2_biomedical_lectures/197", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 7, "fused_rank": 2, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v2_biomedical_lectures/198", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v2_biomedical_lectures/199", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 2, "coverage": 1.0}
@@ -219,9 +219,9 @@
 {"query_id": "v2_biomedical_lectures/204", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "incorrect", "cause": "misread", "visual_rank": 1, "fused_rank": 1, "relevant_pages": 2, "coverage": 1.0}
 {"query_id": "v2_biomedical_lectures/205", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 4, "coverage": 0.5}
 {"query_id": "v2_biomedical_lectures/206", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
-{"query_id": "v2_biomedical_lectures/207", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "partially correct", "cause": "misread", "visual_rank": 7, "fused_rank": 5, "relevant_pages": 4, "coverage": 0.25}
+{"query_id": "v2_biomedical_lectures/207", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 7, "fused_rank": 5, "relevant_pages": 4, "coverage": 0.25}
 {"query_id": "v2_biomedical_lectures/208", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 6, "fused_rank": 2, "relevant_pages": 2, "coverage": 0.5}
-{"query_id": "v2_biomedical_lectures/209", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "incorrect", "cause": "misread", "visual_rank": 3, "fused_rank": 4, "relevant_pages": 2, "coverage": 0.5}
+{"query_id": "v2_biomedical_lectures/209", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "incorrect", "cause": "wrong page", "visual_rank": 3, "fused_rank": 4, "relevant_pages": 2, "coverage": 0.5}
 {"query_id": "v2_biomedical_lectures/21", "group": "v2_biomedical_lectures/en", "language": "en", "label": "incorrect", "cause": "wrong page", "visual_rank": 2, "fused_rank": 2, "relevant_pages": 2, "coverage": 0.5}
 {"query_id": "v2_biomedical_lectures/210", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "incorrect", "cause": "ranking miss", "visual_rank": 6, "fused_rank": 6, "relevant_pages": 2, "coverage": 0.0}
 {"query_id": "v2_biomedical_lectures/211", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 2, "coverage": 1.0}
@@ -230,9 +230,9 @@
 {"query_id": "v2_biomedical_lectures/214", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 3, "coverage": 0.3333}
 {"query_id": "v2_biomedical_lectures/215", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 2, "coverage": 1.0}
 {"query_id": "v2_biomedical_lectures/216", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 4, "coverage": 1.0}
-{"query_id": "v2_biomedical_lectures/217", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "incorrect", "cause": "said not found", "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
-{"query_id": "v2_biomedical_lectures/218", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 3, "fused_rank": 5, "relevant_pages": 2, "coverage": 0.5}
-{"query_id": "v2_biomedical_lectures/219", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "partially correct", "cause": "misread", "visual_rank": 1, "fused_rank": 1, "relevant_pages": 20, "coverage": 0.4}
+{"query_id": "v2_biomedical_lectures/217", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "partially correct", "cause": "misread", "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
+{"query_id": "v2_biomedical_lectures/218", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "partially correct", "cause": "misread", "visual_rank": 3, "fused_rank": 5, "relevant_pages": 2, "coverage": 0.5}
+{"query_id": "v2_biomedical_lectures/219", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 20, "coverage": 0.4}
 {"query_id": "v2_biomedical_lectures/22", "group": "v2_biomedical_lectures/en", "language": "en", "label": "partially correct", "cause": "misread", "visual_rank": 2, "fused_rank": 1, "relevant_pages": 10, "coverage": 0.4}
 {"query_id": "v2_biomedical_lectures/220", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 2, "fused_rank": 2, "relevant_pages": 8, "coverage": 0.6}
 {"query_id": "v2_biomedical_lectures/221", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 3, "fused_rank": 3, "relevant_pages": 3, "coverage": 0.3333}
@@ -254,7 +254,7 @@
 {"query_id": "v2_biomedical_lectures/236", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 10, "coverage": 1.0}
 {"query_id": "v2_biomedical_lectures/237", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 8, "fused_rank": 5, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v2_biomedical_lectures/238", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 4, "coverage": 0.75}
-{"query_id": "v2_biomedical_lectures/239", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "incorrect", "cause": "misread", "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
+{"query_id": "v2_biomedical_lectures/239", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v2_biomedical_lectures/24", "group": "v2_biomedical_lectures/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 9, "fused_rank": 4, "relevant_pages": 3, "coverage": 0.3333}
 {"query_id": "v2_biomedical_lectures/240", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 3, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v2_biomedical_lectures/241", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 3, "fused_rank": 3, "relevant_pages": 6, "coverage": 0.4}
@@ -264,7 +264,7 @@
 {"query_id": "v2_biomedical_lectures/245", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 2, "relevant_pages": 2, "coverage": 1.0}
 {"query_id": "v2_biomedical_lectures/246", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 3, "coverage": 1.0}
 {"query_id": "v2_biomedical_lectures/247", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
-{"query_id": "v2_biomedical_lectures/248", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "incorrect", "cause": "ranking miss", "visual_rank": 9, "fused_rank": 6, "relevant_pages": 3, "coverage": 0.0}
+{"query_id": "v2_biomedical_lectures/248", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "incorrect", "cause": "failed reply", "visual_rank": 9, "fused_rank": 6, "relevant_pages": 3, "coverage": 0.0}
 {"query_id": "v2_biomedical_lectures/249", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v2_biomedical_lectures/25", "group": "v2_biomedical_lectures/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 2, "fused_rank": 2, "relevant_pages": 11, "coverage": 0.6}
 {"query_id": "v2_biomedical_lectures/250", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 2, "fused_rank": 2, "relevant_pages": 5, "coverage": 0.6}
@@ -277,7 +277,7 @@
 {"query_id": "v2_biomedical_lectures/257", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v2_biomedical_lectures/258", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 2, "fused_rank": 3, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v2_biomedical_lectures/259", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 4, "coverage": 0.5}
-{"query_id": "v2_biomedical_lectures/26", "group": "v2_biomedical_lectures/en", "language": "en", "label": "incorrect", "cause": "visual miss", "visual_rank": 24, "fused_rank": 24, "relevant_pages": 5, "coverage": 0.0}
+{"query_id": "v2_biomedical_lectures/26", "group": "v2_biomedical_lectures/en", "language": "en", "label": "partially correct", "cause": "visual miss", "visual_rank": 24, "fused_rank": 24, "relevant_pages": 5, "coverage": 0.0}
 {"query_id": "v2_biomedical_lectures/260", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": null, "fused_rank": null, "relevant_pages": 1, "coverage": 0.0}
 {"query_id": "v2_biomedical_lectures/261", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 3, "fused_rank": 2, "relevant_pages": 3, "coverage": 0.3333}
 {"query_id": "v2_biomedical_lectures/262", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 3, "coverage": 0.3333}
@@ -288,12 +288,12 @@
 {"query_id": "v2_biomedical_lectures/267", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 4, "fused_rank": 3, "relevant_pages": 4, "coverage": 0.5}
 {"query_id": "v2_biomedical_lectures/268", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v2_biomedical_lectures/269", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 2, "coverage": 0.5}
-{"query_id": "v2_biomedical_lectures/27", "group": "v2_biomedical_lectures/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 10, "fused_rank": 12, "relevant_pages": 3, "coverage": 0.0}
-{"query_id": "v2_biomedical_lectures/270", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "partially correct", "cause": "misread", "visual_rank": 2, "fused_rank": 2, "relevant_pages": 4, "coverage": 0.5}
+{"query_id": "v2_biomedical_lectures/27", "group": "v2_biomedical_lectures/en", "language": "en", "label": "partially correct", "cause": "ranking miss", "visual_rank": 10, "fused_rank": 12, "relevant_pages": 3, "coverage": 0.0}
+{"query_id": "v2_biomedical_lectures/270", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 2, "fused_rank": 2, "relevant_pages": 4, "coverage": 0.5}
 {"query_id": "v2_biomedical_lectures/271", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v2_biomedical_lectures/272", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 2, "fused_rank": 2, "relevant_pages": 3, "coverage": 0.6667}
 {"query_id": "v2_biomedical_lectures/273", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 5, "fused_rank": 3, "relevant_pages": 11, "coverage": 0.6}
-{"query_id": "v2_biomedical_lectures/274", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "incorrect", "cause": "ranking miss", "visual_rank": 3, "fused_rank": 6, "relevant_pages": 1, "coverage": 0.0}
+{"query_id": "v2_biomedical_lectures/274", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 3, "fused_rank": 6, "relevant_pages": 1, "coverage": 0.0}
 {"query_id": "v2_biomedical_lectures/275", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 15, "coverage": 0.6}
 {"query_id": "v2_biomedical_lectures/276", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 2, "fused_rank": 1, "relevant_pages": 3, "coverage": 0.6667}
 {"query_id": "v2_biomedical_lectures/277", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 7, "coverage": 0.6}
@@ -304,49 +304,49 @@
 {"query_id": "v2_biomedical_lectures/281", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 2, "fused_rank": 2, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v2_biomedical_lectures/282", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 6, "coverage": 0.8}
 {"query_id": "v2_biomedical_lectures/283", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 7, "coverage": 1.0}
-{"query_id": "v2_biomedical_lectures/284", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "incorrect", "cause": "wrong page", "visual_rank": 1, "fused_rank": 4, "relevant_pages": 1, "coverage": 1.0}
+{"query_id": "v2_biomedical_lectures/284", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "incorrect", "cause": "misread", "visual_rank": 1, "fused_rank": 4, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v2_biomedical_lectures/285", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v2_biomedical_lectures/286", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
-{"query_id": "v2_biomedical_lectures/287", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "incorrect", "cause": "wrong page", "visual_rank": 1, "fused_rank": 4, "relevant_pages": 1, "coverage": 1.0}
+{"query_id": "v2_biomedical_lectures/287", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "partially correct", "cause": "wrong page", "visual_rank": 1, "fused_rank": 4, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v2_biomedical_lectures/288", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v2_biomedical_lectures/289", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v2_biomedical_lectures/29", "group": "v2_biomedical_lectures/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 2, "coverage": 1.0}
 {"query_id": "v2_biomedical_lectures/290", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v2_biomedical_lectures/291", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 2, "fused_rank": 3, "relevant_pages": 2, "coverage": 0.5}
 {"query_id": "v2_biomedical_lectures/292", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 2, "coverage": 0.5}
-{"query_id": "v2_biomedical_lectures/293", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "incorrect", "cause": "misread", "visual_rank": 4, "fused_rank": 3, "relevant_pages": 1, "coverage": 1.0}
+{"query_id": "v2_biomedical_lectures/293", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "incorrect", "cause": "said not found", "visual_rank": 4, "fused_rank": 3, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v2_biomedical_lectures/294", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 5, "fused_rank": 1, "relevant_pages": 17, "coverage": 0.2}
-{"query_id": "v2_biomedical_lectures/295", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "incorrect", "cause": "wrong page", "visual_rank": 1, "fused_rank": 1, "relevant_pages": 4, "coverage": 0.5}
+{"query_id": "v2_biomedical_lectures/295", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "partially correct", "cause": "misread", "visual_rank": 1, "fused_rank": 1, "relevant_pages": 4, "coverage": 0.5}
 {"query_id": "v2_biomedical_lectures/296", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v2_biomedical_lectures/297", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 2, "coverage": 0.5}
-{"query_id": "v2_biomedical_lectures/298", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "incorrect", "cause": "misread", "visual_rank": 2, "fused_rank": 1, "relevant_pages": 2, "coverage": 1.0}
+{"query_id": "v2_biomedical_lectures/298", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "incorrect", "cause": "wrong page", "visual_rank": 2, "fused_rank": 1, "relevant_pages": 2, "coverage": 1.0}
 {"query_id": "v2_biomedical_lectures/299", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 2, "coverage": 0.5}
 {"query_id": "v2_biomedical_lectures/3", "group": "v2_biomedical_lectures/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 5, "fused_rank": 3, "relevant_pages": 2, "coverage": 1.0}
 {"query_id": "v2_biomedical_lectures/30", "group": "v2_biomedical_lectures/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
-{"query_id": "v2_biomedical_lectures/300", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 3, "coverage": 0.6667}
-{"query_id": "v2_biomedical_lectures/301", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "partially correct", "cause": "misread", "visual_rank": 1, "fused_rank": 1, "relevant_pages": 3, "coverage": 0.6667}
-{"query_id": "v2_biomedical_lectures/302", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "partially correct", "cause": "misread", "visual_rank": 2, "fused_rank": 1, "relevant_pages": 2, "coverage": 0.5}
+{"query_id": "v2_biomedical_lectures/300", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "partially correct", "cause": "misread", "visual_rank": 1, "fused_rank": 1, "relevant_pages": 3, "coverage": 0.6667}
+{"query_id": "v2_biomedical_lectures/301", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 3, "coverage": 0.6667}
+{"query_id": "v2_biomedical_lectures/302", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 2, "fused_rank": 1, "relevant_pages": 2, "coverage": 0.5}
 {"query_id": "v2_biomedical_lectures/303", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "partially correct", "cause": "misread", "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
-{"query_id": "v2_biomedical_lectures/304", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "incorrect", "cause": "misread", "visual_rank": 6, "fused_rank": 4, "relevant_pages": 1, "coverage": 1.0}
+{"query_id": "v2_biomedical_lectures/304", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 6, "fused_rank": 4, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v2_biomedical_lectures/305", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v2_biomedical_lectures/306", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 5, "coverage": 0.8}
 {"query_id": "v2_biomedical_lectures/307", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "partially correct", "cause": "misread", "visual_rank": 1, "fused_rank": 1, "relevant_pages": 2, "coverage": 1.0}
 {"query_id": "v2_biomedical_lectures/308", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 2, "coverage": 0.5}
 {"query_id": "v2_biomedical_lectures/309", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "incorrect", "cause": "ranking miss", "visual_rank": 11, "fused_rank": 8, "relevant_pages": 2, "coverage": 0.0}
-{"query_id": "v2_biomedical_lectures/31", "group": "v2_biomedical_lectures/en", "language": "en", "label": "incorrect", "cause": "wrong page", "visual_rank": 2, "fused_rank": 4, "relevant_pages": 1, "coverage": 1.0}
+{"query_id": "v2_biomedical_lectures/31", "group": "v2_biomedical_lectures/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 2, "fused_rank": 4, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v2_biomedical_lectures/310", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 10, "fused_rank": 4, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v2_biomedical_lectures/311", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 2, "fused_rank": 2, "relevant_pages": 5, "coverage": 0.4}
-{"query_id": "v2_biomedical_lectures/312", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "incorrect", "cause": "visual miss", "visual_rank": 39, "fused_rank": 39, "relevant_pages": 11, "coverage": 0.0}
+{"query_id": "v2_biomedical_lectures/312", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "partially correct", "cause": "visual miss", "visual_rank": 39, "fused_rank": 39, "relevant_pages": 11, "coverage": 0.0}
 {"query_id": "v2_biomedical_lectures/313", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "incorrect", "cause": "wrong page", "visual_rank": 2, "fused_rank": 1, "relevant_pages": 3, "coverage": 0.6667}
 {"query_id": "v2_biomedical_lectures/314", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 3, "coverage": 1.0}
 {"query_id": "v2_biomedical_lectures/315", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 3, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v2_biomedical_lectures/316", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 3, "coverage": 0.6667}
 {"query_id": "v2_biomedical_lectures/317", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v2_biomedical_lectures/318", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "incorrect", "cause": "visual miss", "visual_rank": null, "fused_rank": null, "relevant_pages": 1, "coverage": 0.0}
-{"query_id": "v2_biomedical_lectures/319", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "incorrect", "cause": "wrong page", "visual_rank": 2, "fused_rank": 2, "relevant_pages": 1, "coverage": 1.0}
+{"query_id": "v2_biomedical_lectures/319", "group": "v2_biomedical_lectures/fr", "language": "fr", "label": "incorrect", "cause": "misread", "visual_rank": 2, "fused_rank": 2, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v2_biomedical_lectures/32", "group": "v2_biomedical_lectures/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v2_biomedical_lectures/33", "group": "v2_biomedical_lectures/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 2, "coverage": 1.0}
-{"query_id": "v2_biomedical_lectures/34", "group": "v2_biomedical_lectures/en", "language": "en", "label": "incorrect", "cause": "ranking miss", "visual_rank": 11, "fused_rank": 12, "relevant_pages": 1, "coverage": 0.0}
+{"query_id": "v2_biomedical_lectures/34", "group": "v2_biomedical_lectures/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 11, "fused_rank": 12, "relevant_pages": 1, "coverage": 0.0}
 {"query_id": "v2_biomedical_lectures/35", "group": "v2_biomedical_lectures/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 8, "fused_rank": 16, "relevant_pages": 7, "coverage": 0.0}
 {"query_id": "v2_biomedical_lectures/36", "group": "v2_biomedical_lectures/en", "language": "en", "label": "partially correct", "cause": "misread", "visual_rank": 4, "fused_rank": 3, "relevant_pages": 4, "coverage": 0.5}
 {"query_id": "v2_biomedical_lectures/37", "group": "v2_biomedical_lectures/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 7, "fused_rank": 2, "relevant_pages": 1, "coverage": 1.0}
@@ -360,16 +360,16 @@
 {"query_id": "v2_biomedical_lectures/44", "group": "v2_biomedical_lectures/en", "language": "en", "label": "incorrect", "cause": "misread", "visual_rank": 1, "fused_rank": 1, "relevant_pages": 2, "coverage": 1.0}
 {"query_id": "v2_biomedical_lectures/45", "group": "v2_biomedical_lectures/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 10, "fused_rank": 3, "relevant_pages": 4, "coverage": 0.25}
 {"query_id": "v2_biomedical_lectures/46", "group": "v2_biomedical_lectures/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
-{"query_id": "v2_biomedical_lectures/47", "group": "v2_biomedical_lectures/en", "language": "en", "label": "partially correct", "cause": "misread", "visual_rank": 4, "fused_rank": 2, "relevant_pages": 4, "coverage": 0.25}
+{"query_id": "v2_biomedical_lectures/47", "group": "v2_biomedical_lectures/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 4, "fused_rank": 2, "relevant_pages": 4, "coverage": 0.25}
 {"query_id": "v2_biomedical_lectures/48", "group": "v2_biomedical_lectures/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 4, "fused_rank": 2, "relevant_pages": 2, "coverage": 1.0}
-{"query_id": "v2_biomedical_lectures/49", "group": "v2_biomedical_lectures/en", "language": "en", "label": "incorrect", "cause": "misread", "visual_rank": 1, "fused_rank": 3, "relevant_pages": 2, "coverage": 0.5}
-{"query_id": "v2_biomedical_lectures/5", "group": "v2_biomedical_lectures/en", "language": "en", "label": "partially correct", "cause": "misread", "visual_rank": 1, "fused_rank": 1, "relevant_pages": 2, "coverage": 1.0}
+{"query_id": "v2_biomedical_lectures/49", "group": "v2_biomedical_lectures/en", "language": "en", "label": "incorrect", "cause": "said not found", "visual_rank": 1, "fused_rank": 3, "relevant_pages": 2, "coverage": 0.5}
+{"query_id": "v2_biomedical_lectures/5", "group": "v2_biomedical_lectures/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 2, "coverage": 1.0}
 {"query_id": "v2_biomedical_lectures/50", "group": "v2_biomedical_lectures/en", "language": "en", "label": "incorrect", "cause": "wrong page", "visual_rank": 1, "fused_rank": 3, "relevant_pages": 2, "coverage": 0.5}
-{"query_id": "v2_biomedical_lectures/51", "group": "v2_biomedical_lectures/en", "language": "en", "label": "incorrect", "cause": "misread", "visual_rank": 1, "fused_rank": 1, "relevant_pages": 2, "coverage": 1.0}
+{"query_id": "v2_biomedical_lectures/51", "group": "v2_biomedical_lectures/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 2, "coverage": 1.0}
 {"query_id": "v2_biomedical_lectures/52", "group": "v2_biomedical_lectures/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v2_biomedical_lectures/53", "group": "v2_biomedical_lectures/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 5, "coverage": 0.8}
 {"query_id": "v2_biomedical_lectures/54", "group": "v2_biomedical_lectures/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 3, "coverage": 0.3333}
-{"query_id": "v2_biomedical_lectures/55", "group": "v2_biomedical_lectures/en", "language": "en", "label": "partially correct", "cause": "misread", "visual_rank": 1, "fused_rank": 1, "relevant_pages": 2, "coverage": 1.0}
+{"query_id": "v2_biomedical_lectures/55", "group": "v2_biomedical_lectures/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 2, "coverage": 1.0}
 {"query_id": "v2_biomedical_lectures/56", "group": "v2_biomedical_lectures/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 4, "coverage": 1.0}
 {"query_id": "v2_biomedical_lectures/57", "group": "v2_biomedical_lectures/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v2_biomedical_lectures/58", "group": "v2_biomedical_lectures/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 3, "fused_rank": 6, "relevant_pages": 2, "coverage": 0.0}
@@ -389,13 +389,13 @@
 {"query_id": "v2_biomedical_lectures/70", "group": "v2_biomedical_lectures/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 2, "relevant_pages": 10, "coverage": 0.8}
 {"query_id": "v2_biomedical_lectures/71", "group": "v2_biomedical_lectures/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 2, "fused_rank": 2, "relevant_pages": 5, "coverage": 0.4}
 {"query_id": "v2_biomedical_lectures/72", "group": "v2_biomedical_lectures/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
-{"query_id": "v2_biomedical_lectures/73", "group": "v2_biomedical_lectures/en", "language": "en", "label": "partially correct", "cause": "wrong page", "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
+{"query_id": "v2_biomedical_lectures/73", "group": "v2_biomedical_lectures/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v2_biomedical_lectures/74", "group": "v2_biomedical_lectures/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v2_biomedical_lectures/75", "group": "v2_biomedical_lectures/en", "language": "en", "label": "incorrect", "cause": "ranking miss", "visual_rank": 3, "fused_rank": 11, "relevant_pages": 1, "coverage": 0.0}
 {"query_id": "v2_biomedical_lectures/76", "group": "v2_biomedical_lectures/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 10, "coverage": 1.0}
-{"query_id": "v2_biomedical_lectures/77", "group": "v2_biomedical_lectures/en", "language": "en", "label": "partially correct", "cause": "ranking miss", "visual_rank": 12, "fused_rank": 6, "relevant_pages": 1, "coverage": 0.0}
+{"query_id": "v2_biomedical_lectures/77", "group": "v2_biomedical_lectures/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 12, "fused_rank": 6, "relevant_pages": 1, "coverage": 0.0}
 {"query_id": "v2_biomedical_lectures/78", "group": "v2_biomedical_lectures/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 4, "coverage": 1.0}
-{"query_id": "v2_biomedical_lectures/79", "group": "v2_biomedical_lectures/en", "language": "en", "label": "incorrect", "cause": "misread", "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
+{"query_id": "v2_biomedical_lectures/79", "group": "v2_biomedical_lectures/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v2_biomedical_lectures/8", "group": "v2_biomedical_lectures/en", "language": "en", "label": "partially correct", "cause": "misread", "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v2_biomedical_lectures/80", "group": "v2_biomedical_lectures/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v2_biomedical_lectures/81", "group": "v2_biomedical_lectures/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 2, "fused_rank": 2, "relevant_pages": 6, "coverage": 0.4}
@@ -405,7 +405,7 @@
 {"query_id": "v2_biomedical_lectures/85", "group": "v2_biomedical_lectures/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 2, "coverage": 1.0}
 {"query_id": "v2_biomedical_lectures/86", "group": "v2_biomedical_lectures/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 3, "coverage": 1.0}
 {"query_id": "v2_biomedical_lectures/87", "group": "v2_biomedical_lectures/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 2, "fused_rank": 3, "relevant_pages": 1, "coverage": 1.0}
-{"query_id": "v2_biomedical_lectures/88", "group": "v2_biomedical_lectures/en", "language": "en", "label": "incorrect", "cause": "wrong page", "visual_rank": 8, "fused_rank": 5, "relevant_pages": 3, "coverage": 0.3333}
+{"query_id": "v2_biomedical_lectures/88", "group": "v2_biomedical_lectures/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 8, "fused_rank": 5, "relevant_pages": 3, "coverage": 0.3333}
 {"query_id": "v2_biomedical_lectures/89", "group": "v2_biomedical_lectures/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 2, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v2_biomedical_lectures/9", "group": "v2_biomedical_lectures/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 4, "coverage": 0.75}
 {"query_id": "v2_biomedical_lectures/90", "group": "v2_biomedical_lectures/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 2, "fused_rank": 4, "relevant_pages": 5, "coverage": 0.4}
@@ -426,25 +426,25 @@
 {"query_id": "v2_economics_reports/102", "group": "v2_economics_reports/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 2, "relevant_pages": 69, "coverage": 0.8}
 {"query_id": "v2_economics_reports/103", "group": "v2_economics_reports/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 4, "fused_rank": 3, "relevant_pages": 31, "coverage": 0.2}
 {"query_id": "v2_economics_reports/104", "group": "v2_economics_reports/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 8, "coverage": 0.6}
-{"query_id": "v2_economics_reports/105", "group": "v2_economics_reports/fr", "language": "fr", "label": "partially correct", "cause": "ranking miss", "visual_rank": 4, "fused_rank": 6, "relevant_pages": 2, "coverage": 0.0}
+{"query_id": "v2_economics_reports/105", "group": "v2_economics_reports/fr", "language": "fr", "label": "incorrect", "cause": "ranking miss", "visual_rank": 4, "fused_rank": 6, "relevant_pages": 2, "coverage": 0.0}
 {"query_id": "v2_economics_reports/106", "group": "v2_economics_reports/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 31, "coverage": 0.6}
-{"query_id": "v2_economics_reports/107", "group": "v2_economics_reports/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 12, "coverage": 0.6}
+{"query_id": "v2_economics_reports/107", "group": "v2_economics_reports/fr", "language": "fr", "label": "incorrect", "cause": "said not found", "visual_rank": 1, "fused_rank": 1, "relevant_pages": 12, "coverage": 0.6}
 {"query_id": "v2_economics_reports/108", "group": "v2_economics_reports/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 6, "fused_rank": 6, "relevant_pages": 5, "coverage": 0.0}
 {"query_id": "v2_economics_reports/109", "group": "v2_economics_reports/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 3, "fused_rank": 2, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v2_economics_reports/11", "group": "v2_economics_reports/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 13, "fused_rank": 10, "relevant_pages": 2, "coverage": 0.0}
 {"query_id": "v2_economics_reports/110", "group": "v2_economics_reports/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 17, "coverage": 0.8}
 {"query_id": "v2_economics_reports/111", "group": "v2_economics_reports/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v2_economics_reports/112", "group": "v2_economics_reports/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 3, "fused_rank": 1, "relevant_pages": 5, "coverage": 0.2}
-{"query_id": "v2_economics_reports/113", "group": "v2_economics_reports/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 2, "fused_rank": 6, "relevant_pages": 2, "coverage": 0.0}
+{"query_id": "v2_economics_reports/113", "group": "v2_economics_reports/fr", "language": "fr", "label": "incorrect", "cause": "ranking miss", "visual_rank": 2, "fused_rank": 6, "relevant_pages": 2, "coverage": 0.0}
 {"query_id": "v2_economics_reports/114", "group": "v2_economics_reports/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 10, "coverage": 0.8}
 {"query_id": "v2_economics_reports/115", "group": "v2_economics_reports/fr", "language": "fr", "label": "incorrect", "cause": "wrong page", "visual_rank": 14, "fused_rank": 5, "relevant_pages": 3, "coverage": 0.3333}
 {"query_id": "v2_economics_reports/12", "group": "v2_economics_reports/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 22, "coverage": 0.8}
 {"query_id": "v2_economics_reports/13", "group": "v2_economics_reports/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 2, "fused_rank": 1, "relevant_pages": 9, "coverage": 0.2}
 {"query_id": "v2_economics_reports/14", "group": "v2_economics_reports/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 4, "fused_rank": 5, "relevant_pages": 4, "coverage": 0.25}
-{"query_id": "v2_economics_reports/15", "group": "v2_economics_reports/en", "language": "en", "label": "partially correct", "cause": "misread", "visual_rank": 2, "fused_rank": 1, "relevant_pages": 12, "coverage": 0.6}
+{"query_id": "v2_economics_reports/15", "group": "v2_economics_reports/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 2, "fused_rank": 1, "relevant_pages": 12, "coverage": 0.6}
 {"query_id": "v2_economics_reports/16", "group": "v2_economics_reports/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 41, "coverage": 1.0}
 {"query_id": "v2_economics_reports/17", "group": "v2_economics_reports/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 17, "coverage": 0.6}
-{"query_id": "v2_economics_reports/18", "group": "v2_economics_reports/en", "language": "en", "label": "partially correct", "cause": "misread", "visual_rank": 6, "fused_rank": 1, "relevant_pages": 17, "coverage": 0.4}
+{"query_id": "v2_economics_reports/18", "group": "v2_economics_reports/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 6, "fused_rank": 1, "relevant_pages": 17, "coverage": 0.4}
 {"query_id": "v2_economics_reports/19", "group": "v2_economics_reports/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 17, "coverage": 1.0}
 {"query_id": "v2_economics_reports/2", "group": "v2_economics_reports/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 9, "coverage": 0.8}
 {"query_id": "v2_economics_reports/20", "group": "v2_economics_reports/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 6, "coverage": 0.8}
@@ -455,11 +455,11 @@
 {"query_id": "v2_economics_reports/25", "group": "v2_economics_reports/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 23, "coverage": 1.0}
 {"query_id": "v2_economics_reports/26", "group": "v2_economics_reports/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 7, "coverage": 0.6}
 {"query_id": "v2_economics_reports/27", "group": "v2_economics_reports/en", "language": "en", "label": "incorrect", "cause": "misread", "visual_rank": 1, "fused_rank": 1, "relevant_pages": 14, "coverage": 0.6}
-{"query_id": "v2_economics_reports/28", "group": "v2_economics_reports/en", "language": "en", "label": "partially correct", "cause": "wrong page", "visual_rank": 1, "fused_rank": 1, "relevant_pages": 9, "coverage": 0.2}
+{"query_id": "v2_economics_reports/28", "group": "v2_economics_reports/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 9, "coverage": 0.2}
 {"query_id": "v2_economics_reports/29", "group": "v2_economics_reports/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 6, "coverage": 0.4}
 {"query_id": "v2_economics_reports/3", "group": "v2_economics_reports/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 5, "fused_rank": 3, "relevant_pages": 19, "coverage": 0.2}
 {"query_id": "v2_economics_reports/30", "group": "v2_economics_reports/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 7, "coverage": 0.8}
-{"query_id": "v2_economics_reports/31", "group": "v2_economics_reports/en", "language": "en", "label": "partially correct", "cause": "misread", "visual_rank": 1, "fused_rank": 1, "relevant_pages": 7, "coverage": 0.4}
+{"query_id": "v2_economics_reports/31", "group": "v2_economics_reports/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 7, "coverage": 0.4}
 {"query_id": "v2_economics_reports/32", "group": "v2_economics_reports/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 7, "coverage": 0.8}
 {"query_id": "v2_economics_reports/33", "group": "v2_economics_reports/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 25, "coverage": 0.8}
 {"query_id": "v2_economics_reports/34", "group": "v2_economics_reports/en", "language": "en", "label": "partially correct", "cause": "misread", "visual_rank": 2, "fused_rank": 2, "relevant_pages": 4, "coverage": 0.75}
@@ -472,12 +472,12 @@
 {"query_id": "v2_economics_reports/40", "group": "v2_economics_reports/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 3, "fused_rank": 2, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v2_economics_reports/41", "group": "v2_economics_reports/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 2, "fused_rank": 1, "relevant_pages": 6, "coverage": 0.4}
 {"query_id": "v2_economics_reports/42", "group": "v2_economics_reports/en", "language": "en", "label": "partially correct", "cause": "misread", "visual_rank": 1, "fused_rank": 2, "relevant_pages": 8, "coverage": 0.2}
-{"query_id": "v2_economics_reports/43", "group": "v2_economics_reports/en", "language": "en", "label": "partially correct", "cause": "misread", "visual_rank": 2, "fused_rank": 2, "relevant_pages": 4, "coverage": 0.5}
+{"query_id": "v2_economics_reports/43", "group": "v2_economics_reports/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 2, "fused_rank": 2, "relevant_pages": 4, "coverage": 0.5}
 {"query_id": "v2_economics_reports/44", "group": "v2_economics_reports/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 69, "coverage": 1.0}
 {"query_id": "v2_economics_reports/45", "group": "v2_economics_reports/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 31, "coverage": 0.6}
 {"query_id": "v2_economics_reports/46", "group": "v2_economics_reports/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 2, "fused_rank": 1, "relevant_pages": 8, "coverage": 0.6}
 {"query_id": "v2_economics_reports/47", "group": "v2_economics_reports/en", "language": "en", "label": "incorrect", "cause": "ranking miss", "visual_rank": 3, "fused_rank": 6, "relevant_pages": 2, "coverage": 0.0}
-{"query_id": "v2_economics_reports/48", "group": "v2_economics_reports/en", "language": "en", "label": "partially correct", "cause": "misread", "visual_rank": 2, "fused_rank": 3, "relevant_pages": 31, "coverage": 0.6}
+{"query_id": "v2_economics_reports/48", "group": "v2_economics_reports/en", "language": "en", "label": "incorrect", "cause": "misread", "visual_rank": 2, "fused_rank": 3, "relevant_pages": 31, "coverage": 0.6}
 {"query_id": "v2_economics_reports/49", "group": "v2_economics_reports/en", "language": "en", "label": "incorrect", "cause": "said not found", "visual_rank": 1, "fused_rank": 1, "relevant_pages": 12, "coverage": 0.4}
 {"query_id": "v2_economics_reports/5", "group": "v2_economics_reports/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 7, "coverage": 0.8}
 {"query_id": "v2_economics_reports/50", "group": "v2_economics_reports/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 5, "coverage": 0.8}
@@ -487,7 +487,7 @@
 {"query_id": "v2_economics_reports/54", "group": "v2_economics_reports/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 5, "coverage": 0.4}
 {"query_id": "v2_economics_reports/55", "group": "v2_economics_reports/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 2, "fused_rank": 3, "relevant_pages": 2, "coverage": 0.5}
 {"query_id": "v2_economics_reports/56", "group": "v2_economics_reports/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 10, "coverage": 0.6}
-{"query_id": "v2_economics_reports/57", "group": "v2_economics_reports/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 7, "fused_rank": 3, "relevant_pages": 3, "coverage": 0.3333}
+{"query_id": "v2_economics_reports/57", "group": "v2_economics_reports/en", "language": "en", "label": "incorrect", "cause": "said not found", "visual_rank": 7, "fused_rank": 3, "relevant_pages": 3, "coverage": 0.3333}
 {"query_id": "v2_economics_reports/58", "group": "v2_economics_reports/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 2, "fused_rank": 2, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v2_economics_reports/59", "group": "v2_economics_reports/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 113, "coverage": 1.0}
 {"query_id": "v2_economics_reports/6", "group": "v2_economics_reports/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 13, "coverage": 1.0}
@@ -497,107 +497,102 @@
 {"query_id": "v2_economics_reports/63", "group": "v2_economics_reports/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 7, "coverage": 0.8}
 {"query_id": "v2_economics_reports/64", "group": "v2_economics_reports/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 13, "coverage": 0.8}
 {"query_id": "v2_economics_reports/65", "group": "v2_economics_reports/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 2, "fused_rank": 2, "relevant_pages": 8, "coverage": 0.6}
-{"query_id": "v2_economics_reports/66", "group": "v2_economics_reports/fr", "language": "fr", "label": "partially correct", "cause": "misread", "visual_rank": 2, "fused_rank": 2, "relevant_pages": 17, "coverage": 0.6}
+{"query_id": "v2_economics_reports/66", "group": "v2_economics_reports/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 2, "fused_rank": 2, "relevant_pages": 17, "coverage": 0.6}
 {"query_id": "v2_economics_reports/67", "group": "v2_economics_reports/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 9, "coverage": 0.6}
 {"query_id": "v2_economics_reports/68", "group": "v2_economics_reports/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 24, "coverage": 0.6}
 {"query_id": "v2_economics_reports/69", "group": "v2_economics_reports/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 11, "fused_rank": 10, "relevant_pages": 2, "coverage": 0.0}
 {"query_id": "v2_economics_reports/7", "group": "v2_economics_reports/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 8, "coverage": 1.0}
-{"query_id": "v2_economics_reports/70", "group": "v2_economics_reports/fr", "language": "fr", "label": "incorrect", "cause": "failed reply", "visual_rank": 1, "fused_rank": 1, "relevant_pages": 22, "coverage": 1.0}
+{"query_id": "v2_economics_reports/70", "group": "v2_economics_reports/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 22, "coverage": 1.0}
 {"query_id": "v2_economics_reports/71", "group": "v2_economics_reports/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 3, "fused_rank": 4, "relevant_pages": 9, "coverage": 0.2}
-{"query_id": "v2_economics_reports/72", "group": "v2_economics_reports/fr", "language": "fr", "label": "partially correct", "cause": "wrong page", "visual_rank": 3, "fused_rank": 1, "relevant_pages": 4, "coverage": 0.5}
+{"query_id": "v2_economics_reports/72", "group": "v2_economics_reports/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 3, "fused_rank": 1, "relevant_pages": 4, "coverage": 0.5}
 {"query_id": "v2_economics_reports/73", "group": "v2_economics_reports/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 12, "coverage": 0.6}
 {"query_id": "v2_economics_reports/74", "group": "v2_economics_reports/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 41, "coverage": 1.0}
 {"query_id": "v2_economics_reports/75", "group": "v2_economics_reports/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 17, "coverage": 0.6}
 {"query_id": "v2_economics_reports/76", "group": "v2_economics_reports/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 2, "fused_rank": 1, "relevant_pages": 17, "coverage": 0.8}
 {"query_id": "v2_economics_reports/77", "group": "v2_economics_reports/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 17, "coverage": 1.0}
 {"query_id": "v2_economics_reports/78", "group": "v2_economics_reports/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 6, "coverage": 0.8}
-{"query_id": "v2_economics_reports/79", "group": "v2_economics_reports/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 3, "fused_rank": 2, "relevant_pages": 18, "coverage": 0.6}
-{"query_id": "v2_economics_reports/8", "group": "v2_economics_reports/en", "language": "en", "label": "partially correct", "cause": "misread", "visual_rank": 1, "fused_rank": 1, "relevant_pages": 17, "coverage": 0.8}
+{"query_id": "v2_economics_reports/79", "group": "v2_economics_reports/fr", "language": "fr", "label": "partially correct", "cause": "misread", "visual_rank": 3, "fused_rank": 2, "relevant_pages": 18, "coverage": 0.6}
+{"query_id": "v2_economics_reports/8", "group": "v2_economics_reports/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 17, "coverage": 0.8}
 {"query_id": "v2_economics_reports/80", "group": "v2_economics_reports/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 10, "coverage": 0.8}
 {"query_id": "v2_economics_reports/81", "group": "v2_economics_reports/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 2, "fused_rank": 2, "relevant_pages": 3, "coverage": 0.6667}
-{"query_id": "v2_economics_reports/82", "group": "v2_economics_reports/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 113, "coverage": 1.0}
+{"query_id": "v2_economics_reports/82", "group": "v2_economics_reports/fr", "language": "fr", "label": "incorrect", "cause": "failed reply", "visual_rank": 1, "fused_rank": 1, "relevant_pages": 113, "coverage": 1.0}
 {"query_id": "v2_economics_reports/83", "group": "v2_economics_reports/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 23, "coverage": 0.8}
 {"query_id": "v2_economics_reports/84", "group": "v2_economics_reports/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 4, "fused_rank": 2, "relevant_pages": 7, "coverage": 0.4}
 {"query_id": "v2_economics_reports/85", "group": "v2_economics_reports/fr", "language": "fr", "label": "incorrect", "cause": "misread", "visual_rank": 1, "fused_rank": 1, "relevant_pages": 14, "coverage": 0.6}
-{"query_id": "v2_economics_reports/86", "group": "v2_economics_reports/fr", "language": "fr", "label": "partially correct", "cause": "misread", "visual_rank": 6, "fused_rank": 3, "relevant_pages": 9, "coverage": 0.4}
+{"query_id": "v2_economics_reports/86", "group": "v2_economics_reports/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 6, "fused_rank": 3, "relevant_pages": 9, "coverage": 0.4}
 {"query_id": "v2_economics_reports/87", "group": "v2_economics_reports/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 6, "coverage": 0.6}
 {"query_id": "v2_economics_reports/88", "group": "v2_economics_reports/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 7, "coverage": 0.8}
 {"query_id": "v2_economics_reports/89", "group": "v2_economics_reports/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 7, "coverage": 0.6}
-{"query_id": "v2_economics_reports/9", "group": "v2_economics_reports/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 2, "fused_rank": 1, "relevant_pages": 9, "coverage": 0.6}
+{"query_id": "v2_economics_reports/9", "group": "v2_economics_reports/en", "language": "en", "label": "partially correct", "cause": "misread", "visual_rank": 2, "fused_rank": 1, "relevant_pages": 9, "coverage": 0.6}
 {"query_id": "v2_economics_reports/90", "group": "v2_economics_reports/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 7, "coverage": 0.8}
-{"query_id": "v2_economics_reports/91", "group": "v2_economics_reports/fr", "language": "fr", "label": "incorrect", "cause": "failed reply", "visual_rank": 1, "fused_rank": 1, "relevant_pages": 25, "coverage": 0.8}
+{"query_id": "v2_economics_reports/91", "group": "v2_economics_reports/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 25, "coverage": 0.8}
 {"query_id": "v2_economics_reports/92", "group": "v2_economics_reports/fr", "language": "fr", "label": "partially correct", "cause": "wrong page", "visual_rank": 2, "fused_rank": 4, "relevant_pages": 4, "coverage": 0.5}
 {"query_id": "v2_economics_reports/93", "group": "v2_economics_reports/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 10, "coverage": 0.4}
-{"query_id": "v2_economics_reports/94", "group": "v2_economics_reports/fr", "language": "fr", "label": "partially correct", "cause": "ranking miss", "visual_rank": 12, "fused_rank": 17, "relevant_pages": 10, "coverage": 0.0}
-{"query_id": "v2_economics_reports/95", "group": "v2_economics_reports/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 28, "coverage": 0.8}
+{"query_id": "v2_economics_reports/94", "group": "v2_economics_reports/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 12, "fused_rank": 17, "relevant_pages": 10, "coverage": 0.0}
+{"query_id": "v2_economics_reports/95", "group": "v2_economics_reports/fr", "language": "fr", "label": "partially correct", "cause": "misread", "visual_rank": 1, "fused_rank": 1, "relevant_pages": 28, "coverage": 0.8}
 {"query_id": "v2_economics_reports/96", "group": "v2_economics_reports/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 3, "fused_rank": 2, "relevant_pages": 10, "coverage": 0.2}
 {"query_id": "v2_economics_reports/97", "group": "v2_economics_reports/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 5, "fused_rank": 2, "relevant_pages": 8, "coverage": 0.2}
 {"query_id": "v2_economics_reports/98", "group": "v2_economics_reports/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 5, "fused_rank": 2, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v2_economics_reports/99", "group": "v2_economics_reports/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 3, "fused_rank": 2, "relevant_pages": 6, "coverage": 0.6}
-{"query_id": "v2_esg_reports/19", "group": "v2_esg_reports/fr", "language": "fr", "label": "incorrect", "cause": "misread", "visual_rank": 2, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
-{"query_id": "v2_esg_reports/2", "group": "v2_esg_reports/fr", "language": "fr", "label": "partially correct", "cause": "misread", "visual_rank": 1, "fused_rank": 1, "relevant_pages": 8, "coverage": 0.8}
-{"query_id": "v2_esg_reports/21", "group": "v2_esg_reports/fr", "language": "fr", "label": "partially correct", "cause": "misread", "visual_rank": 2, "fused_rank": 1, "relevant_pages": 8, "coverage": 1.0}
-{"query_id": "v2_esg_reports/24", "group": "v2_esg_reports/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 4, "fused_rank": 2, "relevant_pages": 1, "coverage": 1.0}
-{"query_id": "v2_esg_reports/36", "group": "v2_esg_reports/fr", "language": "fr", "label": "incorrect", "cause": "ranking miss", "visual_rank": 12, "fused_rank": 11, "relevant_pages": 1, "coverage": 0.0}
-{"query_id": "v2_esg_reports/43", "group": "v2_esg_reports/fr", "language": "fr", "label": "incorrect", "cause": "ranking miss", "visual_rank": 3, "fused_rank": 6, "relevant_pages": 1, "coverage": 0.0}
-{"query_id": "v2_esg_reports/44", "group": "v2_esg_reports/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 2, "relevant_pages": 1, "coverage": 1.0}
-{"query_id": "v2_esg_reports/70", "group": "v2_esg_reports/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 2, "coverage": 1.0}
-{"query_id": "v2_esg_reports/85", "group": "v2_esg_reports/en", "language": "en", "label": "incorrect", "cause": "ranking miss", "visual_rank": 5, "fused_rank": 9, "relevant_pages": 3, "coverage": 0.0}
-{"query_id": "v2_esg_reports/89", "group": "v2_esg_reports/en", "language": "en", "label": "partially correct", "cause": "ranking miss", "visual_rank": 7, "fused_rank": 7, "relevant_pages": 6, "coverage": 0.0}
-{"query_id": "v2_esg_reports/9", "group": "v2_esg_reports/fr", "language": "fr", "label": "partially correct", "cause": "misread", "visual_rank": 2, "fused_rank": 1, "relevant_pages": 2, "coverage": 1.0}
-{"query_id": "v2_esg_reports/96", "group": "v2_esg_reports/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v2_esg_reports/0", "group": "v2_esg_reports/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 5, "fused_rank": 1, "relevant_pages": 24, "coverage": 0.4}
-{"query_id": "v2_esg_reports/1", "group": "v2_esg_reports/fr", "language": "fr", "label": "incorrect", "cause": "misread", "visual_rank": 1, "fused_rank": 2, "relevant_pages": 3, "coverage": 0.3333}
+{"query_id": "v2_esg_reports/1", "group": "v2_esg_reports/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 2, "relevant_pages": 3, "coverage": 0.3333}
 {"query_id": "v2_esg_reports/10", "group": "v2_esg_reports/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 2, "coverage": 1.0}
 {"query_id": "v2_esg_reports/100", "group": "v2_esg_reports/en", "language": "en", "label": "incorrect", "cause": "ranking miss", "visual_rank": 1, "fused_rank": 7, "relevant_pages": 1, "coverage": 0.0}
 {"query_id": "v2_esg_reports/101", "group": "v2_esg_reports/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 2, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v2_esg_reports/102", "group": "v2_esg_reports/en", "language": "en", "label": "partially correct", "cause": "misread", "visual_rank": 1, "fused_rank": 1, "relevant_pages": 4, "coverage": 0.5}
 {"query_id": "v2_esg_reports/103", "group": "v2_esg_reports/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 2, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v2_esg_reports/104", "group": "v2_esg_reports/en", "language": "en", "label": "incorrect", "cause": "ranking miss", "visual_rank": 9, "fused_rank": 12, "relevant_pages": 3, "coverage": 0.0}
-{"query_id": "v2_esg_reports/105", "group": "v2_esg_reports/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 5, "coverage": 1.0}
+{"query_id": "v2_esg_reports/105", "group": "v2_esg_reports/en", "language": "en", "label": "incorrect", "cause": "misread", "visual_rank": 1, "fused_rank": 1, "relevant_pages": 5, "coverage": 1.0}
 {"query_id": "v2_esg_reports/106", "group": "v2_esg_reports/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 2, "fused_rank": 2, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v2_esg_reports/107", "group": "v2_esg_reports/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 2, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v2_esg_reports/108", "group": "v2_esg_reports/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 2, "fused_rank": 1, "relevant_pages": 4, "coverage": 0.75}
 {"query_id": "v2_esg_reports/109", "group": "v2_esg_reports/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 2, "fused_rank": 1, "relevant_pages": 2, "coverage": 1.0}
 {"query_id": "v2_esg_reports/11", "group": "v2_esg_reports/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
-{"query_id": "v2_esg_reports/110", "group": "v2_esg_reports/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 4, "fused_rank": 2, "relevant_pages": 4, "coverage": 0.25}
+{"query_id": "v2_esg_reports/110", "group": "v2_esg_reports/en", "language": "en", "label": "partially correct", "cause": "misread", "visual_rank": 4, "fused_rank": 2, "relevant_pages": 4, "coverage": 0.25}
 {"query_id": "v2_esg_reports/111", "group": "v2_esg_reports/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 5, "fused_rank": 5, "relevant_pages": 1, "coverage": 1.0}
-{"query_id": "v2_esg_reports/112", "group": "v2_esg_reports/en", "language": "en", "label": "incorrect", "cause": "failed reply", "visual_rank": 2, "fused_rank": 2, "relevant_pages": 1, "coverage": 1.0}
-{"query_id": "v2_esg_reports/113", "group": "v2_esg_reports/en", "language": "en", "label": "incorrect", "cause": "failed reply", "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
+{"query_id": "v2_esg_reports/112", "group": "v2_esg_reports/en", "language": "en", "label": "incorrect", "cause": "wrong page", "visual_rank": 2, "fused_rank": 2, "relevant_pages": 1, "coverage": 1.0}
+{"query_id": "v2_esg_reports/113", "group": "v2_esg_reports/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v2_esg_reports/12", "group": "v2_esg_reports/fr", "language": "fr", "label": "incorrect", "cause": "misread", "visual_rank": 1, "fused_rank": 3, "relevant_pages": 3, "coverage": 0.6667}
-{"query_id": "v2_esg_reports/13", "group": "v2_esg_reports/fr", "language": "fr", "label": "incorrect", "cause": "misread", "visual_rank": 1, "fused_rank": 1, "relevant_pages": 2, "coverage": 1.0}
+{"query_id": "v2_esg_reports/13", "group": "v2_esg_reports/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 2, "coverage": 1.0}
 {"query_id": "v2_esg_reports/14", "group": "v2_esg_reports/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
-{"query_id": "v2_esg_reports/15", "group": "v2_esg_reports/fr", "language": "fr", "label": "partially correct", "cause": "misread", "visual_rank": 1, "fused_rank": 2, "relevant_pages": 3, "coverage": 0.3333}
+{"query_id": "v2_esg_reports/15", "group": "v2_esg_reports/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 2, "relevant_pages": 3, "coverage": 0.3333}
 {"query_id": "v2_esg_reports/16", "group": "v2_esg_reports/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 2, "fused_rank": 1, "relevant_pages": 3, "coverage": 1.0}
 {"query_id": "v2_esg_reports/17", "group": "v2_esg_reports/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 2, "coverage": 0.5}
-{"query_id": "v2_esg_reports/18", "group": "v2_esg_reports/fr", "language": "fr", "label": "partially correct", "cause": "misread", "visual_rank": 2, "fused_rank": 1, "relevant_pages": 10, "coverage": 0.6}
-{"query_id": "v2_esg_reports/20", "group": "v2_esg_reports/fr", "language": "fr", "label": "incorrect", "cause": "misread", "visual_rank": 2, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
-{"query_id": "v2_esg_reports/22", "group": "v2_esg_reports/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 2, "fused_rank": 2, "relevant_pages": 3, "coverage": 0.6667}
-{"query_id": "v2_esg_reports/23", "group": "v2_esg_reports/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 2, "coverage": 0.5}
+{"query_id": "v2_esg_reports/18", "group": "v2_esg_reports/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 2, "fused_rank": 1, "relevant_pages": 10, "coverage": 0.6}
+{"query_id": "v2_esg_reports/19", "group": "v2_esg_reports/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 2, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
+{"query_id": "v2_esg_reports/2", "group": "v2_esg_reports/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 8, "coverage": 0.8}
+{"query_id": "v2_esg_reports/20", "group": "v2_esg_reports/fr", "language": "fr", "label": "incorrect", "cause": "wrong page", "visual_rank": 2, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
+{"query_id": "v2_esg_reports/21", "group": "v2_esg_reports/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 2, "fused_rank": 1, "relevant_pages": 8, "coverage": 1.0}
+{"query_id": "v2_esg_reports/22", "group": "v2_esg_reports/fr", "language": "fr", "label": "partially correct", "cause": "misread", "visual_rank": 2, "fused_rank": 2, "relevant_pages": 3, "coverage": 0.6667}
+{"query_id": "v2_esg_reports/23", "group": "v2_esg_reports/fr", "language": "fr", "label": "incorrect", "cause": "said not found", "visual_rank": 1, "fused_rank": 1, "relevant_pages": 2, "coverage": 0.5}
+{"query_id": "v2_esg_reports/24", "group": "v2_esg_reports/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 4, "fused_rank": 2, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v2_esg_reports/25", "group": "v2_esg_reports/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 12, "coverage": 0.8}
-{"query_id": "v2_esg_reports/26", "group": "v2_esg_reports/fr", "language": "fr", "label": "partially correct", "cause": "misread", "visual_rank": 2, "fused_rank": 5, "relevant_pages": 2, "coverage": 0.5}
+{"query_id": "v2_esg_reports/26", "group": "v2_esg_reports/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 2, "fused_rank": 5, "relevant_pages": 2, "coverage": 0.5}
 {"query_id": "v2_esg_reports/27", "group": "v2_esg_reports/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 4, "fused_rank": 2, "relevant_pages": 24, "coverage": 0.4}
 {"query_id": "v2_esg_reports/28", "group": "v2_esg_reports/fr", "language": "fr", "label": "incorrect", "cause": "ranking miss", "visual_rank": 7, "fused_rank": 9, "relevant_pages": 3, "coverage": 0.0}
-{"query_id": "v2_esg_reports/29", "group": "v2_esg_reports/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 4, "coverage": 1.0}
-{"query_id": "v2_esg_reports/3", "group": "v2_esg_reports/fr", "language": "fr", "label": "partially correct", "cause": "misread", "visual_rank": 1, "fused_rank": 1, "relevant_pages": 6, "coverage": 0.8}
+{"query_id": "v2_esg_reports/29", "group": "v2_esg_reports/fr", "language": "fr", "label": "incorrect", "cause": "failed reply", "visual_rank": 1, "fused_rank": 1, "relevant_pages": 4, "coverage": 1.0}
+{"query_id": "v2_esg_reports/3", "group": "v2_esg_reports/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 6, "coverage": 0.8}
 {"query_id": "v2_esg_reports/30", "group": "v2_esg_reports/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 4, "coverage": 1.0}
 {"query_id": "v2_esg_reports/31", "group": "v2_esg_reports/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 3, "relevant_pages": 28, "coverage": 0.6}
-{"query_id": "v2_esg_reports/32", "group": "v2_esg_reports/fr", "language": "fr", "label": "partially correct", "cause": "ranking miss", "visual_rank": 7, "fused_rank": 13, "relevant_pages": 6, "coverage": 0.0}
+{"query_id": "v2_esg_reports/32", "group": "v2_esg_reports/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 7, "fused_rank": 13, "relevant_pages": 6, "coverage": 0.0}
 {"query_id": "v2_esg_reports/33", "group": "v2_esg_reports/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v2_esg_reports/34", "group": "v2_esg_reports/fr", "language": "fr", "label": "incorrect", "cause": "ranking miss", "visual_rank": 1, "fused_rank": 9, "relevant_pages": 1, "coverage": 0.0}
 {"query_id": "v2_esg_reports/35", "group": "v2_esg_reports/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 2, "fused_rank": 1, "relevant_pages": 2, "coverage": 0.5}
-{"query_id": "v2_esg_reports/37", "group": "v2_esg_reports/fr", "language": "fr", "label": "partially correct", "cause": "visual miss", "visual_rank": null, "fused_rank": null, "relevant_pages": 1, "coverage": 0.0}
-{"query_id": "v2_esg_reports/38", "group": "v2_esg_reports/fr", "language": "fr", "label": "partially correct", "cause": "misread", "visual_rank": 3, "fused_rank": 2, "relevant_pages": 3, "coverage": 0.3333}
+{"query_id": "v2_esg_reports/36", "group": "v2_esg_reports/fr", "language": "fr", "label": "incorrect", "cause": "ranking miss", "visual_rank": 12, "fused_rank": 11, "relevant_pages": 1, "coverage": 0.0}
+{"query_id": "v2_esg_reports/37", "group": "v2_esg_reports/fr", "language": "fr", "label": "incorrect", "cause": "visual miss", "visual_rank": null, "fused_rank": null, "relevant_pages": 1, "coverage": 0.0}
+{"query_id": "v2_esg_reports/38", "group": "v2_esg_reports/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 3, "fused_rank": 2, "relevant_pages": 3, "coverage": 0.3333}
 {"query_id": "v2_esg_reports/39", "group": "v2_esg_reports/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v2_esg_reports/4", "group": "v2_esg_reports/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 2, "coverage": 1.0}
 {"query_id": "v2_esg_reports/40", "group": "v2_esg_reports/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 2, "fused_rank": 1, "relevant_pages": 2, "coverage": 1.0}
 {"query_id": "v2_esg_reports/41", "group": "v2_esg_reports/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 2, "coverage": 0.5}
-{"query_id": "v2_esg_reports/42", "group": "v2_esg_reports/fr", "language": "fr", "label": "partially correct", "cause": "misread", "visual_rank": 2, "fused_rank": 3, "relevant_pages": 1, "coverage": 1.0}
+{"query_id": "v2_esg_reports/42", "group": "v2_esg_reports/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 2, "fused_rank": 3, "relevant_pages": 1, "coverage": 1.0}
+{"query_id": "v2_esg_reports/43", "group": "v2_esg_reports/fr", "language": "fr", "label": "incorrect", "cause": "ranking miss", "visual_rank": 3, "fused_rank": 6, "relevant_pages": 1, "coverage": 0.0}
+{"query_id": "v2_esg_reports/44", "group": "v2_esg_reports/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 2, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v2_esg_reports/45", "group": "v2_esg_reports/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 4, "coverage": 0.5}
 {"query_id": "v2_esg_reports/46", "group": "v2_esg_reports/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 3, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v2_esg_reports/47", "group": "v2_esg_reports/fr", "language": "fr", "label": "incorrect", "cause": "wrong page", "visual_rank": 7, "fused_rank": 4, "relevant_pages": 3, "coverage": 0.3333}
-{"query_id": "v2_esg_reports/48", "group": "v2_esg_reports/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 5, "coverage": 0.8}
-{"query_id": "v2_esg_reports/49", "group": "v2_esg_reports/fr", "language": "fr", "label": "partially correct", "cause": "misread", "visual_rank": 2, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
+{"query_id": "v2_esg_reports/48", "group": "v2_esg_reports/fr", "language": "fr", "label": "partially correct", "cause": "misread", "visual_rank": 1, "fused_rank": 1, "relevant_pages": 5, "coverage": 0.8}
+{"query_id": "v2_esg_reports/49", "group": "v2_esg_reports/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 2, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v2_esg_reports/5", "group": "v2_esg_reports/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 2, "coverage": 0.5}
 {"query_id": "v2_esg_reports/50", "group": "v2_esg_reports/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 2, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v2_esg_reports/51", "group": "v2_esg_reports/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 2, "fused_rank": 1, "relevant_pages": 4, "coverage": 0.75}
@@ -607,11 +602,11 @@
 {"query_id": "v2_esg_reports/55", "group": "v2_esg_reports/fr", "language": "fr", "label": "incorrect", "cause": "wrong page", "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v2_esg_reports/56", "group": "v2_esg_reports/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v2_esg_reports/57", "group": "v2_esg_reports/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 3, "fused_rank": 1, "relevant_pages": 24, "coverage": 0.4}
-{"query_id": "v2_esg_reports/58", "group": "v2_esg_reports/en", "language": "en", "label": "incorrect", "cause": "misread", "visual_rank": 1, "fused_rank": 2, "relevant_pages": 3, "coverage": 0.6667}
+{"query_id": "v2_esg_reports/58", "group": "v2_esg_reports/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 2, "relevant_pages": 3, "coverage": 0.6667}
 {"query_id": "v2_esg_reports/59", "group": "v2_esg_reports/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 8, "coverage": 0.8}
-{"query_id": "v2_esg_reports/6", "group": "v2_esg_reports/fr", "language": "fr", "label": "partially correct", "cause": "misread", "visual_rank": 6, "fused_rank": 3, "relevant_pages": 1, "coverage": 1.0}
+{"query_id": "v2_esg_reports/6", "group": "v2_esg_reports/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 6, "fused_rank": 3, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v2_esg_reports/60", "group": "v2_esg_reports/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 6, "coverage": 0.8}
-{"query_id": "v2_esg_reports/61", "group": "v2_esg_reports/en", "language": "en", "label": "incorrect", "cause": "misread", "visual_rank": 2, "fused_rank": 1, "relevant_pages": 2, "coverage": 0.5}
+{"query_id": "v2_esg_reports/61", "group": "v2_esg_reports/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 2, "fused_rank": 1, "relevant_pages": 2, "coverage": 0.5}
 {"query_id": "v2_esg_reports/62", "group": "v2_esg_reports/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 2, "coverage": 0.5}
 {"query_id": "v2_esg_reports/63", "group": "v2_esg_reports/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 3, "fused_rank": 2, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v2_esg_reports/64", "group": "v2_esg_reports/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 2, "coverage": 1.0}
@@ -620,81 +615,86 @@
 {"query_id": "v2_esg_reports/67", "group": "v2_esg_reports/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 2, "coverage": 1.0}
 {"query_id": "v2_esg_reports/68", "group": "v2_esg_reports/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v2_esg_reports/69", "group": "v2_esg_reports/en", "language": "en", "label": "incorrect", "cause": "misread", "visual_rank": 1, "fused_rank": 1, "relevant_pages": 3, "coverage": 0.6667}
-{"query_id": "v2_esg_reports/7", "group": "v2_esg_reports/fr", "language": "fr", "label": "partially correct", "cause": "misread", "visual_rank": 1, "fused_rank": 1, "relevant_pages": 2, "coverage": 1.0}
-{"query_id": "v2_esg_reports/71", "group": "v2_esg_reports/en", "language": "en", "label": "incorrect", "cause": "failed reply", "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
-{"query_id": "v2_esg_reports/72", "group": "v2_esg_reports/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 3, "relevant_pages": 3, "coverage": 0.3333}
+{"query_id": "v2_esg_reports/7", "group": "v2_esg_reports/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 2, "coverage": 1.0}
+{"query_id": "v2_esg_reports/70", "group": "v2_esg_reports/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 2, "coverage": 1.0}
+{"query_id": "v2_esg_reports/71", "group": "v2_esg_reports/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
+{"query_id": "v2_esg_reports/72", "group": "v2_esg_reports/en", "language": "en", "label": "partially correct", "cause": "misread", "visual_rank": 1, "fused_rank": 3, "relevant_pages": 3, "coverage": 0.3333}
 {"query_id": "v2_esg_reports/73", "group": "v2_esg_reports/en", "language": "en", "label": "incorrect", "cause": "misread", "visual_rank": 1, "fused_rank": 1, "relevant_pages": 3, "coverage": 0.6667}
 {"query_id": "v2_esg_reports/74", "group": "v2_esg_reports/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 2, "fused_rank": 1, "relevant_pages": 2, "coverage": 0.5}
 {"query_id": "v2_esg_reports/75", "group": "v2_esg_reports/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 2, "fused_rank": 2, "relevant_pages": 10, "coverage": 0.8}
 {"query_id": "v2_esg_reports/76", "group": "v2_esg_reports/en", "language": "en", "label": "incorrect", "cause": "misread", "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
-{"query_id": "v2_esg_reports/77", "group": "v2_esg_reports/en", "language": "en", "label": "incorrect", "cause": "misread", "visual_rank": 2, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
+{"query_id": "v2_esg_reports/77", "group": "v2_esg_reports/en", "language": "en", "label": "incorrect", "cause": "wrong page", "visual_rank": 2, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v2_esg_reports/78", "group": "v2_esg_reports/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 2, "fused_rank": 1, "relevant_pages": 8, "coverage": 0.8}
-{"query_id": "v2_esg_reports/79", "group": "v2_esg_reports/en", "language": "en", "label": "partially correct", "cause": "misread", "visual_rank": 1, "fused_rank": 2, "relevant_pages": 3, "coverage": 0.6667}
+{"query_id": "v2_esg_reports/79", "group": "v2_esg_reports/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 2, "relevant_pages": 3, "coverage": 0.6667}
 {"query_id": "v2_esg_reports/8", "group": "v2_esg_reports/fr", "language": "fr", "label": "partially correct", "cause": "misread", "visual_rank": 3, "fused_rank": 4, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v2_esg_reports/80", "group": "v2_esg_reports/en", "language": "en", "label": "incorrect", "cause": "said not found", "visual_rank": 1, "fused_rank": 1, "relevant_pages": 2, "coverage": 0.5}
 {"query_id": "v2_esg_reports/81", "group": "v2_esg_reports/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 4, "fused_rank": 2, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v2_esg_reports/82", "group": "v2_esg_reports/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 12, "coverage": 0.8}
-{"query_id": "v2_esg_reports/83", "group": "v2_esg_reports/en", "language": "en", "label": "incorrect", "cause": "ranking miss", "visual_rank": 3, "fused_rank": 6, "relevant_pages": 2, "coverage": 0.0}
+{"query_id": "v2_esg_reports/83", "group": "v2_esg_reports/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 3, "fused_rank": 6, "relevant_pages": 2, "coverage": 0.0}
 {"query_id": "v2_esg_reports/84", "group": "v2_esg_reports/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 2, "fused_rank": 1, "relevant_pages": 24, "coverage": 0.6}
+{"query_id": "v2_esg_reports/85", "group": "v2_esg_reports/en", "language": "en", "label": "incorrect", "cause": "ranking miss", "visual_rank": 5, "fused_rank": 9, "relevant_pages": 3, "coverage": 0.0}
 {"query_id": "v2_esg_reports/86", "group": "v2_esg_reports/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 4, "coverage": 1.0}
 {"query_id": "v2_esg_reports/87", "group": "v2_esg_reports/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 4, "coverage": 1.0}
 {"query_id": "v2_esg_reports/88", "group": "v2_esg_reports/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 28, "coverage": 0.6}
+{"query_id": "v2_esg_reports/89", "group": "v2_esg_reports/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 7, "fused_rank": 7, "relevant_pages": 6, "coverage": 0.0}
+{"query_id": "v2_esg_reports/9", "group": "v2_esg_reports/fr", "language": "fr", "label": "correct", "cause": null, "visual_rank": 2, "fused_rank": 1, "relevant_pages": 2, "coverage": 1.0}
 {"query_id": "v2_esg_reports/90", "group": "v2_esg_reports/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v2_esg_reports/91", "group": "v2_esg_reports/en", "language": "en", "label": "incorrect", "cause": "ranking miss", "visual_rank": 1, "fused_rank": 9, "relevant_pages": 1, "coverage": 0.0}
 {"query_id": "v2_esg_reports/92", "group": "v2_esg_reports/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 2, "coverage": 0.5}
 {"query_id": "v2_esg_reports/93", "group": "v2_esg_reports/en", "language": "en", "label": "incorrect", "cause": "ranking miss", "visual_rank": 16, "fused_rank": 10, "relevant_pages": 1, "coverage": 0.0}
 {"query_id": "v2_esg_reports/94", "group": "v2_esg_reports/en", "language": "en", "label": "incorrect", "cause": "visual miss", "visual_rank": null, "fused_rank": null, "relevant_pages": 1, "coverage": 0.0}
 {"query_id": "v2_esg_reports/95", "group": "v2_esg_reports/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 3, "fused_rank": 2, "relevant_pages": 3, "coverage": 0.3333}
+{"query_id": "v2_esg_reports/96", "group": "v2_esg_reports/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v2_esg_reports/97", "group": "v2_esg_reports/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 3, "fused_rank": 1, "relevant_pages": 2, "coverage": 1.0}
 {"query_id": "v2_esg_reports/98", "group": "v2_esg_reports/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 2, "coverage": 0.5}
 {"query_id": "v2_esg_reports/99", "group": "v2_esg_reports/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 3, "fused_rank": 2, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v2_esg_reports_human/0", "group": "v2_esg_reports_human/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 3, "coverage": 0.6667}
-{"query_id": "v2_esg_reports_human/1", "group": "v2_esg_reports_human/en", "language": "en", "label": "partially correct", "cause": "misread", "visual_rank": 1, "fused_rank": 1, "relevant_pages": 3, "coverage": 0.6667}
+{"query_id": "v2_esg_reports_human/1", "group": "v2_esg_reports_human/en", "language": "en", "label": "incorrect", "cause": "wrong page", "visual_rank": 1, "fused_rank": 1, "relevant_pages": 3, "coverage": 0.6667}
 {"query_id": "v2_esg_reports_human/10", "group": "v2_esg_reports_human/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 2, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v2_esg_reports_human/11", "group": "v2_esg_reports_human/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 2, "coverage": 1.0}
 {"query_id": "v2_esg_reports_human/12", "group": "v2_esg_reports_human/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 6, "coverage": 0.4}
 {"query_id": "v2_esg_reports_human/13", "group": "v2_esg_reports_human/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 2, "fused_rank": 1, "relevant_pages": 4, "coverage": 0.5}
-{"query_id": "v2_esg_reports_human/14", "group": "v2_esg_reports_human/en", "language": "en", "label": "incorrect", "cause": "misread", "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
+{"query_id": "v2_esg_reports_human/14", "group": "v2_esg_reports_human/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v2_esg_reports_human/15", "group": "v2_esg_reports_human/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 4, "coverage": 0.75}
-{"query_id": "v2_esg_reports_human/16", "group": "v2_esg_reports_human/en", "language": "en", "label": "incorrect", "cause": "misread", "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
+{"query_id": "v2_esg_reports_human/16", "group": "v2_esg_reports_human/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v2_esg_reports_human/17", "group": "v2_esg_reports_human/en", "language": "en", "label": "incorrect", "cause": "misread", "visual_rank": 3, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v2_esg_reports_human/18", "group": "v2_esg_reports_human/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 2, "fused_rank": 2, "relevant_pages": 3, "coverage": 0.6667}
 {"query_id": "v2_esg_reports_human/19", "group": "v2_esg_reports_human/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v2_esg_reports_human/2", "group": "v2_esg_reports_human/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v2_esg_reports_human/20", "group": "v2_esg_reports_human/en", "language": "en", "label": "incorrect", "cause": "misread", "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v2_esg_reports_human/21", "group": "v2_esg_reports_human/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 2, "coverage": 0.5}
-{"query_id": "v2_esg_reports_human/22", "group": "v2_esg_reports_human/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 3, "fused_rank": 2, "relevant_pages": 1, "coverage": 1.0}
+{"query_id": "v2_esg_reports_human/22", "group": "v2_esg_reports_human/en", "language": "en", "label": "incorrect", "cause": "said not found", "visual_rank": 3, "fused_rank": 2, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v2_esg_reports_human/23", "group": "v2_esg_reports_human/en", "language": "en", "label": "incorrect", "cause": "misread", "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
-{"query_id": "v2_esg_reports_human/24", "group": "v2_esg_reports_human/en", "language": "en", "label": "incorrect", "cause": "wrong page", "visual_rank": 4, "fused_rank": 2, "relevant_pages": 1, "coverage": 1.0}
+{"query_id": "v2_esg_reports_human/24", "group": "v2_esg_reports_human/en", "language": "en", "label": "incorrect", "cause": "said not found", "visual_rank": 4, "fused_rank": 2, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v2_esg_reports_human/25", "group": "v2_esg_reports_human/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
-{"query_id": "v2_esg_reports_human/26", "group": "v2_esg_reports_human/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 3, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
-{"query_id": "v2_esg_reports_human/27", "group": "v2_esg_reports_human/en", "language": "en", "label": "incorrect", "cause": "wrong page", "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
+{"query_id": "v2_esg_reports_human/26", "group": "v2_esg_reports_human/en", "language": "en", "label": "incorrect", "cause": "failed reply", "visual_rank": 3, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
+{"query_id": "v2_esg_reports_human/27", "group": "v2_esg_reports_human/en", "language": "en", "label": "incorrect", "cause": "misread", "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v2_esg_reports_human/28", "group": "v2_esg_reports_human/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v2_esg_reports_human/29", "group": "v2_esg_reports_human/en", "language": "en", "label": "partially correct", "cause": "misread", "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v2_esg_reports_human/3", "group": "v2_esg_reports_human/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 5, "coverage": 0.8}
 {"query_id": "v2_esg_reports_human/30", "group": "v2_esg_reports_human/en", "language": "en", "label": "incorrect", "cause": "said not found", "visual_rank": 1, "fused_rank": 1, "relevant_pages": 11, "coverage": 0.4}
 {"query_id": "v2_esg_reports_human/31", "group": "v2_esg_reports_human/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 2, "coverage": 1.0}
 {"query_id": "v2_esg_reports_human/32", "group": "v2_esg_reports_human/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 2, "fused_rank": 2, "relevant_pages": 1, "coverage": 1.0}
-{"query_id": "v2_esg_reports_human/33", "group": "v2_esg_reports_human/en", "language": "en", "label": "partially correct", "cause": "misread", "visual_rank": 5, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
-{"query_id": "v2_esg_reports_human/34", "group": "v2_esg_reports_human/en", "language": "en", "label": "partially correct", "cause": "misread", "visual_rank": 1, "fused_rank": 2, "relevant_pages": 4, "coverage": 0.5}
+{"query_id": "v2_esg_reports_human/33", "group": "v2_esg_reports_human/en", "language": "en", "label": "incorrect", "cause": "misread", "visual_rank": 5, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
+{"query_id": "v2_esg_reports_human/34", "group": "v2_esg_reports_human/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 2, "relevant_pages": 4, "coverage": 0.5}
 {"query_id": "v2_esg_reports_human/35", "group": "v2_esg_reports_human/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 2, "coverage": 1.0}
 {"query_id": "v2_esg_reports_human/36", "group": "v2_esg_reports_human/en", "language": "en", "label": "incorrect", "cause": "visual miss", "visual_rank": 21, "fused_rank": 21, "relevant_pages": 1, "coverage": 0.0}
-{"query_id": "v2_esg_reports_human/37", "group": "v2_esg_reports_human/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 2, "relevant_pages": 12, "coverage": 0.6}
-{"query_id": "v2_esg_reports_human/38", "group": "v2_esg_reports_human/en", "language": "en", "label": "partially correct", "cause": "wrong page", "visual_rank": 5, "fused_rank": 4, "relevant_pages": 1, "coverage": 1.0}
-{"query_id": "v2_esg_reports_human/39", "group": "v2_esg_reports_human/en", "language": "en", "label": "partially correct", "cause": "wrong page", "visual_rank": 3, "fused_rank": 2, "relevant_pages": 7, "coverage": 0.2}
+{"query_id": "v2_esg_reports_human/37", "group": "v2_esg_reports_human/en", "language": "en", "label": "partially correct", "cause": "misread", "visual_rank": 1, "fused_rank": 2, "relevant_pages": 12, "coverage": 0.6}
+{"query_id": "v2_esg_reports_human/38", "group": "v2_esg_reports_human/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 5, "fused_rank": 4, "relevant_pages": 1, "coverage": 1.0}
+{"query_id": "v2_esg_reports_human/39", "group": "v2_esg_reports_human/en", "language": "en", "label": "incorrect", "cause": "wrong page", "visual_rank": 3, "fused_rank": 2, "relevant_pages": 7, "coverage": 0.2}
 {"query_id": "v2_esg_reports_human/4", "group": "v2_esg_reports_human/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 4, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
-{"query_id": "v2_esg_reports_human/40", "group": "v2_esg_reports_human/en", "language": "en", "label": "partially correct", "cause": "misread", "visual_rank": 2, "fused_rank": 1, "relevant_pages": 5, "coverage": 0.8}
-{"query_id": "v2_esg_reports_human/41", "group": "v2_esg_reports_human/en", "language": "en", "label": "incorrect", "cause": "misread", "visual_rank": 1, "fused_rank": 1, "relevant_pages": 2, "coverage": 1.0}
+{"query_id": "v2_esg_reports_human/40", "group": "v2_esg_reports_human/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 2, "fused_rank": 1, "relevant_pages": 5, "coverage": 0.8}
+{"query_id": "v2_esg_reports_human/41", "group": "v2_esg_reports_human/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 2, "coverage": 1.0}
 {"query_id": "v2_esg_reports_human/42", "group": "v2_esg_reports_human/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 2, "fused_rank": 3, "relevant_pages": 1, "coverage": 1.0}
-{"query_id": "v2_esg_reports_human/43", "group": "v2_esg_reports_human/en", "language": "en", "label": "partially correct", "cause": "misread", "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
-{"query_id": "v2_esg_reports_human/44", "group": "v2_esg_reports_human/en", "language": "en", "label": "partially correct", "cause": "misread", "visual_rank": 1, "fused_rank": 1, "relevant_pages": 4, "coverage": 0.5}
+{"query_id": "v2_esg_reports_human/43", "group": "v2_esg_reports_human/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
+{"query_id": "v2_esg_reports_human/44", "group": "v2_esg_reports_human/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 4, "coverage": 0.5}
 {"query_id": "v2_esg_reports_human/45", "group": "v2_esg_reports_human/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 3, "relevant_pages": 5, "coverage": 0.4}
 {"query_id": "v2_esg_reports_human/46", "group": "v2_esg_reports_human/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 4, "relevant_pages": 2, "coverage": 0.5}
 {"query_id": "v2_esg_reports_human/47", "group": "v2_esg_reports_human/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 4, "fused_rank": 3, "relevant_pages": 5, "coverage": 0.4}
 {"query_id": "v2_esg_reports_human/48", "group": "v2_esg_reports_human/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 2, "coverage": 1.0}
 {"query_id": "v2_esg_reports_human/49", "group": "v2_esg_reports_human/en", "language": "en", "label": "incorrect", "cause": "misread", "visual_rank": 1, "fused_rank": 4, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v2_esg_reports_human/5", "group": "v2_esg_reports_human/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
-{"query_id": "v2_esg_reports_human/50", "group": "v2_esg_reports_human/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 2, "coverage": 1.0}
+{"query_id": "v2_esg_reports_human/50", "group": "v2_esg_reports_human/en", "language": "en", "label": "partially correct", "cause": "misread", "visual_rank": 1, "fused_rank": 1, "relevant_pages": 2, "coverage": 1.0}
 {"query_id": "v2_esg_reports_human/51", "group": "v2_esg_reports_human/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 3, "coverage": 0.6667}
 {"query_id": "v2_esg_reports_human/6", "group": "v2_esg_reports_human/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}
 {"query_id": "v2_esg_reports_human/7", "group": "v2_esg_reports_human/en", "language": "en", "label": "correct", "cause": null, "visual_rank": 1, "fused_rank": 1, "relevant_pages": 1, "coverage": 1.0}

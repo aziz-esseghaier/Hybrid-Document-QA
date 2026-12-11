@@ -1,6 +1,6 @@
 {
   "judge": "gemma4_31b",
-  "setting": "5x1280",
+  "setting": "5x1280-complete-max1024",
   "datasets": [
     "v1_shiftproject",
     "v2_biomedical_lectures",
@@ -11,10 +11,10 @@
   "candidates": 20,
   "all": {
     "questions": 702,
-    "not_correct": 196,
+    "not_correct": 148,
     "causes": {
       "failed reply": {
-        "count": 5,
+        "count": 4,
         "partially_correct": 0
       },
       "visual miss": {
@@ -22,105 +22,105 @@
         "partially_correct": 2
       },
       "ranking miss": {
-        "count": 34,
-        "partially_correct": 7
+        "count": 27,
+        "partially_correct": 3
       },
       "said not found": {
-        "count": 6,
+        "count": 14,
         "partially_correct": 0
       },
       "wrong page": {
-        "count": 31,
-        "partially_correct": 8
+        "count": 23,
+        "partially_correct": 3
       },
       "misread": {
-        "count": 107,
-        "partially_correct": 64
+        "count": 67,
+        "partially_correct": 41
       }
     },
-    "retrieval_share": 0.2398,
-    "ranking_miss_in_fused_top10": 26,
+    "retrieval_share": 0.2703,
+    "ranking_miss_in_fused_top10": 20,
     "coverage_when_read": {
-      "correct": 0.8066,
-      "not_correct": 0.7662
+      "correct": 0.8031,
+      "not_correct": 0.7676
     }
   },
   "en": {
     "questions": 327,
-    "not_correct": 93,
+    "not_correct": 72,
+    "causes": {
+      "failed reply": {
+        "count": 1,
+        "partially_correct": 0
+      },
+      "visual miss": {
+        "count": 6,
+        "partially_correct": 1
+      },
+      "ranking miss": {
+        "count": 9,
+        "partially_correct": 1
+      },
+      "said not found": {
+        "count": 11,
+        "partially_correct": 0
+      },
+      "wrong page": {
+        "count": 8,
+        "partially_correct": 0
+      },
+      "misread": {
+        "count": 37,
+        "partially_correct": 22
+      }
+    },
+    "retrieval_share": 0.2083,
+    "ranking_miss_in_fused_top10": 6,
+    "coverage_when_read": {
+      "correct": 0.786,
+      "not_correct": 0.7398
+    }
+  },
+  "fr": {
+    "questions": 375,
+    "not_correct": 76,
     "causes": {
       "failed reply": {
         "count": 3,
         "partially_correct": 0
       },
       "visual miss": {
-        "count": 6,
-        "partially_correct": 0
-      },
-      "ranking miss": {
-        "count": 12,
-        "partially_correct": 2
-      },
-      "said not found": {
-        "count": 5,
-        "partially_correct": 0
-      },
-      "wrong page": {
-        "count": 14,
-        "partially_correct": 5
-      },
-      "misread": {
-        "count": 53,
-        "partially_correct": 31
-      }
-    },
-    "retrieval_share": 0.1935,
-    "ranking_miss_in_fused_top10": 9,
-    "coverage_when_read": {
-      "correct": 0.7873,
-      "not_correct": 0.7469
-    }
-  },
-  "fr": {
-    "questions": 375,
-    "not_correct": 103,
-    "causes": {
-      "failed reply": {
-        "count": 2,
-        "partially_correct": 0
-      },
-      "visual miss": {
         "count": 7,
-        "partially_correct": 2
+        "partially_correct": 1
       },
       "ranking miss": {
-        "count": 22,
-        "partially_correct": 5
+        "count": 18,
+        "partially_correct": 2
       },
       "said not found": {
-        "count": 1,
+        "count": 3,
         "partially_correct": 0
       },
       "wrong page": {
-        "count": 17,
+        "count": 15,
         "partially_correct": 3
       },
       "misread": {
-        "count": 54,
-        "partially_correct": 33
+        "count": 30,
+        "partially_correct": 19
       }
     },
-    "retrieval_share": 0.2816,
-    "ranking_miss_in_fused_top10": 17,
+    "retrieval_share": 0.3289,
+    "ranking_miss_in_fused_top10": 14,
     "coverage_when_read": {
-      "correct": 0.823,
-      "not_correct": 0.7858
+      "correct": 0.8176,
+      "not_correct": 0.7993
     }
   },
   "groups": {
     "v1_shiftproject/fr": {
       "questions": 100,
-      "not_correct": 26,
+      "not_correct": 20,
       "causes": {
         "failed reply": {
           "count": 0,
@@ -128,10 +128,10 @@
         },
         "visual miss": {
           "count": 1,
-          "partially_correct": 1
+          "partially_correct": 0
         },
         "ranking miss": {
-          "count": 6,
+          "count": 5,
           "partially_correct": 1
         },
         "said not found": {
@@ -139,16 +139,16 @@
           "partially_correct": 0
         },
         "wrong page": {
-          "count": 5,
+          "count": 4,
           "partially_correct": 0
         },
         "misread": {
-          "count": 14,
-          "partially_correct": 6
+          "count": 10,
+          "partially_correct": 5
         }
       },
-      "retrieval_share": 0.2692,
-      "ranking_miss_in_fused_top10": 6,
+      "retrieval_share": 0.3,
+      "ranking_miss_in_fused_top10": 5,
       "coverage_when_read": {
         "correct": 1.0,
         "not_correct": 1.0
@@ -156,7 +156,7 @@
     },
     "v2_biomedical_lectures/en": {
       "questions": 160,
-      "not_correct": 38,
+      "not_correct": 29,
       "causes": {
         "failed reply": {
           "count": 0,
@@ -164,46 +164,46 @@
         },
         "visual miss": {
           "count": 4,
-          "partially_correct": 0
+          "partially_correct": 1
         },
         "ranking miss": {
-          "count": 4,
+          "count": 3,
           "partially_correct": 1
         },
         "said not found": {
-          "count": 1,
+          "count": 4,
           "partially_correct": 0
         },
         "wrong page": {
-          "count": 9,
-          "partially_correct": 2
+          "count": 4,
+          "partially_correct": 0
         },
         "misread": {
-          "count": 20,
-          "partially_correct": 12
+          "count": 14,
+          "partially_correct": 11
         }
       },
-      "retrieval_share": 0.2105,
-      "ranking_miss_in_fused_top10": 2,
+      "retrieval_share": 0.2414,
+      "ranking_miss_in_fused_top10": 1,
       "coverage_when_read": {
-        "correct": 0.8021,
-        "not_correct": 0.7511
+        "correct": 0.8023,
+        "not_correct": 0.7318
       }
     },
     "v2_biomedical_lectures/fr": {
       "questions": 160,
-      "not_correct": 39,
+      "not_correct": 31,
       "causes": {
         "failed reply": {
-          "count": 0,
+          "count": 1,
           "partially_correct": 0
         },
         "visual miss": {
           "count": 4,
-          "partially_correct": 0
+          "partially_correct": 1
         },
         "ranking miss": {
-          "count": 9,
+          "count": 7,
           "partially_correct": 1
         },
         "said not found": {
@@ -211,24 +211,24 @@
           "partially_correct": 0
         },
         "wrong page": {
-          "count": 7,
-          "partially_correct": 1
+          "count": 6,
+          "partially_correct": 2
         },
         "misread": {
-          "count": 18,
-          "partially_correct": 11
+          "count": 12,
+          "partially_correct": 8
         }
       },
-      "retrieval_share": 0.3333,
-      "ranking_miss_in_fused_top10": 7,
+      "retrieval_share": 0.3548,
+      "ranking_miss_in_fused_top10": 4,
       "coverage_when_read": {
-        "correct": 0.7835,
-        "not_correct": 0.7122
+        "correct": 0.7729,
+        "not_correct": 0.7561
       }
     },
     "v2_economics_reports/en": {
       "questions": 58,
-      "not_correct": 13,
+      "not_correct": 9,
       "causes": {
         "failed reply": {
           "count": 0,
@@ -243,31 +243,31 @@
           "partially_correct": 0
         },
         "said not found": {
-          "count": 1,
+          "count": 2,
           "partially_correct": 0
         },
         "wrong page": {
-          "count": 1,
-          "partially_correct": 1
+          "count": 0,
+          "partially_correct": 0
         },
         "misread": {
-          "count": 10,
-          "partially_correct": 9
+          "count": 6,
+          "partially_correct": 4
         }
       },
-      "retrieval_share": 0.0769,
+      "retrieval_share": 0.1111,
       "ranking_miss_in_fused_top10": 1,
       "coverage_when_read": {
-        "correct": 0.6919,
-        "not_correct": 0.5208
+        "correct": 0.6748,
+        "not_correct": 0.5354
       }
     },
     "v2_economics_reports/fr": {
       "questions": 58,
-      "not_correct": 11,
+      "not_correct": 10,
       "causes": {
         "failed reply": {
-          "count": 2,
+          "count": 1,
           "partially_correct": 0
         },
         "visual miss": {
@@ -276,34 +276,34 @@
         },
         "ranking miss": {
           "count": 2,
-          "partially_correct": 2
+          "partially_correct": 0
         },
         "said not found": {
-          "count": 0,
+          "count": 1,
           "partially_correct": 0
         },
         "wrong page": {
-          "count": 3,
-          "partially_correct": 2
+          "count": 2,
+          "partially_correct": 1
         },
         "misread": {
           "count": 4,
           "partially_correct": 3
         }
       },
-      "retrieval_share": 0.1818,
-      "ranking_miss_in_fused_top10": 1,
+      "retrieval_share": 0.2,
+      "ranking_miss_in_fused_top10": 2,
       "coverage_when_read": {
-        "correct": 0.6595,
-        "not_correct": 0.5481
+        "correct": 0.6515,
+        "not_correct": 0.5792
       }
     },
     "v2_esg_reports/en": {
       "questions": 57,
-      "not_correct": 21,
+      "not_correct": 17,
       "causes": {
         "failed reply": {
-          "count": 3,
+          "count": 0,
           "partially_correct": 0
         },
         "visual miss": {
@@ -311,15 +311,87 @@
           "partially_correct": 0
         },
         "ranking miss": {
-          "count": 7,
-          "partially_correct": 1
+          "count": 5,
+          "partially_correct": 0
         },
         "said not found": {
           "count": 1,
           "partially_correct": 0
         },
         "wrong page": {
+          "count": 2,
+          "partially_correct": 0
+        },
+        "misread": {
+          "count": 8,
+          "partially_correct": 4
+        }
+      },
+      "retrieval_share": 0.3529,
+      "ranking_miss_in_fused_top10": 4,
+      "coverage_when_read": {
+        "correct": 0.8294,
+        "not_correct": 0.7197
+      }
+    },
+    "v2_esg_reports/fr": {
+      "questions": 57,
+      "not_correct": 15,
+      "causes": {
+        "failed reply": {
+          "count": 1,
+          "partially_correct": 0
+        },
+        "visual miss": {
+          "count": 2,
+          "partially_correct": 0
+        },
+        "ranking miss": {
+          "count": 4,
+          "partially_correct": 0
+        },
+        "said not found": {
+          "count": 1,
+          "partially_correct": 0
+        },
+        "wrong page": {
+          "count": 3,
+          "partially_correct": 0
+        },
+        "misread": {
+          "count": 4,
+          "partially_correct": 3
+        }
+      },
+      "retrieval_share": 0.4,
+      "ranking_miss_in_fused_top10": 3,
+      "coverage_when_read": {
+        "correct": 0.7902,
+        "not_correct": 0.7741
+      }
+    },
+    "v2_esg_reports_human/en": {
+      "questions": 52,
+      "not_correct": 17,
+      "causes": {
+        "failed reply": {
+          "count": 1,
+          "partially_correct": 0
+        },
+        "visual miss": {
+          "count": 1,
+          "partially_correct": 0
+        },
+        "ranking miss": {
           "count": 0,
+          "partially_correct": 0
+        },
+        "said not found": {
+          "count": 4,
+          "partially_correct": 0
+        },
+        "wrong page": {
+          "count": 2,
           "partially_correct": 0
         },
         "misread": {
@@ -327,83 +399,11 @@
           "partially_correct": 3
         }
       },
-      "retrieval_share": 0.381,
-      "ranking_miss_in_fused_top10": 6,
-      "coverage_when_read": {
-        "correct": 0.813,
-        "not_correct": 0.7821
-      }
-    },
-    "v2_esg_reports/fr": {
-      "questions": 57,
-      "not_correct": 27,
-      "causes": {
-        "failed reply": {
-          "count": 0,
-          "partially_correct": 0
-        },
-        "visual miss": {
-          "count": 2,
-          "partially_correct": 1
-        },
-        "ranking miss": {
-          "count": 5,
-          "partially_correct": 1
-        },
-        "said not found": {
-          "count": 0,
-          "partially_correct": 0
-        },
-        "wrong page": {
-          "count": 2,
-          "partially_correct": 0
-        },
-        "misread": {
-          "count": 18,
-          "partially_correct": 13
-        }
-      },
-      "retrieval_share": 0.2593,
-      "ranking_miss_in_fused_top10": 3,
-      "coverage_when_read": {
-        "correct": 0.7889,
-        "not_correct": 0.785
-      }
-    },
-    "v2_esg_reports_human/en": {
-      "questions": 52,
-      "not_correct": 21,
-      "causes": {
-        "failed reply": {
-          "count": 0,
-          "partially_correct": 0
-        },
-        "visual miss": {
-          "count": 1,
-          "partially_correct": 0
-        },
-        "ranking miss": {
-          "count": 0,
-          "partially_correct": 0
-        },
-        "said not found": {
-          "count": 2,
-          "partially_correct": 0
-        },
-        "wrong page": {
-          "count": 4,
-          "partially_correct": 2
-        },
-        "misread": {
-          "count": 14,
-          "partially_correct": 7
-        }
-      },
-      "retrieval_share": 0.0476,
+      "retrieval_share": 0.0588,
       "ranking_miss_in_fused_top10": 0,
       "coverage_when_read": {
-        "correct": 0.8339,
-        "not_correct": 0.8533
+        "correct": 0.83,
+        "not_correct": 0.8667
       }
     }
   }

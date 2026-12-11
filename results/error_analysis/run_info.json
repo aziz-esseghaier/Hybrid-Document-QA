@@ -1,6 +1,6 @@
 {
-  "started_at": "2026-12-09T17:26:05+00:00",
-  "git_commit": "36afef6d46089966a1e2fe8398d52b508b83cedc",
+  "started_at": "2026-12-11T14:38:13+00:00",
+  "git_commit": "143380707fb87712fbaaa2d3fe2cbaf6e932a957",
   "git_dirty": false,
   "seed": null,
   "python": "3.12.4",
@@ -9,7 +9,7 @@
     "NVIDIA GeForce MX450"
   ],
   "judge": "gemma4_31b",
-  "setting": "5x1280",
+  "setting": "5x1280-complete-max1024",
   "datasets": [
     "v1_shiftproject",
     "v2_biomedical_lectures",
