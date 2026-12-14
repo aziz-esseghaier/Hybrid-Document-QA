@@ -223,8 +223,28 @@ def image_view(image: Image.Image, size: int = 128, contrast: int = 40) -> PageV
     return PageView(float(ink.mean()), np.asarray(gray.resize((size, size), Image.BOX)))
 
 
+def _page_view_or_none(data: bytes, size: int) -> PageView | None:
+    """Same as `page_view`, but None if the image can't be read.
+
+    Args:
+        data (bytes): Encoded image.
+        size (int): Output side in pixels.
+
+    Returns:
+        PageView | None: View, or None.
+    """
+    try:
+        return page_view(data, size)
+    except (OSError, SyntaxError, ValueError, Image.DecompressionBombError):  # what Pillow raises for bad images
+        return None
+
+
 def page_views(
-    images: Iterable[tuple[str, bytes]], size: int = 128, workers: int | None = None, batch_size: int = 64
+    images: Iterable[tuple[str, bytes]],
+    size: int = 128,
+    workers: int | None = None,
+    batch_size: int = 64,
+    skip_unreadable: bool = False,
 ) -> dict[str, PageView]:
     """Compute `page_view` for many pages in parallel.
 
@@ -233,11 +253,13 @@ def page_views(
         size (int): Output side in pixels.
         workers (int | None): Processes; None = all cores, 1 = in-process.
         batch_size (int): Images in memory at once.
+        skip_unreadable (bool): Leave out images that can't be read, instead of raising.
 
     Returns:
         dict[str, PageView]: View per page id.
     """
-    return dict(_map_images(partial(page_view, size=size), images, workers, batch_size))
+    view = partial(_page_view_or_none if skip_unreadable else page_view, size=size)
+    return {page_id: v for page_id, v in _map_images(view, images, workers, batch_size) if v is not None}
 
 
 def pixel_correlation(a: np.ndarray, b: np.ndarray) -> float:

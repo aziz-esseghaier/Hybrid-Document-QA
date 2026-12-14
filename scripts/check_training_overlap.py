@@ -5,11 +5,11 @@ Usage:
 
 Needs every dev and test dataset (download_data.py), no GPU. Compares every VDR page with every dev and test page by
 pixel correlation, one VDR file at a time: download, compare, delete. Files already compared in this session are
-skipped. Dev pages are compared with test pages the same way.
+skipped. Dev pages are compared with test pages the same way. VDR images that can't be read are skipped and listed.
 
 Writes to <RESULTS_ROOT>/<name>/: summary.json, excluded_documents.csv (VDR documents with a matching page, to leave
-out of training), matches.csv, dev_test_matches.csv, config.yaml, run_info.json, and side-by-side images for review in
-artifacts/. Ids and statistics only, no document text.
+out of training), unreadable_pages.csv (VDR pages to leave out too), matches.csv, dev_test_matches.csv, config.yaml,
+run_info.json, and side-by-side images for review in artifacts/. Ids and statistics only, no document text.
 """
 
 from __future__ import annotations
@@ -35,6 +35,8 @@ from doc_qa.evaluation.overlap import find_pixel_matches, non_blank_rows, page_v
 from doc_qa.evaluation.vidore import iter_page_images, load_benchmarks
 
 Pair = tuple[str, str, float]  # (page id, dev or test page id, correlation)
+
+MAX_UNREADABLE_SHARE = 0.01  # above this in one file, the reader is at fault, not a few bad images
 
 
 # ---------------------------------------------------------------- VDR files
@@ -103,9 +105,18 @@ def compare_file(
         image_dir (Path): Where the images of the similar pages go, named by page id.
 
     Returns:
-        dict[str, Any]: "pages" (one record per page) and "pairs" (correlation >= near_miss_correlation).
+        dict[str, Any]: "pages" (one record per page), "pairs" (correlation >= near_miss_correlation) and
+            "unreadable" (pages whose image can't be read, not compared).
     """
-    views = page_views(iter_training_images(path), cfg["verify_size"], cfg["workers"])
+    views = page_views(iter_training_images(path), cfg["verify_size"], cfg["workers"], skip_unreadable=True)
+    records = pq.read_table(path, columns=["id", "query"]).to_pylist()
+    bad = {r["id"] for r in records} - views.keys()
+    unreadable = [
+        {"page_id": page_id, "language": language, "bytes": len(data), "first_bytes": data[:16].hex()}
+        for page_id, data in (iter_training_images(path, bad) if bad else ())
+    ]
+    if len(unreadable) > MAX_UNREADABLE_SHARE * len(records):
+        raise SystemExit(f"{path.name}: {len(unreadable)} of {len(records)} images can't be read, e.g. {unreadable[:3]}")
     rows = non_blank_rows(views, cfg["min_ink_share"])
     pairs = [p for reference in references for p in find_pixel_matches(rows, reference, cfg["near_miss_correlation"])]
 
@@ -117,10 +128,11 @@ def compare_file(
 
     not_blank = set(rows[0])
     pages = [
-        {"page_id": r["id"], "language": language, "query": bool(r["query"]), "blank": r["id"] not in not_blank}
-        for r in pq.read_table(path, columns=["id", "query"]).to_pylist()
+        {"page_id": r["id"], "language": language, "query": bool(r["query"]),
+         "blank": r["id"] in views and r["id"] not in not_blank}
+        for r in records
     ]
-    return {"pages": pages, "pairs": pairs}
+    return {"pages": pages, "pairs": pairs, "unreadable": unreadable}
 
 
 # ---------------------------------------------------------------- results
@@ -161,13 +173,18 @@ def excluded_documents(
 
 
 def summarize_training(
-    pages: list[dict[str, Any]], pairs: list[Pair], excluded: set[str], min_correlation: float
+    pages: list[dict[str, Any]],
+    pairs: list[Pair],
+    unreadable: list[dict[str, Any]],
+    excluded: set[str],
+    min_correlation: float,
 ) -> dict[str, dict[str, int]]:
     """Count the VDR pages, matches and exclusions of each language.
 
     Args:
         pages (list[dict[str, Any]]): VDR page records.
         pairs (list[Pair]): Similar pairs.
+        unreadable (list[dict[str, Any]]): Pages whose image can't be read.
         excluded (set[str]): Excluded documents.
         min_correlation (float): Min correlation of a match.
 
@@ -185,6 +202,7 @@ def summarize_training(
         summary[language] = {
             "pages": len(own),
             "blank_pages": sum(p["blank"] for p in own),
+            "unreadable_pages": sum(p["language"] == language for p in unreadable),
             "documents": len({document_of(p["page_id"]) for p in own}),
             "queries": sum(p["query"] for p in own),
             "matched_pages": sum(s >= min_correlation for s in scores),
@@ -330,6 +348,7 @@ def main() -> None:
     cache_dir = settings.data_root / "derived" / cfg["name"] / key
     pages: list[dict[str, Any]] = []
     pairs: list[Pair] = []
+    unreadable: list[dict[str, Any]] = []
     for n, (language, name) in enumerate(todo, 1):
         done = cache_dir / f"{name.replace('/', '-')}.json"
         if not done.exists():
@@ -345,10 +364,12 @@ def main() -> None:
             partial.replace(done)  # a file cut off mid-write never counts as done
             path.unlink()
             print(f"[{n}/{len(todo)}] {name}: {len(result['pages'])} pages, {len(result['pairs'])} similar pairs, "
+                  f"{len(result['unreadable'])} unreadable images, "
                   f"download {downloaded - start:.0f} s, comparison {time.monotonic() - downloaded:.0f} s", flush=True)
         result = json.loads(done.read_text(encoding="utf-8"))
         pages += result["pages"]
         pairs += [tuple(p) for p in result["pairs"]]
+        unreadable += result.get("unreadable", [])
 
     # 3. Results.
     matches = [p for p in pairs if p[2] >= threshold]
@@ -357,7 +378,7 @@ def main() -> None:
     found, not_blank = {target for _, target, _ in matches}, {*dev[0], *test[0]}
     summary = {
         "files_compared": {lang: f"{len(names[: args.max_files])}/{len(names)}" for lang, names in files.items()},
-        "training": summarize_training(pages, pairs, {r["document"] for r in excluded}, threshold),
+        "training": summarize_training(pages, pairs, unreadable, {r["document"] for r in excluded}, threshold),
         "benchmarks": {b.name: summarize_benchmark(b, found, not_blank) for b in benches},
         "dev_vs_test": {
             "matched_dev_pages": len(same := {a for a, _, c in dev_test_pairs if c >= threshold}),
@@ -365,6 +386,7 @@ def main() -> None:
         },
     }
     write_csv(out_dir / "excluded_documents.csv", excluded)
+    write_csv(out_dir / "unreadable_pages.csv", unreadable)
     write_csv(out_dir / "matches.csv", pair_rows(pairs, threshold, "training_page"))
     write_csv(out_dir / "dev_test_matches.csv", pair_rows(dev_test_pairs, threshold, "dev_page"))
     (out_dir / "summary.json").write_text(json.dumps(summary, indent=2), encoding="utf-8")

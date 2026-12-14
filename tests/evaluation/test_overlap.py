@@ -4,6 +4,7 @@ import io
 import random
 
 import numpy as np
+import pytest
 from PIL import Image, ImageDraw, ImageFont
 
 from doc_qa.core.schemas import Document
@@ -158,6 +159,15 @@ def test_page_views_in_parallel_match_serial():
         assert parallel[page_id].ink_share == view.ink_share
         np.testing.assert_array_equal(parallel[page_id].pixels, view.pixels)
         assert view.pixels.shape == (64, 64)
+
+
+def test_page_views_raise_or_skip_unreadable_images():
+    good = encode(make_text_page(1))
+    images = [("p/good", good), ("p/empty", b""), ("p/text", b"not an image"), ("p/cut", good[: len(good) // 2])]
+    with pytest.raises(OSError):
+        page_views(images, workers=1)
+    assert list(page_views(images, workers=1, skip_unreadable=True)) == ["p/good"]
+    assert list(page_views(images, workers=2, skip_unreadable=True)) == ["p/good"]
 
 
 def test_best_matches_finds_rerendered_pages():

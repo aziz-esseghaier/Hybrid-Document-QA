@@ -94,6 +94,7 @@ def run(tmp_path, monkeypatch):
         check.main()
         return tmp_path / "results" / "training_overlap"
 
+    start.remote = remote
     start.downloads = downloads
     start.raw = tmp_path / "data" / "raw" / "vdr"
     return start
@@ -117,7 +118,7 @@ def test_matching_documents_are_excluded_whole(run):
     summary = json.loads((out / "summary.json").read_text(encoding="utf-8"))
     assert summary["files_compared"] == {"fr": "2/2", "en": "1/1"}
     assert summary["training"]["fr"] == {
-        "pages": 4, "blank_pages": 1, "documents": 2, "queries": 3, "matched_pages": 1, "near_miss_pages": 0,
+        "pages": 4, "blank_pages": 1, "unreadable_pages": 0, "documents": 2, "queries": 3, "matched_pages": 1, "near_miss_pages": 0,
         "excluded_documents": 1, "excluded_pages": 2, "excluded_queries": 2,
     }
     dev = summary["benchmarks"]["dev_set"]
@@ -126,6 +127,23 @@ def test_matching_documents_are_excluded_whole(run):
     assert summary["dev_vs_test"] == {"matched_dev_pages": 0, "near_miss_dev_pages": 0}
     assert len(list((out / "artifacts" / "training_confirmed").glob("*.jpg"))) == 2
     assert not list(run.raw.rglob("*.parquet"))  # each file is deleted once compared
+
+
+def test_unreadable_training_images_are_skipped_and_listed(run, monkeypatch):
+    monkeypatch.setattr(check, "MAX_UNREADABLE_SHARE", 0.5)
+    run.remote["fr/train-00000-of-00002.parquet"][2][0] = b"not an image"  # fr_0 of document A
+    out = run()
+    assert read_csv(out / "unreadable_pages.csv") == [
+        {"page_id": f"fr_0_{DOC_A}", "language": "fr", "bytes": "12", "first_bytes": b"not an image".hex()}
+    ]
+    french = json.loads((out / "summary.json").read_text(encoding="utf-8"))["training"]["fr"]
+    assert (french["pages"], french["unreadable_pages"], french["blank_pages"], french["matched_pages"]) == (4, 1, 1, 1)
+
+
+def test_many_unreadable_training_images_stop_the_run(run):
+    run.remote["fr/train-00000-of-00002.parquet"][2][0] = b""
+    with pytest.raises(SystemExit, match="1 of 3 images can't be read"):
+        run()
 
 
 def test_compared_files_are_not_downloaded_again(run):
