@@ -12,11 +12,13 @@ from doc_qa.evaluation.overlap import (
     best_matches,
     find_exact_matches,
     find_phash_matches,
+    find_pixel_matches,
     find_title_matches,
     hash_image_bytes,
     hash_pages,
     image_view,
     load_hashes,
+    non_blank_rows,
     normalize_title,
     page_view,
     page_views,
@@ -170,6 +172,20 @@ def test_best_matches_finds_rerendered_pages():
     assert [matches[s][0] for s in ("ds/0", "ds/2")] == ["pdf#0", "pdf#2"]
     for _, correlation, runner_up in matches.values():
         assert correlation >= 0.9 > runner_up
+
+
+def test_find_pixel_matches_keeps_every_similar_pair():
+    pages = [make_text_page(i) for i in range(3)]
+    sources = {f"vdr/{i}": page_view(rerender(p, 0.7, border=30)) for i, p in enumerate(pages)}
+    sources["vdr/blank"] = page_view(encode(make_blank_page("3")))
+    targets = {"dev/1": page_view(encode(pages[1])), "dev/1-copy": page_view(encode(pages[1])),
+               "dev/blank": page_view(encode(make_blank_page("3")))}
+
+    rows = [non_blank_rows(views, min_ink_share=0.01) for views in (sources, targets)]
+    assert rows[0][0] == ["vdr/0", "vdr/1", "vdr/2"]  # blank pages are skipped
+    pairs = find_pixel_matches(*rows, min_correlation=0.9, chunk_size=2)
+    assert [p[:2] for p in pairs] == [("vdr/1", "dev/1"), ("vdr/1", "dev/1-copy")]
+    assert find_pixel_matches(rows[0], non_blank_rows({}, 0.01), 0.9) == []
 
 
 def test_title_matching():

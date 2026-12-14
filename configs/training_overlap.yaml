@@ -1,0 +1,20 @@
+# Training pages (VDR) vs dev (ViDoRe V1/V2) and test (ViDoRe V3) pages.
+name: training_overlap
+datasets_config: configs/datasets.yaml
+
+training:
+  repo: llamaindex/vdr-multilingual-train
+  revision: 6b92b5cae23d44509f1e05d7062befe5ec77f7c9
+  languages: [fr, en]
+
+# Pixel comparison, same settings as configs/bridge.yaml, where it matched 870 pages rendered by two different tools
+min_ink_share: 0.01          # pages below are treated as blank and not compared
+verify_size: 128             # content box resized to verify_size x verify_size
+min_pixel_correlation: 0.9   # same page if correlation >= this
+near_miss_correlation: 0.8   # pairs between this and min_pixel_correlation are saved for review
+
+# Review images
+max_pair_images: 200         # confirmed pairs, least certain first
+max_rejected_images: 50      # near misses, closest to the threshold first
+
+workers: null                # image processes; null = all cores

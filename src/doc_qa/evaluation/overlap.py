@@ -322,6 +322,49 @@ def best_matches(
     return matches
 
 
+def non_blank_rows(views: dict[str, PageView], min_ink_share: float) -> tuple[list[str], np.ndarray]:
+    """Prepare pages for `find_pixel_matches`, without the nearly blank ones.
+
+    Args:
+        views (dict[str, PageView]): Same-size views, by page id.
+        min_ink_share (float): Pages below this are treated as blank.
+
+    Returns:
+        tuple[list[str], np.ndarray]: Page ids and their rows, (pages, size * size) float32.
+    """
+    ids = [k for k, v in views.items() if v.ink_share >= min_ink_share]
+    return ids, _unit_rows([views[k] for k in ids]) if ids else np.empty((0, 0), dtype=np.float32)
+
+
+def find_pixel_matches(
+    sources: tuple[list[str], np.ndarray],
+    targets: tuple[list[str], np.ndarray],
+    min_correlation: float,
+    chunk_size: int = 512,
+) -> list[tuple[str, str, float]]:
+    """Compare every source page with every target page and keep the similar pairs.
+
+    Args:
+        sources (tuple[list[str], np.ndarray]): Output of `non_blank_rows`.
+        targets (tuple[list[str], np.ndarray]): Output of `non_blank_rows`, with the same view size.
+        min_correlation (float): Min pixel correlation to keep a pair.
+        chunk_size (int): Source pages compared per block.
+
+    Returns:
+        list[tuple[str, str, float]]: (source page id, target page id, correlation).
+    """
+    source_ids, source_rows = sources
+    target_ids, target_rows = targets
+    if not source_ids or not target_ids:
+        return []
+    pairs = []
+    for start in range(0, len(source_ids), chunk_size):
+        correlation = source_rows[start : start + chunk_size] @ target_rows.T
+        for i, j in zip(*np.nonzero(correlation >= min_correlation)):
+            pairs.append((source_ids[start + i], target_ids[j], round(float(correlation[i, j]), 4)))
+    return pairs
+
+
 # ---------------------------------------------------------------- document matching
 
 

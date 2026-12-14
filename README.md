@@ -69,7 +69,10 @@ The commands below use the ESG reports. Any dataset key from `configs/datasets.y
 !python scripts/download_data.py --only v2_esg_reports   # without --only: every dev and test dataset
 !python scripts/export_qrels.py                          # relevance judgments for the local analyses
 !python scripts/check_overlap.py                         # needs every dataset; checks that no dev page is in the test set
+!python scripts/check_training_overlap.py                # needs every dataset; looks for dev and test pages in the training pages
 ```
+
+`check_training_overlap.py` compares the pixels of every French and English page of the VDR training set with every dev and test page. It downloads about 40 GB, one file at a time, and needs no GPU. `results/training_overlap/excluded_documents.csv` lists the VDR documents to leave out of training. `--max-files 1` tries one file per language.
 
 ### Page text
 
