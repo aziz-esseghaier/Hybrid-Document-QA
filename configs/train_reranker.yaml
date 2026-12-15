@@ -1,0 +1,32 @@
+# LoRA fine-tuning of the text reranker.
+name: reranker_lora           # results folder, W&B run and private Hub repo; a new name starts a new run
+data: derived/training/reranker   # under DATA_ROOT: pages.jsonl, train.jsonl, validation.jsonl
+
+# Model and prompt, same as configs/rerank_tomoro_top20.yaml
+model: Qwen/Qwen3-Reranker-4B
+revision: 22e683669bc0f0bd69640a1354a6d0aebcfeede5
+dtype: float16                # T4 has no bf16
+attn_implementation: sdpa_repeat_kv  # same as sdpa, but never falls back to the math kernel, which needs more memory
+instruction: Given a question, judge whether this document page contains the information that answers it
+max_tokens: 2048              # 4,096 in the pipeline; training needs more memory, and over 90% of dev pages fit
+
+# Pages ranked per question, next to the right one
+train_negatives: 3
+validation_negatives: 7
+
+lora:
+  r: 16
+  lora_alpha: 32
+  lora_dropout: 0.05
+  target_modules: [q_proj, k_proj, v_proj, o_proj, gate_proj, up_proj, down_proj]
+
+epochs: 1
+learning_rate: 1.0e-4
+warmup_share: 0.05            # share of the steps
+questions_per_step: 16        # over all GPUs
+eval_steps: 100               # steps between validations
+save_steps: 50                # steps between checkpoints, each uploaded to the Hub
+seed: 0
+
+push_to_hub: true
+wandb_project: doc-qa         # null turns W&B off

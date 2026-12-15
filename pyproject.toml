@@ -30,6 +30,8 @@ dependencies = [
 dev = ["pytest>=7.4"]
 # Model inference; preinstalled on Kaggle.
 gpu = ["datasets>=3.0", "sentence-transformers>=5.0", "torch>=2.4", "transformers>=4.57.2"]
+# Fine-tuning, on top of gpu; preinstalled on Kaggle.
+train = ["peft>=0.21", "transformers>=5.20", "wandb>=0.28"]
 
 [tool.setuptools.packages.find]
 where = ["src"]

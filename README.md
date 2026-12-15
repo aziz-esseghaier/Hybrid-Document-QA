@@ -182,6 +182,28 @@ python scripts/final_report.py
 
 `final_report.py` writes `results/final_report/report.md`. It puts the test scores next to dev and the ViDoRe V3 paper, and compares our visual retrieval with the retriever's model card.
 
+### Fine-tuning the reranker
+
+`train_reranker.py` trains LoRA layers on Qwen3-Reranker-4B with both GPUs. For each question, the loss pushes the score of the right page above the scores of 3 wrong ones. It reads `pages.jsonl`, `train.jsonl` and `validation.jsonl` from `derived/training/reranker/` in the data folder; the top of the script lists their fields.
+
+```python
+%env PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True
+!torchrun --nproc_per_node 2 scripts/train_reranker.py --trial   # 10 steps on the longest pages: memory and speed
+!torchrun --nproc_per_node 2 scripts/train_reranker.py
+```
+
+Checkpoints go to a private Hugging Face repo, so `HF_TOKEN` needs write access. If a session ends early, run the same command again and it continues from the last checkpoint. `results/reranker_lora/summary.json` has the validation scores before and after training.
+
+To follow the training on Weights & Biases, set `WANDB_API_KEY`. Locally it goes in `.env`. On Kaggle, add it as a secret and run this cell before the training:
+
+```python
+import os
+from kaggle_secrets import UserSecretsClient
+os.environ["WANDB_API_KEY"] = UserSecretsClient().get_secret("WANDB_API_KEY")
+```
+
+Without a key, the training runs without W&B.
+
 ### Demo
 
 ```

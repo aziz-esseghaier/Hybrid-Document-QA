@@ -16,7 +16,8 @@ def test_kaggle_pins_satisfy_the_package_ranges():
             name, version = line.split("==")
             pins[canonicalize_name(name)] = version.strip()
     project = tomllib.loads((ROOT / "pyproject.toml").read_text(encoding="utf-8"))["project"]
-    ranges = [Requirement(dep) for dep in project["dependencies"] + project["optional-dependencies"]["gpu"]]
+    extras = project["optional-dependencies"]
+    ranges = [Requirement(dep) for dep in project["dependencies"] + extras["gpu"] + extras["train"]]
     for req in ranges:
         name = canonicalize_name(req.name)
         assert name in pins, f"{req.name} is not pinned in requirements-kaggle.txt"
