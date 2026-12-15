@@ -1,0 +1,178 @@
+{
+  "files_compared": {
+    "fr": "20/20",
+    "en": "19/19"
+  },
+  "training": {
+    "fr": {
+      "pages": 99797,
+      "blank_pages": 325,
+      "unreadable_pages": 1,
+      "documents": 11132,
+      "queries": 55270,
+      "matched_pages": 191,
+      "near_miss_pages": 1284,
+      "excluded_documents": 82,
+      "excluded_pages": 1303,
+      "excluded_queries": 720
+    },
+    "en": {
+      "pages": 94225,
+      "blank_pages": 275,
+      "unreadable_pages": 0,
+      "documents": 8102,
+      "queries": 53512,
+      "matched_pages": 182,
+      "near_miss_pages": 1546,
+      "excluded_documents": 98,
+      "excluded_pages": 1946,
+      "excluded_queries": 1094
+    }
+  },
+  "benchmarks": {
+    "v3_computer_science": {
+      "role": "test",
+      "pages": 1360,
+      "blank_pages": 27,
+      "documents": 2,
+      "queries": 430,
+      "pages_in_training": 16,
+      "documents_in_training": 2,
+      "queries_with_relevant_page_in_training": 4
+    },
+    "v3_energy": {
+      "role": "test",
+      "pages": 2225,
+      "blank_pages": 69,
+      "documents": 41,
+      "queries": 616,
+      "pages_in_training": 46,
+      "documents_in_training": 5,
+      "queries_with_relevant_page_in_training": 14
+    },
+    "v3_finance_en": {
+      "role": "test",
+      "pages": 2942,
+      "blank_pages": 99,
+      "documents": 6,
+      "queries": 618,
+      "pages_in_training": 0,
+      "documents_in_training": 0,
+      "queries_with_relevant_page_in_training": 0
+    },
+    "v3_finance_fr": {
+      "role": "test",
+      "pages": 2384,
+      "blank_pages": 67,
+      "documents": 5,
+      "queries": 640,
+      "pages_in_training": 14,
+      "documents_in_training": 1,
+      "queries_with_relevant_page_in_training": 8
+    },
+    "v3_hr": {
+      "role": "test",
+      "pages": 1110,
+      "blank_pages": 30,
+      "documents": 14,
+      "queries": 636,
+      "pages_in_training": 10,
+      "documents_in_training": 10,
+      "queries_with_relevant_page_in_training": 0
+    },
+    "v3_industrial": {
+      "role": "test",
+      "pages": 5244,
+      "blank_pages": 308,
+      "documents": 27,
+      "queries": 566,
+      "pages_in_training": 0,
+      "documents_in_training": 0,
+      "queries_with_relevant_page_in_training": 0
+    },
+    "v3_pharmaceuticals": {
+      "role": "test",
+      "pages": 2313,
+      "blank_pages": 6,
+      "documents": 52,
+      "queries": 728,
+      "pages_in_training": 2,
+      "documents_in_training": 2,
+      "queries_with_relevant_page_in_training": 0
+    },
+    "v3_physics": {
+      "role": "test",
+      "pages": 1674,
+      "blank_pages": 0,
+      "documents": 42,
+      "queries": 604,
+      "pages_in_training": 0,
+      "documents_in_training": 0,
+      "queries_with_relevant_page_in_training": 0
+    },
+    "v2_esg_reports": {
+      "role": "dev",
+      "pages": 1538,
+      "blank_pages": 11,
+      "documents": 30,
+      "queries": 114,
+      "pages_in_training": 18,
+      "documents_in_training": 6,
+      "queries_with_relevant_page_in_training": 6
+    },
+    "v2_esg_reports_human": {
+      "role": "dev",
+      "pages": 1538,
+      "blank_pages": 11,
+      "documents": 30,
+      "queries": 52,
+      "pages_in_training": 18,
+      "documents_in_training": 6,
+      "queries_with_relevant_page_in_training": 1
+    },
+    "v2_economics_reports": {
+      "role": "dev",
+      "pages": 452,
+      "blank_pages": 33,
+      "documents": 5,
+      "queries": 116,
+      "pages_in_training": 5,
+      "documents_in_training": 2,
+      "queries_with_relevant_page_in_training": 26
+    },
+    "v2_biomedical_lectures": {
+      "role": "dev",
+      "pages": 1016,
+      "blank_pages": 47,
+      "documents": 27,
+      "queries": 320,
+      "pages_in_training": 0,
+      "documents_in_training": 0,
+      "queries_with_relevant_page_in_training": 0
+    },
+    "v1_shiftproject": {
+      "role": "dev",
+      "pages": 1000,
+      "blank_pages": 10,
+      "documents": 5,
+      "queries": 100,
+      "pages_in_training": 78,
+      "documents_in_training": 2,
+      "queries_with_relevant_page_in_training": 2
+    },
+    "v1_tabfquad": {
+      "role": "dev",
+      "pages": 70,
+      "blank_pages": 0,
+      "documents": 70,
+      "queries": 280,
+      "pages_in_training": 0,
+      "documents_in_training": 0,
+      "queries_with_relevant_page_in_training": 0
+    }
+  },
+  "dev_vs_test": {
+    "matched_dev_pages": 15,
+    "near_miss_dev_pages": 43
+  }
+}

@@ -1,0 +1,15 @@
+name: training_overlap
+datasets_config: configs/datasets.yaml
+training:
+  repo: llamaindex/vdr-multilingual-train
+  revision: 6b92b5cae23d44509f1e05d7062befe5ec77f7c9
+  languages:
+  - fr
+  - en
+min_ink_share: 0.01
+verify_size: 128
+min_pixel_correlation: 0.9
+near_miss_correlation: 0.8
+max_pair_images: 200
+max_rejected_images: 50
+workers: null
