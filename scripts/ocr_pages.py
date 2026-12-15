@@ -1,7 +1,11 @@
 """OCR a dataset's page images with PaddleOCR-VL, one worker per GPU. Resumable.
 
 Usage:
-    python scripts/ocr_pages.py --dataset v2_esg_reports [--limit 20] [--workers 2]
+    python scripts/ocr_pages.py --dataset v2_esg_reports [--limit 20] [--workers 2] [--hours 10]
+    python scripts/ocr_pages.py --dataset NAME --images DIR
+
+--images reads the images of a folder instead, named <page id>.jpg or .png. --hours stops starting new pages after
+that time, to leave the session time to save the text.
 
 Writes <DATA_ROOT>/derived/ocr/<dataset>/shard*.jsonl ({page_id, text, seconds}) and
 <RESULTS_ROOT>/ocr/<dataset>/: config.yaml, run_info.json, summary.json.
@@ -25,6 +29,8 @@ from doc_qa.core.schemas import Benchmark
 from doc_qa.evaluation.vidore import iter_page_images, load_benchmark
 from doc_qa.ingest.ocr import load_pipeline, ocr_images
 
+IMAGE_SUFFIXES = (".jpg", ".png")
+
 
 def select_pages(page_ids: list[str], limit: int | None) -> list[str]:
     """Return all page ids, or `limit` of them spread evenly, in sorted order.
@@ -41,6 +47,18 @@ def select_pages(page_ids: list[str], limit: int | None) -> list[str]:
         return ids
     step = len(ids) / limit
     return [ids[int(i * step)] for i in range(limit)]
+
+
+def image_files(folder: Path) -> dict[str, Path]:
+    """List the page images of a folder.
+
+    Args:
+        folder (Path): Folder of <page id>.jpg or .png files.
+
+    Returns:
+        dict[str, Path]: Image file per page id.
+    """
+    return {p.stem: p for p in sorted(folder.iterdir()) if p.suffix in IMAGE_SUFFIXES}
 
 
 def load(dataset: str, cfg: dict[str, Any]) -> tuple[Benchmark, dict[str, Any]]:
@@ -66,9 +84,15 @@ def run_worker(args: argparse.Namespace, cfg: dict[str, Any], out_dir: Path) -> 
         out_dir (Path): Shard folder.
     """
     tag = f"[worker {args.worker_index}]"
-    bench, _ = load(args.dataset, cfg)
+    deadline = time.monotonic() + 3600 * args.hours if args.hours else None
+    if args.images:
+        files = image_files(args.images)
+        page_ids, read = list(files), lambda ids: ((p, files[p].read_bytes()) for p in ids)
+    else:
+        bench, _ = load(args.dataset, cfg)
+        page_ids, read = list(bench.pages), lambda ids: iter_page_images(bench, ids)
     done = {r["page_id"] for r in read_jsonl(out_dir.glob("shard*.jsonl"))}
-    mine = select_pages(list(bench.pages), args.limit)[args.worker_index :: args.num_workers]
+    mine = select_pages(page_ids, args.limit)[args.worker_index :: args.num_workers]
     todo = [p for p in mine if p not in done]
     print(f"{tag} {len(todo)} pages to OCR, {len(mine) - len(todo)} already done", flush=True)
     if not todo:
@@ -77,7 +101,10 @@ def run_worker(args: argparse.Namespace, cfg: dict[str, Any], out_dir: Path) -> 
     pipeline = load_pipeline(cfg["pipeline_version"], "gpu:0" if gpu_names() else "cpu", **cfg["pipeline_options"])
     shard = out_dir / f"shard{args.worker_index}.jsonl"
     count = 0
-    for batch in batched(iter_page_images(bench, todo), cfg["batch_size"]):
+    for batch in batched(read(todo), cfg["batch_size"]):
+        if deadline and time.monotonic() > deadline:
+            print(f"{tag} --hours reached, stopping at {count}/{len(todo)}", flush=True)
+            break
         start = time.perf_counter()
         texts = ocr_images(pipeline, [data for _, data in batch], **cfg["predict_options"])
         seconds = (time.perf_counter() - start) / len(batch)
@@ -118,6 +145,8 @@ def main() -> None:
     parser.add_argument("--dataset", required=True)
     parser.add_argument("--limit", type=int, help="OCR only this many pages, spread over the dataset.")
     parser.add_argument("--workers", type=int, help="Default: number of GPUs (1 on CPU).")
+    parser.add_argument("--images", type=Path, help="OCR the images of this folder instead of a dataset's.")
+    parser.add_argument("--hours", type=float, help="Start no new page after this many hours.")
     parser.add_argument("--worker-index", type=int, help=argparse.SUPPRESS)
     parser.add_argument("--num-workers", type=int, help=argparse.SUPPRESS)
     args = parser.parse_args()
@@ -129,19 +158,25 @@ def main() -> None:
         run_worker(args, cfg, out_dir)
         return
 
-    bench, spec = load(args.dataset, cfg)
+    if args.images:
+        page_ids, extra = set(image_files(args.images)), None
+    else:
+        bench, spec = load(args.dataset, cfg)
+        page_ids, extra = set(bench.pages), {"dataset": {"repo": spec["repo"], "revision": spec["revision"]}}
     results_dir = settings.results_root / "ocr" / args.dataset
-    write_run_info(results_dir, extra={"dataset": {"repo": spec["repo"], "revision": spec["revision"]}})
+    write_run_info(results_dir, extra=extra)
     (results_dir / "config.yaml").write_text(yaml.safe_dump(cfg, sort_keys=False), encoding="utf-8")
 
     workers = args.workers or max(1, len(gpu_names()))
     cmd = [sys.executable, str(Path(__file__).resolve()), "--config", str(args.config), "--dataset", args.dataset]
-    if args.limit:
-        cmd += ["--limit", str(args.limit)]
+    for flag, value in (("--limit", args.limit), ("--images", args.images), ("--hours", args.hours)):
+        if value:
+            cmd += [flag, str(value)]
     launch_workers(cmd, workers)
 
     records = {r["page_id"]: r for r in read_jsonl(sorted(out_dir.glob("shard*.jsonl")))}
-    summary = summarize(list(records.values()), len(bench.pages), workers)
+    # Pages OCR'd in an earlier session may have no image in the folder any more.
+    summary = summarize(list(records.values()), len(page_ids | records.keys()), workers)
     (results_dir / "summary.json").write_text(json.dumps(summary, indent=2), encoding="utf-8")
     print(json.dumps(summary, indent=2))
 

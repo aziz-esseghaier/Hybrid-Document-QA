@@ -1,0 +1,10 @@
+# Training data of the text reranker, from VDR (French and English).
+name: reranker_data
+overlap: results/training_overlap   # VDR revision and languages checked, and the documents and pages to leave out
+training_config: configs/train_reranker.yaml   # output folder, tokenizer, prompt limit and wrong pages per question
+ocr_dataset: vdr_reranker           # OCR text in <DATA_ROOT>/derived/ocr/<ocr_dataset>, saved with ocr_store.py
+
+train_questions: 750                # per language
+validation_questions: 100           # per language
+min_chars: 20                       # a right page with less OCR text can't be judged from its text; dropped
+seed: 0

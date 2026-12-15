@@ -184,6 +184,17 @@ python scripts/final_report.py
 
 ### Fine-tuning the reranker
 
+The training data comes from VDR, in French and English. Per language, 750 training and 100 validation questions are drawn, one per document, from the documents `check_training_overlap.py` didn't exclude. Validation and training share no document. Each question keeps its right page and the first wrong pages VDR lists for it: 3 for training, 7 for validation. The reranker reads text, so these pages (about 7,600) go through OCR first, in the environment from "Page text". `prepare_reranker_data.py` runs before and after the OCR. The first time, it saves the images of the pages to OCR. The second time, it writes the training files.
+
+```python
+!python scripts/prepare_reranker_data.py
+!/kaggle/temp/ocr-env/bin/python scripts/ocr_pages.py --dataset vdr_reranker --images /kaggle/temp/data/derived/training/reranker/images --hours 10
+!python scripts/ocr_store.py push --dataset vdr_reranker --allow-partial
+!python scripts/prepare_reranker_data.py
+```
+
+The OCR takes more than one session. `--hours` stops it in time to save the text. The next session runs `ocr_store.py pull --dataset vdr_reranker`, then the same cells, and the OCR skips the pages already done. Each run of `prepare_reranker_data.py` reads the questions from every VDR file (about 40 GB, one file at a time). `/kaggle/temp` is wiped between sessions, so a training session also pulls the text and runs `prepare_reranker_data.py` first.
+
 `train_reranker.py` trains LoRA layers on Qwen3-Reranker-4B with both GPUs. For each question, the loss pushes the score of the right page above the scores of 3 wrong ones. It reads `pages.jsonl`, `train.jsonl` and `validation.jsonl` from `derived/training/reranker/` in the data folder; the top of the script lists their fields.
 
 ```python

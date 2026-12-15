@@ -14,6 +14,8 @@ import pytest
 import yaml
 from PIL import Image, ImageDraw
 
+from doc_qa.ingest import vdr
+
 SCRIPT = Path(__file__).resolve().parents[2] / "scripts" / "check_training_overlap.py"
 spec = importlib.util.spec_from_file_location("check_training_overlap", SCRIPT)
 check = importlib.util.module_from_spec(spec)
@@ -87,7 +89,7 @@ def run(tmp_path, monkeypatch):
     monkeypatch.setenv("DATA_ROOT", str(tmp_path / "data"))
     monkeypatch.setenv("RESULTS_ROOT", str(tmp_path / "results"))
     monkeypatch.setattr(check, "hf_hub_download", hf_hub_download)
-    monkeypatch.setattr(check, "list_repo_files", lambda *args, **kwargs: [*remote, "de/train-00000-of-00001.parquet", "README.md"])
+    monkeypatch.setattr(vdr, "list_repo_files", lambda *args, **kwargs: [*remote, "de/train-00000-of-00001.parquet", "README.md"])
 
     def start(*extra):
         monkeypatch.setattr(sys, "argv", ["check", "--config", str(tmp_path / "config.yaml"), *extra])

@@ -21,11 +21,11 @@ import re
 import time
 from collections import defaultdict
 from pathlib import Path
-from typing import Any, Iterable, Iterator
+from typing import Any, Iterable
 
 import pyarrow.parquet as pq
 import yaml
-from huggingface_hub import hf_hub_download, list_repo_files
+from huggingface_hub import hf_hub_download
 
 from doc_qa.core.config import get_settings, load_yaml
 from doc_qa.core.parallel import write_csv
@@ -33,6 +33,7 @@ from doc_qa.core.run_info import write_run_info
 from doc_qa.core.schemas import Benchmark
 from doc_qa.evaluation.overlap import find_pixel_matches, non_blank_rows, page_views, side_by_side
 from doc_qa.evaluation.vidore import iter_page_images, load_benchmarks
+from doc_qa.ingest.vdr import document_of, iter_training_images, training_files
 
 Pair = tuple[str, str, float]  # (page id, dev or test page id, correlation)
 
@@ -40,56 +41,6 @@ MAX_UNREADABLE_SHARE = 0.01  # above this in one file, the reader is at fault, n
 
 
 # ---------------------------------------------------------------- VDR files
-
-
-def document_of(page_id: str) -> str:
-    """Return the document hash in a VDR page id, `<language>_<page>_<document hash>`.
-
-    Args:
-        page_id (str): VDR page id.
-
-    Returns:
-        str: Document hash.
-    """
-    return page_id.rsplit("_", 1)[-1]
-
-
-def training_files(repo: str, revision: str, languages: list[str]) -> dict[str, list[str]]:
-    """List the VDR parquet files of each language.
-
-    Args:
-        repo (str): Dataset repo.
-        revision (str): Dataset revision.
-        languages (list[str]): Language folders.
-
-    Returns:
-        dict[str, list[str]]: File paths in the repo, per language.
-    """
-    names = list_repo_files(repo, repo_type="dataset", revision=revision)
-    files = {lang: sorted(n for n in names if re.fullmatch(rf"{lang}/[^/]+\.parquet", n)) for lang in languages}
-    missing = [lang for lang, paths in files.items() if not paths]
-    if missing:
-        raise SystemExit(f"No parquet files for {missing} in {repo}.")
-    return files
-
-
-def iter_training_images(path: Path, page_ids: set[str] | None = None) -> Iterator[tuple[str, bytes]]:
-    """Stream the encoded page images of a VDR file.
-
-    Args:
-        path (Path): Parquet file.
-        page_ids (set[str] | None): Pages to yield; None = all.
-
-    Returns:
-        Iterator[tuple[str, bytes]]: (page id, image bytes).
-    """
-    with pq.ParquetFile(path) as file:
-        for batch in file.iter_batches(batch_size=32, columns=["id", "image"]):
-            ids, images = batch.column("id"), batch.column("image")
-            for i in range(batch.num_rows):
-                page_id = ids[i].as_py()
-                if page_ids is None or page_id in page_ids:
-                    yield page_id, images[i].as_py()["bytes"]
 
 
 def compare_file(

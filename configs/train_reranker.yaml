@@ -24,8 +24,8 @@ epochs: 1
 learning_rate: 1.0e-4
 warmup_share: 0.05            # share of the steps
 questions_per_step: 16        # over all GPUs
-eval_steps: 100               # steps between validations
-save_steps: 50                # steps between checkpoints, each uploaded to the Hub
+eval_steps: 25                # steps between validations; 1,500 questions make about 94 steps
+save_steps: 25                # steps between checkpoints, each uploaded to the Hub
 seed: 0
 
 push_to_hub: true
