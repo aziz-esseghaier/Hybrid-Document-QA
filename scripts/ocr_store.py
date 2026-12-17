@@ -115,6 +115,9 @@ def pull(dataset: str, out_dir: Path, force: bool) -> None:
 
     if any(out_dir.glob("shard*.jsonl")) and not force:
         raise SystemExit(f"{out_dir} already has shards. Use --force to replace them.")
+    # Download with the API token instead of attaching the Dataset to the notebook, which Kaggle refuses in
+    # Save & Run All sessions ("New Datasets cannot be attached in non-interactive sessions").
+    os.environ["DISABLE_KAGGLE_CACHE"] = "1"
     src = Path(kagglehub.dataset_download(dataset_handle(dataset)))
     manifest = json.loads((src / "manifest.json").read_text(encoding="utf-8"))
     out_dir.mkdir(parents=True, exist_ok=True)

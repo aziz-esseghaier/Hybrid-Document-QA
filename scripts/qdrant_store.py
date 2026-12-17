@@ -194,6 +194,9 @@ def pull(branch: str, corpus: str, settings: Settings, force: bool, visual_name:
     from qdrant_client import QdrantClient
 
     _, _, prefix = locate(branch, corpus, visual_name)
+    # Download with the API token instead of attaching the Dataset to the notebook, which Kaggle refuses in
+    # Save & Run All sessions ("New Datasets cannot be attached in non-interactive sessions").
+    os.environ["DISABLE_KAGGLE_CACHE"] = "1"
     src = Path(kagglehub.dataset_download(dataset_handle(prefix, corpus)))
     manifest = json.loads((src / "manifest.json").read_text(encoding="utf-8"))
     name = manifest["collection"]

@@ -2,6 +2,10 @@
 
 import importlib.util
 import json
+import os
+import shutil
+import sys
+import types
 from pathlib import Path
 
 import pytest
@@ -43,6 +47,26 @@ def test_manifest_rejects_partial_run(tmp_path):
     with pytest.raises(SystemExit):
         ocr_store.build_manifest("v2_x", shards, run)
     assert ocr_store.build_manifest("v2_x", shards, run, allow_partial=True)["pages"] == 3
+
+
+def test_pull_downloads_with_the_api_token(tmp_path, monkeypatch):
+    shards, run = make_run(tmp_path, pages_total=3)
+    store = tmp_path / "store"
+    store.mkdir()
+    shutil.copy2(shards[0], store / "shard0.jsonl")
+    (store / "manifest.json").write_text(json.dumps(ocr_store.build_manifest("v2_x", shards, run)))
+    seen = {}
+
+    def dataset_download(handle):
+        seen["cache_disabled"] = os.environ.get("DISABLE_KAGGLE_CACHE")
+        return str(store)
+
+    monkeypatch.setitem(sys.modules, "kagglehub", types.SimpleNamespace(dataset_download=dataset_download))
+    monkeypatch.setenv("KAGGLE_USERNAME", "me")
+    monkeypatch.setenv("DISABLE_KAGGLE_CACHE", "0")  # restored after the test
+    ocr_store.pull("v2_x", tmp_path / "out", force=False)
+    assert seen["cache_disabled"] == "1"  # attaching the Dataset fails in Save & Run All sessions
+    assert (tmp_path / "out" / "shard0.jsonl").read_text() == shards[0].read_text()
 
 
 def test_handle(monkeypatch):

@@ -2,6 +2,7 @@
 
 import importlib.util
 import json
+import os
 import shutil
 import sys
 from pathlib import Path
@@ -60,7 +61,13 @@ def fakes(tmp_path, monkeypatch):
     store = tmp_path / "kaggle"
     kagglehub = ModuleType("kagglehub")
     kagglehub.dataset_upload = lambda handle, folder, version_notes: shutil.copytree(folder, store)
-    kagglehub.dataset_download = lambda handle: str(store)
+
+    def dataset_download(handle):
+        assert os.environ.get("DISABLE_KAGGLE_CACHE") == "1"  # attaching the Dataset fails in Save & Run All sessions
+        return str(store)
+
+    kagglehub.dataset_download = dataset_download
+    monkeypatch.setenv("DISABLE_KAGGLE_CACHE", "0")  # restored after the test
     qdrant_client = ModuleType("qdrant_client")
     qdrant_client.QdrantClient = FakeClient
     monkeypatch.setitem(sys.modules, "kagglehub", kagglehub)
