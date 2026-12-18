@@ -2,5 +2,6 @@
 datasets_config: configs/datasets.yaml
 pipeline_version: v1.6
 batch_size: 4          # pages per predict() call
+stall_minutes: 15      # a worker that writes nothing for this long is restarted; slowest batch seen: ~3.5 min
 pipeline_options: {}   # extra PaddleOCRVL(...) arguments
 predict_options: {}    # extra predict(...) arguments

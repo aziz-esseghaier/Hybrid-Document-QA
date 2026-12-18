@@ -87,6 +87,8 @@ The dev datasets ship page images only, so PaddleOCR-VL reads every page. It get
 !python scripts/ocr_store.py push --dataset v2_esg_reports    # saves the text to a private Kaggle Dataset
 ```
 
+A worker that writes nothing for 15 minutes is restarted, and a page that hangs or fails on its own is saved with empty text, so one bad page can't stall the session.
+
 Later sessions restore the text instead of running OCR again, then split it into pages and chunks. The reranking and answering steps need this.
 
 ```python
