@@ -200,6 +200,7 @@ The OCR takes more than one session. `--hours` stops it in time to save the text
 `train_reranker.py` trains LoRA layers on Qwen3-Reranker-4B with both GPUs. For each question, the loss pushes the score of the right page above the scores of 3 wrong ones. It reads `pages.jsonl`, `train.jsonl` and `validation.jsonl` from `derived/training/reranker/` in the data folder; the top of the script lists their fields.
 
 ```python
+!pip uninstall -y -q torchao   # Kaggle's version is too old for peft, which then won't add LoRA layers; unused here
 %env PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True
 !torchrun --nproc_per_node 2 scripts/train_reranker.py --trial   # 10 steps on the longest pages: memory and speed
 !torchrun --nproc_per_node 2 scripts/train_reranker.py
