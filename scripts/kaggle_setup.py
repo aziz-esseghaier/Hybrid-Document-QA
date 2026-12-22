@@ -42,7 +42,7 @@ def set_paths() -> dict[str, str]:
 
 
 def load_secrets(names: tuple[str, ...] = SECRET_NAMES) -> list[str]:
-    """Copy Kaggle secrets into environment variables. Missing secrets are skipped.
+    """Copy Kaggle secrets into environment variables. Missing or empty secrets are skipped.
 
     Args:
         names (tuple[str, ...]): Secret names.
@@ -57,10 +57,12 @@ def load_secrets(names: tuple[str, ...] = SECRET_NAMES) -> list[str]:
     client, found = UserSecretsClient(), []
     for name in names:
         try:
-            os.environ[name] = client.get_secret(name)
-            found.append(name)
+            value = client.get_secret(name)
         except Exception:  # not attached to this notebook
             continue
+        if value and value.strip():
+            os.environ[name] = value
+            found.append(name)
     return found
 
 

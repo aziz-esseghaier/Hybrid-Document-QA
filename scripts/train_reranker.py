@@ -177,12 +177,13 @@ def wandb_callback(cfg: dict[str, Any], folder: Path) -> Any:
     return SendMetrics()
 
 
-def last_checkpoint(out_dir: Path, repo_id: str | None) -> str | None:
+def last_checkpoint(out_dir: Path, repo_id: str | None, token: str | None) -> str | None:
     """Find the checkpoint to resume from: on disk, else the last one on the Hub.
 
     Args:
         out_dir (Path): Local checkpoint folder.
         repo_id (str | None): Hub repo, or None to look on disk only.
+        token (str | None): Hugging Face token; the repo is private.
 
     Returns:
         str | None: Checkpoint folder, or None to start from the beginning.
@@ -194,7 +195,7 @@ def last_checkpoint(out_dir: Path, repo_id: str | None) -> str | None:
     if local or not repo_id:
         return local
     folder = out_dir.with_name("resume")  # outside out_dir, which is uploaded at the end
-    snapshot_download(repo_id, allow_patterns="last-checkpoint/*", local_dir=folder)
+    snapshot_download(repo_id, allow_patterns="last-checkpoint/*", local_dir=folder, token=token)
     checkpoint = folder / "last-checkpoint"
     return str(checkpoint) if (checkpoint / "trainer_state.json").exists() else None
 
@@ -210,7 +211,7 @@ def main() -> None:
     args = parser.parse_args()
 
     import torch
-    from huggingface_hub import create_repo
+    from huggingface_hub import create_repo, get_token
     from peft import LoraConfig, get_peft_model
     from transformers import TrainingArguments, set_seed
 
@@ -225,6 +226,12 @@ def main() -> None:
     main_process = int(os.environ.get("RANK", 0)) == 0
     device = f"cuda:{os.environ.get('LOCAL_RANK', 0)}" if gpu else "cpu"
     set_seed(cfg["seed"])
+
+    # Passed explicitly: with HF_HUB_DISABLE_IMPLICIT_TOKEN set, huggingface_hub sends no token otherwise.
+    token = get_token()
+    if cfg["push_to_hub"] and not token:
+        raise SystemExit("Checkpoints go to the Hub: set HF_TOKEN to a token with write access.")
+    repo_id = create_repo(cfg["name"], private=True, exist_ok=True, token=token).repo_id if cfg["push_to_hub"] else None
 
     # 1. Model with LoRA layers, and data.
     register_sdpa_repeat_kv()
@@ -241,7 +248,6 @@ def main() -> None:
 
     # 2. Trainer: handles the two GPUs, fp16, the learning rate schedule and the checkpoints.
     work_dir = settings.data_root / "derived" / "training_runs" / cfg["name"]
-    repo_id = create_repo(cfg["name"], private=True, exist_ok=True).repo_id if cfg["push_to_hub"] else None
     training_args = TrainingArguments(
         output_dir=str(work_dir / "checkpoints"),
         num_train_epochs=cfg["epochs"],
@@ -268,6 +274,7 @@ def main() -> None:
         seed=cfg["seed"],
         push_to_hub=cfg["push_to_hub"],
         hub_model_id=repo_id,
+        hub_token=token,
         hub_strategy="checkpoint",
         hub_private_repo=True,
     )
@@ -294,7 +301,7 @@ def main() -> None:
     if args.trial:
         trainer.train()
     else:
-        trainer.train(resume_from_checkpoint=last_checkpoint(work_dir / "checkpoints", repo_id))
+        trainer.train(resume_from_checkpoint=last_checkpoint(work_dir / "checkpoints", repo_id, token))
     trainer.save_model()
     if cfg["push_to_hub"]:
         trainer.push_to_hub()
