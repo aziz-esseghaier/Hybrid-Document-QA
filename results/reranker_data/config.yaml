@@ -1,0 +1,8 @@
+name: reranker_data
+overlap: results/training_overlap
+training_config: configs/train_reranker.yaml
+ocr_dataset: vdr_reranker
+train_questions: 750
+validation_questions: 100
+min_chars: 20
+seed: 0

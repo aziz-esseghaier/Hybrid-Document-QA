@@ -1,0 +1,29 @@
+# Fine-tuned reranker against the original one on dev, both merged with the Tomoro visual ranking at the weights already
+# chosen (configs/fusion_rerank_tomoro_top20.yaml), so only the reranker differs.
+results_name: fusion_rerank_tomoro_lora
+datasets_config: configs/datasets.yaml
+datasets: [v2_esg_reports, v2_esg_reports_human, v2_economics_reports, v2_biomedical_lectures, v1_shiftproject, v1_tabfquad]
+qrels: results/qrels/{dataset}.jsonl
+rankings:
+  visual: results/visual_tomoro_eval/{dataset}/rankings_full.jsonl
+  lora: results/rerank_tomoro_lora/{dataset}/rankings_rerank.jsonl
+  original: results/rerank_tomoro/{dataset}/rankings_rerank.jsonl   # scores for visual's top 30
+restrict:                     # ranking -> [other ranking, k]: keep only its pages in the other's top k
+  lora: [visual, 20]
+  original: [visual, 20]
+rrf_k: 60
+page_limit: 100
+
+grid:                         # one setting, so nothing is chosen here
+  visual: [1]
+  lora: [1]
+
+baselines:
+  visual: {visual: 1}
+  original: {visual: 1, original: 1}   # current pipeline
+compare_with: [visual, original]
+saved_metrics:
+  visual: ["results/visual_tomoro_eval/{dataset}/metrics.json", full]
+recall_ks: [5, 10, 20, 30, 50, 100]
+bootstrap_resamples: 10000
+seed: 0

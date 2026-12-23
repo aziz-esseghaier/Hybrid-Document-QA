@@ -1,0 +1,32 @@
+name: reranker_lora
+data: derived/training/reranker
+model: Qwen/Qwen3-Reranker-4B
+revision: 22e683669bc0f0bd69640a1354a6d0aebcfeede5
+dtype: float16
+attn_implementation: sdpa_repeat_kv
+instruction: Given a question, judge whether this document page contains the information
+  that answers it
+max_tokens: 2048
+train_negatives: 3
+validation_negatives: 7
+lora:
+  r: 16
+  lora_alpha: 32
+  lora_dropout: 0.05
+  target_modules:
+  - q_proj
+  - k_proj
+  - v_proj
+  - o_proj
+  - gate_proj
+  - up_proj
+  - down_proj
+epochs: 1
+learning_rate: 0.0001
+warmup_share: 0.05
+questions_per_step: 16
+eval_steps: 25
+save_steps: 25
+seed: 0
+push_to_hub: true
+wandb_project: doc-qa

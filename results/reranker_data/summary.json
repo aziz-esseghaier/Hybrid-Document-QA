@@ -1,0 +1,40 @@
+{
+  "vdr_questions": {
+    "fr": 54550,
+    "en": 52418
+  },
+  "sampled": {
+    "validation": {
+      "en": 100,
+      "fr": 100
+    },
+    "train": {
+      "en": 750,
+      "fr": 750
+    }
+  },
+  "pages": 7394,
+  "pages_with_text": 7394,
+  "kept": {
+    "validation": {
+      "en": 96,
+      "fr": 97
+    },
+    "train": {
+      "en": 725,
+      "fr": 720
+    }
+  },
+  "dropped": {
+    "validation": {
+      "right page cut": 6,
+      "right page without text": 1
+    },
+    "train": {
+      "right page cut": 53,
+      "right page without text": 2
+    }
+  },
+  "page_tokens_p50": 487,
+  "page_tokens_p90": 1100
+}

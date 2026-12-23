@@ -26,7 +26,7 @@ from doc_qa.core.parallel import append_jsonl, batched, launch_workers, read_jso
 from doc_qa.core.run_info import gpu_names, write_run_info
 from doc_qa.core.schemas import Benchmark
 from doc_qa.evaluation.vidore import load_benchmark
-from doc_qa.retrieval.rerank import load_reranker, pair_ids, score_pairs
+from doc_qa.retrieval.rerank import download_adapter, load_reranker, pair_ids, score_pairs
 
 
 def load_inputs(dataset: str, cfg: dict[str, Any]) -> tuple[Benchmark, dict[str, str], dict[str, list[str]]]:
@@ -85,7 +85,7 @@ def run_worker(args: argparse.Namespace, cfg: dict[str, Any], out_dir: Path) -> 
         return
 
     model, tokenizer = load_reranker(
-        cfg["model"], cfg["revision"], cfg["dtype"], "cuda:0", cfg["attn_implementation"]
+        cfg["model"], cfg["revision"], cfg["dtype"], "cuda:0", cfg["attn_implementation"], cfg.get("adapter")
     )
     count = 0
     for batch in batched(todo, cfg["part_queries"]):
@@ -127,9 +127,13 @@ def main() -> None:
     from huggingface_hub import snapshot_download
 
     snapshot_download(cfg["model"], revision=cfg["revision"])  # once, before the workers start
+    if cfg.get("adapter"):
+        download_adapter(cfg["adapter"])
     results_dir = settings.results_root / cfg["name"] / args.dataset
     write_run_info(results_dir, extra={
-        "dataset": args.dataset, "model": {"repo": cfg["model"], "revision": cfg["revision"]},
+        "dataset": args.dataset,
+        "model": {"repo": cfg["model"], "revision": cfg["revision"]},
+        "adapter": cfg.get("adapter"),
     })
     (results_dir / "config.yaml").write_text(yaml.safe_dump(cfg, sort_keys=False), encoding="utf-8")
 

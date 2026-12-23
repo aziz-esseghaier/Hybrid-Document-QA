@@ -208,6 +208,19 @@ The OCR takes more than one session. `--hours` stops it in time to save the text
 
 Checkpoints go to a private Hugging Face repo, so `HF_TOKEN` needs write access. If a session ends early, run the same command again and it continues from the last checkpoint. `results/reranker_lora/summary.json` has the validation scores before and after training.
 
+To test the adapter on dev, put its Hub repo and commit in `configs/rerank_tomoro_lora.yaml`. Rerank every dev dataset on Kaggle, after restoring its page text:
+
+```python
+!pip uninstall -y -q torchao
+!python scripts/rerank_pages.py --config configs/rerank_tomoro_lora.yaml --dataset v2_esg_reports
+```
+
+Then compare it with the original reranker, locally:
+
+```
+python scripts/eval_fusion.py --config configs/fusion_rerank_tomoro_lora.yaml
+```
+
 To follow the training on Weights & Biases, set `WANDB_API_KEY`. Locally it goes in `.env`. On Kaggle, add it as a secret and run this cell before the training:
 
 ```python

@@ -19,7 +19,45 @@ PREFIX = (
 SUFFIX = "<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
 
 
-def load_reranker(name: str, revision: str, dtype: str, device: str, attn_implementation: str) -> tuple[Any, Any]:
+def download_adapter(adapter: dict[str, str]) -> str:
+    """Download a LoRA adapter from the Hub, or find it in the local cache.
+
+    Args:
+        adapter (dict[str, str]): "repo" (Hugging Face repo id) and "revision" (commit hash).
+
+    Returns:
+        str: Folder of the adapter.
+    """
+    from huggingface_hub import get_token, snapshot_download
+
+    # The token is passed explicitly: huggingface_hub can be set not to send it on its own.
+    return snapshot_download(
+        adapter["repo"], revision=adapter["revision"], allow_patterns="adapter_*", token=get_token()
+    )
+
+
+def merge_adapter(model: Any, folder: str) -> Any:
+    """Add a LoRA adapter to the model's weights, so the model runs at its usual speed.
+
+    Args:
+        model (Any): Base model.
+        folder (str): Adapter folder.
+
+    Returns:
+        Any: Model with the adapter merged in.
+    """
+    from peft import PeftModel
+
+    model = PeftModel.from_pretrained(model, folder)
+    # peft only warns when an adapter doesn't fit the model; its B matrices then stay at zero.
+    if not all(p.any() for name, p in model.named_parameters() if "lora_B" in name):
+        raise ValueError(f"The adapter in {folder} was not loaded completely.")
+    return model.merge_and_unload()
+
+
+def load_reranker(
+    name: str, revision: str, dtype: str, device: str, attn_implementation: str, adapter: dict[str, str] | None = None
+) -> tuple[Any, Any]:
     """Load the reranker and its tokenizer (left padding, so every prompt ends at the last position).
 
     Args:
@@ -28,6 +66,7 @@ def load_reranker(name: str, revision: str, dtype: str, device: str, attn_implem
         dtype (str): Torch dtype name, e.g. "float16".
         device (str): Torch device, or "auto" to spread the model over all GPUs.
         attn_implementation (str): Attention backend, e.g. "sdpa".
+        adapter (dict[str, str] | None): "repo" and "revision" of a LoRA adapter to merge in, or None.
 
     Returns:
         tuple[Any, Any]: Model, tokenizer.
@@ -43,7 +82,10 @@ def load_reranker(name: str, revision: str, dtype: str, device: str, attn_implem
         attn_implementation=attn_implementation,
         **({"device_map": "auto"} if device == "auto" else {}),
     )
-    return (model if device == "auto" else model.to(device)).eval(), tokenizer
+    model = model if device == "auto" else model.to(device)
+    if adapter:
+        model = merge_adapter(model, download_adapter(adapter))
+    return model.eval(), tokenizer
 
 
 def pair_ids(tokenizer: Any, instruction: str, query: str, document: str, max_tokens: int) -> list[int]:

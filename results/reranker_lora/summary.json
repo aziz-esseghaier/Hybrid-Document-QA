@@ -1,0 +1,24 @@
+{
+  "train_questions": 1445,
+  "validation_questions": 193,
+  "steps": 91,
+  "before": {
+    "eval_loss": 0.2686576545238495,
+    "eval_mrr": 0.9534,
+    "eval_top1": 0.9326,
+    "eval_mrr_en": 0.9491,
+    "eval_top1_en": 0.9271,
+    "eval_mrr_fr": 0.9577,
+    "eval_top1_fr": 0.9381
+  },
+  "after": {
+    "eval_loss": 0.22405484318733215,
+    "eval_mrr": 0.9567,
+    "eval_top1": 0.9326,
+    "eval_mrr_en": 0.9442,
+    "eval_top1_en": 0.9167,
+    "eval_mrr_fr": 0.9691,
+    "eval_top1_fr": 0.9485
+  },
+  "peak_gpu_memory_gb": 13.0
+}
