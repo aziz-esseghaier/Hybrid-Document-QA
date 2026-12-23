@@ -1,0 +1,705 @@
+{
+  "selection": "mean NDCG@10 over dataset-language groups",
+  "best": {
+    "setting": {
+      "visual": 1,
+      "lora": 1,
+      "bm25_same_language_only": false
+    },
+    "label": "visual 1 + lora 1"
+  },
+  "settings_scored": 1,
+  "macro_ndcg@10": {
+    "visual": 0.708,
+    "original": 0.7228,
+    "best": 0.7068
+  },
+  "ndcg@10": {
+    "visual": {
+      "v1_shiftproject/fr": 0.882,
+      "v1_tabfquad/fr": 0.947,
+      "v2_biomedical_lectures/en": 0.7017,
+      "v2_biomedical_lectures/fr": 0.6677,
+      "v2_economics_reports/en": 0.5756,
+      "v2_economics_reports/fr": 0.5218,
+      "v2_esg_reports/en": 0.6605,
+      "v2_esg_reports/fr": 0.6525,
+      "v2_esg_reports_human/en": 0.7634
+    },
+    "original": {
+      "v1_shiftproject/fr": 0.8805,
+      "v1_tabfquad/fr": 0.9659,
+      "v2_biomedical_lectures/en": 0.7063,
+      "v2_biomedical_lectures/fr": 0.6892,
+      "v2_economics_reports/en": 0.6148,
+      "v2_economics_reports/fr": 0.5551,
+      "v2_esg_reports/en": 0.6583,
+      "v2_esg_reports/fr": 0.6484,
+      "v2_esg_reports_human/en": 0.7866
+    },
+    "best": {
+      "v1_shiftproject/fr": 0.8814,
+      "v1_tabfquad/fr": 0.9647,
+      "v2_biomedical_lectures/en": 0.7098,
+      "v2_biomedical_lectures/fr": 0.6877,
+      "v2_economics_reports/en": 0.5676,
+      "v2_economics_reports/fr": 0.526,
+      "v2_esg_reports/en": 0.6236,
+      "v2_esg_reports/fr": 0.6441,
+      "v2_esg_reports_human/en": 0.7562
+    }
+  },
+  "leave_one_dataset_out": {
+    "v2_esg_reports": {
+      "setting": "visual 1 + lora 1",
+      "ndcg@10": 0.6339,
+      "reference": 0.6565
+    },
+    "v2_esg_reports_human": {
+      "setting": "visual 1 + lora 1",
+      "ndcg@10": 0.7562,
+      "reference": 0.7634
+    },
+    "v2_economics_reports": {
+      "setting": "visual 1 + lora 1",
+      "ndcg@10": 0.5468,
+      "reference": 0.5487
+    },
+    "v2_biomedical_lectures": {
+      "setting": "visual 1 + lora 1",
+      "ndcg@10": 0.6987,
+      "reference": 0.6847
+    },
+    "v1_shiftproject": {
+      "setting": "visual 1 + lora 1",
+      "ndcg@10": 0.8814,
+      "reference": 0.882
+    },
+    "v1_tabfquad": {
+      "setting": "visual 1 + lora 1",
+      "ndcg@10": 0.9647,
+      "reference": 0.947
+    }
+  },
+  "best_minus": {
+    "visual": {
+      "all": {
+        "queries": 982,
+        "delta": 0.0063,
+        "low": -0.0041,
+        "high": 0.0165
+      },
+      "v2_esg_reports/fr": {
+        "queries": 57,
+        "delta": -0.0084,
+        "low": -0.0532,
+        "high": 0.0344
+      },
+      "v2_esg_reports/en": {
+        "queries": 57,
+        "delta": -0.0369,
+        "low": -0.095,
+        "high": 0.0168
+      },
+      "v2_esg_reports_human/en": {
+        "queries": 52,
+        "delta": -0.0072,
+        "low": -0.0583,
+        "high": 0.0444
+      },
+      "v2_economics_reports/en": {
+        "queries": 58,
+        "delta": -0.0079,
+        "low": -0.0262,
+        "high": 0.0093
+      },
+      "v2_economics_reports/fr": {
+        "queries": 58,
+        "delta": 0.0042,
+        "low": -0.024,
+        "high": 0.0327
+      },
+      "v2_biomedical_lectures/en": {
+        "queries": 160,
+        "delta": 0.0081,
+        "low": -0.0126,
+        "high": 0.0289
+      },
+      "v2_biomedical_lectures/fr": {
+        "queries": 160,
+        "delta": 0.02,
+        "low": -0.0001,
+        "high": 0.0405
+      },
+      "v1_shiftproject/fr": {
+        "queries": 100,
+        "delta": -0.0006,
+        "low": -0.0406,
+        "high": 0.0374
+      },
+      "v1_tabfquad/fr": {
+        "queries": 280,
+        "delta": 0.0177,
+        "low": 0.0043,
+        "high": 0.0325
+      }
+    },
+    "original": {
+      "all": {
+        "queries": 982,
+        "delta": -0.0083,
+        "low": -0.0149,
+        "high": -0.0016
+      },
+      "v2_esg_reports/fr": {
+        "queries": 57,
+        "delta": -0.0043,
+        "low": -0.0329,
+        "high": 0.0266
+      },
+      "v2_esg_reports/en": {
+        "queries": 57,
+        "delta": -0.0347,
+        "low": -0.0601,
+        "high": -0.0109
+      },
+      "v2_esg_reports_human/en": {
+        "queries": 52,
+        "delta": -0.0304,
+        "low": -0.0715,
+        "high": 0.0129
+      },
+      "v2_economics_reports/en": {
+        "queries": 58,
+        "delta": -0.0472,
+        "low": -0.0622,
+        "high": -0.0323
+      },
+      "v2_economics_reports/fr": {
+        "queries": 58,
+        "delta": -0.0291,
+        "low": -0.0472,
+        "high": -0.0114
+      },
+      "v2_biomedical_lectures/en": {
+        "queries": 160,
+        "delta": 0.0035,
+        "low": -0.0135,
+        "high": 0.0217
+      },
+      "v2_biomedical_lectures/fr": {
+        "queries": 160,
+        "delta": -0.0015,
+        "low": -0.0187,
+        "high": 0.0163
+      },
+      "v1_shiftproject/fr": {
+        "queries": 100,
+        "delta": 0.0009,
+        "low": -0.0169,
+        "high": 0.0186
+      },
+      "v1_tabfquad/fr": {
+        "queries": 280,
+        "delta": -0.0012,
+        "low": -0.0078,
+        "high": 0.0047
+      }
+    }
+  },
+  "baselines_match_saved_metrics": true,
+  "metrics": {
+    "visual": {
+      "v2_esg_reports": {
+        "all": {
+          "queries": 114,
+          "ndcg@10": 0.6565,
+          "recall@5": 0.6545,
+          "recall@10": 0.7633,
+          "recall@20": 0.8551,
+          "recall@30": 0.9063,
+          "recall@50": 0.935,
+          "recall@100": 0.9803
+        },
+        "en": {
+          "queries": 57,
+          "ndcg@10": 0.6605,
+          "recall@5": 0.6836,
+          "recall@10": 0.7652,
+          "recall@20": 0.8707,
+          "recall@30": 0.9056,
+          "recall@50": 0.9384,
+          "recall@100": 0.9781
+        },
+        "fr": {
+          "queries": 57,
+          "ndcg@10": 0.6525,
+          "recall@5": 0.6253,
+          "recall@10": 0.7615,
+          "recall@20": 0.8395,
+          "recall@30": 0.9071,
+          "recall@50": 0.9316,
+          "recall@100": 0.9825
+        }
+      },
+      "v2_esg_reports_human": {
+        "all": {
+          "queries": 52,
+          "ndcg@10": 0.7634,
+          "recall@5": 0.8305,
+          "recall@10": 0.8731,
+          "recall@20": 0.8979,
+          "recall@30": 0.9523,
+          "recall@50": 0.9716,
+          "recall@100": 0.9948
+        },
+        "en": {
+          "queries": 52,
+          "ndcg@10": 0.7634,
+          "recall@5": 0.8305,
+          "recall@10": 0.8731,
+          "recall@20": 0.8979,
+          "recall@30": 0.9523,
+          "recall@50": 0.9716,
+          "recall@100": 0.9948
+        }
+      },
+      "v2_economics_reports": {
+        "all": {
+          "queries": 116,
+          "ndcg@10": 0.5487,
+          "recall@5": 0.3113,
+          "recall@10": 0.4489,
+          "recall@20": 0.6065,
+          "recall@30": 0.7205,
+          "recall@50": 0.8139,
+          "recall@100": 0.906
+        },
+        "en": {
+          "queries": 58,
+          "ndcg@10": 0.5756,
+          "recall@5": 0.3305,
+          "recall@10": 0.4631,
+          "recall@20": 0.6252,
+          "recall@30": 0.7349,
+          "recall@50": 0.8204,
+          "recall@100": 0.908
+        },
+        "fr": {
+          "queries": 58,
+          "ndcg@10": 0.5218,
+          "recall@5": 0.2922,
+          "recall@10": 0.4346,
+          "recall@20": 0.5878,
+          "recall@30": 0.7061,
+          "recall@50": 0.8073,
+          "recall@100": 0.904
+        }
+      },
+      "v2_biomedical_lectures": {
+        "all": {
+          "queries": 320,
+          "ndcg@10": 0.6847,
+          "recall@5": 0.6691,
+          "recall@10": 0.7705,
+          "recall@20": 0.8386,
+          "recall@30": 0.8712,
+          "recall@50": 0.8943,
+          "recall@100": 0.9384
+        },
+        "en": {
+          "queries": 160,
+          "ndcg@10": 0.7017,
+          "recall@5": 0.696,
+          "recall@10": 0.7827,
+          "recall@20": 0.8431,
+          "recall@30": 0.875,
+          "recall@50": 0.9009,
+          "recall@100": 0.9487
+        },
+        "fr": {
+          "queries": 160,
+          "ndcg@10": 0.6677,
+          "recall@5": 0.6423,
+          "recall@10": 0.7583,
+          "recall@20": 0.834,
+          "recall@30": 0.8674,
+          "recall@50": 0.8877,
+          "recall@100": 0.9282
+        }
+      },
+      "v1_shiftproject": {
+        "all": {
+          "queries": 100,
+          "ndcg@10": 0.882,
+          "recall@5": 0.95,
+          "recall@10": 0.97,
+          "recall@20": 0.99,
+          "recall@30": 0.99,
+          "recall@50": 0.99,
+          "recall@100": 1.0
+        },
+        "fr": {
+          "queries": 100,
+          "ndcg@10": 0.882,
+          "recall@5": 0.95,
+          "recall@10": 0.97,
+          "recall@20": 0.99,
+          "recall@30": 0.99,
+          "recall@50": 0.99,
+          "recall@100": 1.0
+        }
+      },
+      "v1_tabfquad": {
+        "all": {
+          "queries": 280,
+          "ndcg@10": 0.947,
+          "recall@5": 0.9786,
+          "recall@10": 0.9929,
+          "recall@20": 0.9964,
+          "recall@30": 0.9964,
+          "recall@50": 1.0,
+          "recall@100": 1.0
+        },
+        "fr": {
+          "queries": 280,
+          "ndcg@10": 0.947,
+          "recall@5": 0.9786,
+          "recall@10": 0.9929,
+          "recall@20": 0.9964,
+          "recall@30": 0.9964,
+          "recall@50": 1.0,
+          "recall@100": 1.0
+        }
+      }
+    },
+    "original": {
+      "v2_esg_reports": {
+        "all": {
+          "queries": 114,
+          "ndcg@10": 0.6534,
+          "recall@5": 0.6422,
+          "recall@10": 0.7707,
+          "recall@20": 0.8551,
+          "recall@30": 0.9063,
+          "recall@50": 0.935,
+          "recall@100": 0.9803
+        },
+        "en": {
+          "queries": 57,
+          "ndcg@10": 0.6583,
+          "recall@5": 0.6412,
+          "recall@10": 0.7937,
+          "recall@20": 0.8707,
+          "recall@30": 0.9056,
+          "recall@50": 0.9384,
+          "recall@100": 0.9781
+        },
+        "fr": {
+          "queries": 57,
+          "ndcg@10": 0.6484,
+          "recall@5": 0.6433,
+          "recall@10": 0.7476,
+          "recall@20": 0.8395,
+          "recall@30": 0.9071,
+          "recall@50": 0.9316,
+          "recall@100": 0.9825
+        }
+      },
+      "v2_esg_reports_human": {
+        "all": {
+          "queries": 52,
+          "ndcg@10": 0.7866,
+          "recall@5": 0.812,
+          "recall@10": 0.8614,
+          "recall@20": 0.8979,
+          "recall@30": 0.9523,
+          "recall@50": 0.9716,
+          "recall@100": 0.9948
+        },
+        "en": {
+          "queries": 52,
+          "ndcg@10": 0.7866,
+          "recall@5": 0.812,
+          "recall@10": 0.8614,
+          "recall@20": 0.8979,
+          "recall@30": 0.9523,
+          "recall@50": 0.9716,
+          "recall@100": 0.9948
+        }
+      },
+      "v2_economics_reports": {
+        "all": {
+          "queries": 116,
+          "ndcg@10": 0.585,
+          "recall@5": 0.3222,
+          "recall@10": 0.4656,
+          "recall@20": 0.6065,
+          "recall@30": 0.7205,
+          "recall@50": 0.8139,
+          "recall@100": 0.906
+        },
+        "en": {
+          "queries": 58,
+          "ndcg@10": 0.6148,
+          "recall@5": 0.3352,
+          "recall@10": 0.491,
+          "recall@20": 0.6252,
+          "recall@30": 0.7349,
+          "recall@50": 0.8204,
+          "recall@100": 0.908
+        },
+        "fr": {
+          "queries": 58,
+          "ndcg@10": 0.5551,
+          "recall@5": 0.3091,
+          "recall@10": 0.4402,
+          "recall@20": 0.5878,
+          "recall@30": 0.7061,
+          "recall@50": 0.8073,
+          "recall@100": 0.904
+        }
+      },
+      "v2_biomedical_lectures": {
+        "all": {
+          "queries": 320,
+          "ndcg@10": 0.6978,
+          "recall@5": 0.6866,
+          "recall@10": 0.787,
+          "recall@20": 0.8386,
+          "recall@30": 0.8712,
+          "recall@50": 0.8943,
+          "recall@100": 0.9384
+        },
+        "en": {
+          "queries": 160,
+          "ndcg@10": 0.7063,
+          "recall@5": 0.7004,
+          "recall@10": 0.7942,
+          "recall@20": 0.8431,
+          "recall@30": 0.875,
+          "recall@50": 0.9009,
+          "recall@100": 0.9487
+        },
+        "fr": {
+          "queries": 160,
+          "ndcg@10": 0.6892,
+          "recall@5": 0.6729,
+          "recall@10": 0.7797,
+          "recall@20": 0.834,
+          "recall@30": 0.8674,
+          "recall@50": 0.8877,
+          "recall@100": 0.9282
+        }
+      },
+      "v1_shiftproject": {
+        "all": {
+          "queries": 100,
+          "ndcg@10": 0.8805,
+          "recall@5": 0.92,
+          "recall@10": 0.99,
+          "recall@20": 0.99,
+          "recall@30": 0.99,
+          "recall@50": 0.99,
+          "recall@100": 1.0
+        },
+        "fr": {
+          "queries": 100,
+          "ndcg@10": 0.8805,
+          "recall@5": 0.92,
+          "recall@10": 0.99,
+          "recall@20": 0.99,
+          "recall@30": 0.99,
+          "recall@50": 0.99,
+          "recall@100": 1.0
+        }
+      },
+      "v1_tabfquad": {
+        "all": {
+          "queries": 280,
+          "ndcg@10": 0.9659,
+          "recall@5": 0.9929,
+          "recall@10": 0.9964,
+          "recall@20": 0.9964,
+          "recall@30": 0.9964,
+          "recall@50": 1.0,
+          "recall@100": 1.0
+        },
+        "fr": {
+          "queries": 280,
+          "ndcg@10": 0.9659,
+          "recall@5": 0.9929,
+          "recall@10": 0.9964,
+          "recall@20": 0.9964,
+          "recall@30": 0.9964,
+          "recall@50": 1.0,
+          "recall@100": 1.0
+        }
+      }
+    },
+    "best": {
+      "v2_esg_reports": {
+        "all": {
+          "queries": 114,
+          "ndcg@10": 0.6339,
+          "recall@5": 0.6385,
+          "recall@10": 0.7717,
+          "recall@20": 0.8551,
+          "recall@30": 0.9063,
+          "recall@50": 0.935,
+          "recall@100": 0.9803
+        },
+        "en": {
+          "queries": 57,
+          "ndcg@10": 0.6236,
+          "recall@5": 0.6278,
+          "recall@10": 0.7803,
+          "recall@20": 0.8707,
+          "recall@30": 0.9056,
+          "recall@50": 0.9384,
+          "recall@100": 0.9781
+        },
+        "fr": {
+          "queries": 57,
+          "ndcg@10": 0.6441,
+          "recall@5": 0.6491,
+          "recall@10": 0.763,
+          "recall@20": 0.8395,
+          "recall@30": 0.9071,
+          "recall@50": 0.9316,
+          "recall@100": 0.9825
+        }
+      },
+      "v2_esg_reports_human": {
+        "all": {
+          "queries": 52,
+          "ndcg@10": 0.7562,
+          "recall@5": 0.776,
+          "recall@10": 0.862,
+          "recall@20": 0.8979,
+          "recall@30": 0.9523,
+          "recall@50": 0.9716,
+          "recall@100": 0.9948
+        },
+        "en": {
+          "queries": 52,
+          "ndcg@10": 0.7562,
+          "recall@5": 0.776,
+          "recall@10": 0.862,
+          "recall@20": 0.8979,
+          "recall@30": 0.9523,
+          "recall@50": 0.9716,
+          "recall@100": 0.9948
+        }
+      },
+      "v2_economics_reports": {
+        "all": {
+          "queries": 116,
+          "ndcg@10": 0.5468,
+          "recall@5": 0.2974,
+          "recall@10": 0.4494,
+          "recall@20": 0.6065,
+          "recall@30": 0.7205,
+          "recall@50": 0.8139,
+          "recall@100": 0.906
+        },
+        "en": {
+          "queries": 58,
+          "ndcg@10": 0.5676,
+          "recall@5": 0.3031,
+          "recall@10": 0.4632,
+          "recall@20": 0.6252,
+          "recall@30": 0.7349,
+          "recall@50": 0.8204,
+          "recall@100": 0.908
+        },
+        "fr": {
+          "queries": 58,
+          "ndcg@10": 0.526,
+          "recall@5": 0.2918,
+          "recall@10": 0.4357,
+          "recall@20": 0.5878,
+          "recall@30": 0.7061,
+          "recall@50": 0.8073,
+          "recall@100": 0.904
+        }
+      },
+      "v2_biomedical_lectures": {
+        "all": {
+          "queries": 320,
+          "ndcg@10": 0.6987,
+          "recall@5": 0.6955,
+          "recall@10": 0.7849,
+          "recall@20": 0.8386,
+          "recall@30": 0.8712,
+          "recall@50": 0.8943,
+          "recall@100": 0.9384
+        },
+        "en": {
+          "queries": 160,
+          "ndcg@10": 0.7098,
+          "recall@5": 0.7039,
+          "recall@10": 0.794,
+          "recall@20": 0.8431,
+          "recall@30": 0.875,
+          "recall@50": 0.9009,
+          "recall@100": 0.9487
+        },
+        "fr": {
+          "queries": 160,
+          "ndcg@10": 0.6877,
+          "recall@5": 0.6871,
+          "recall@10": 0.7757,
+          "recall@20": 0.834,
+          "recall@30": 0.8674,
+          "recall@50": 0.8877,
+          "recall@100": 0.9282
+        }
+      },
+      "v1_shiftproject": {
+        "all": {
+          "queries": 100,
+          "ndcg@10": 0.8814,
+          "recall@5": 0.91,
+          "recall@10": 0.98,
+          "recall@20": 0.99,
+          "recall@30": 0.99,
+          "recall@50": 0.99,
+          "recall@100": 1.0
+        },
+        "fr": {
+          "queries": 100,
+          "ndcg@10": 0.8814,
+          "recall@5": 0.91,
+          "recall@10": 0.98,
+          "recall@20": 0.99,
+          "recall@30": 0.99,
+          "recall@50": 0.99,
+          "recall@100": 1.0
+        }
+      },
+      "v1_tabfquad": {
+        "all": {
+          "queries": 280,
+          "ndcg@10": 0.9647,
+          "recall@5": 0.9857,
+          "recall@10": 0.9964,
+          "recall@20": 0.9964,
+          "recall@30": 0.9964,
+          "recall@50": 1.0,
+          "recall@100": 1.0
+        },
+        "fr": {
+          "queries": 280,
+          "ndcg@10": 0.9647,
+          "recall@5": 0.9857,
+          "recall@10": 0.9964,
+          "recall@20": 0.9964,
+          "recall@30": 0.9964,
+          "recall@50": 1.0,
+          "recall@100": 1.0
+        }
+      }
+    }
+  }
+}

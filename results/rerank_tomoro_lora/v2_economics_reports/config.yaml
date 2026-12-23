@@ -1,0 +1,16 @@
+name: rerank_tomoro_lora
+datasets_config: configs/datasets.yaml
+model: Qwen/Qwen3-Reranker-4B
+revision: 22e683669bc0f0bd69640a1354a6d0aebcfeede5
+adapter:
+  repo: vziz/reranker_lora
+  revision: 74f4dabb5d64d0b944b63619f6806ae1626a7651
+dtype: float16
+attn_implementation: sdpa
+instruction: Given a question, judge whether this document page contains the information
+  that answers it
+max_tokens: 4096
+batch_size: 4
+candidates: 20
+candidates_from: results/visual_tomoro_eval/{dataset}/rankings_full.jsonl
+part_queries: 16
